@@ -128,13 +128,13 @@ def infer_degree_and_duration(program_raw: str) -> tuple[str, int | None]:
         return "BARCH", duration or 5
     if "bachelor of planning" in lower or "b.plan" in lower or "b. plan" in lower:
         return "BPLAN", duration or 4
-    if "integrated" in lower and ("m.tech" in lower or "m.sc" in lower or "master" in lower):
-        return "INTEGRATED_MTECH", duration or 5
-    if "dual degree" in lower or "bachelor and master" in lower:
+    if "dual degree" in lower or "bachelor and master" in lower or ("mba" in lower and ("b.tech" in lower or "b. tech" in lower)):
         return "DUAL", duration or 5
+    if "integrated" in lower and ("m.tech" in lower or "m. tech" in lower or "m.sc" in lower or "m. sc" in lower or "master" in lower):
+        return "INTEGRATED_MTECH", duration or 5
     if "bachelor of technology" in lower or "b.tech" in lower or "b. tech" in lower or "b.e." in lower:
         return "BTECH", duration or 4
-    if "bachelor of science" in lower or "bs" in lower:
+    if "bachelor of science" in lower or re.search(r"\bbs\b", lower):
         return "OTHER", duration or 4
     return "OTHER", duration
 

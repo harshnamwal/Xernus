@@ -4,113 +4,80 @@ programs:
     aliases:
       - "Computer Science and Engineering"
       - "Computer Science & Engineering"
-      - "Computer Science and Technology"
-      - "Computer Science"
   - canonical_name: "Computer Science and Artificial Intelligence"
     branch_code: "CSAI"
     aliases:
       - "Computer Science and Artificial Intelligence"
-      - "Computer Science and Engineering (Artificial Intelligence)"
-      - "Computer Science & Engineering (Artificial Intelligence & Machine Learning)"
-      - "Computer Science and Engineering (Artificial Intelligence and Machine Learning)"
   - canonical_name: "Computer Science and Data Science"
     branch_code: "CSDS"
     aliases:
-      - "Computer Science and Engineering (Data Science)"
       - "Computer Science and Data Science"
-      - "Data Science and Artificial Intelligence"
-      - "Data Science and Engineering"
   - canonical_name: "Computer Science and Business"
     branch_code: "CSBS"
     aliases:
       - "Computer Science and Business"
-      - "Computer Science and Engineering (with specialization in Business Systems)"
   - canonical_name: "Artificial Intelligence"
     branch_code: "AI"
     aliases:
       - "Artificial Intelligence"
-      - "Artificial Intelligence and Data Engineering"
-      - "Artificial Intelligence and Data Science"
-      - "Artificial Intelligence and Machine Learning"
   - canonical_name: "Information Technology"
     branch_code: "IT"
     aliases:
       - "Information Technology"
-      - "Information Technology-Business Informatics"
   - canonical_name: "Mathematics and Computing"
     branch_code: "MNC"
     aliases:
       - "Mathematics and Computing"
       - "Mathematics & Computing"
-      - "Mathematics and Scientific Computing"
   - canonical_name: "Electronics and Communication Engineering"
     branch_code: "ECE"
     aliases:
       - "Electronics and Communication Engineering"
       - "Electronics & Communication Engineering"
-      - "Electronics and Telecommunication Engineering"
-      - "Electronics and Computer Engineering"
-  - canonical_name: "Electronics Engineering (VLSI Design and Technology)"
-    branch_code: "ECE"
-    aliases:
-      - "Electronics Engineering (VLSI Design and Technology)"
-      - "Electronics and VLSI Engineering"
   - canonical_name: "Electrical Engineering"
     branch_code: "EE"
     aliases:
       - "Electrical Engineering"
+  - canonical_name: "Electrical and Electronics Engineering"
+    branch_code: "EE"
+    aliases:
       - "Electrical and Electronics Engineering"
-      - "Electrical Engineering (Power and Automation)"
+      - "Electrical & Electronics Engineering"
   - canonical_name: "Electronics and Instrumentation Engineering"
     branch_code: "EIE"
     aliases:
       - "Electronics and Instrumentation Engineering"
-      - "Instrumentation and Control Engineering"
-      - "Instrumentation Engineering"
+      - "Electronics & Instrumentation Engineering"
   - canonical_name: "Mechanical Engineering"
     branch_code: "ME"
     aliases:
       - "Mechanical Engineering"
-      - "Mechanical and Automation Engineering"
   - canonical_name: "Production and Industrial Engineering"
     branch_code: "PIE"
     aliases:
       - "Production and Industrial Engineering"
-      - "Production Engineering"
-      - "Industrial and Production Engineering"
-      - "Manufacturing Science and Engineering"
+      - "Production & Industrial Engineering"
   - canonical_name: "Aerospace Engineering"
     branch_code: "AE"
     aliases:
       - "Aerospace Engineering"
-      - "Aeronautical Engineering"
   - canonical_name: "Civil Engineering"
     branch_code: "CE"
     aliases:
       - "Civil Engineering"
-      - "Civil and Infrastructure Engineering"
   - canonical_name: "Chemical Engineering"
     branch_code: "CHE"
     aliases:
       - "Chemical Engineering"
-      - "Chemical Science and Technology"
-      - "Chemical Technology"
   - canonical_name: "Metallurgical and Materials Engineering"
     branch_code: "MT"
     aliases:
       - "Metallurgical and Materials Engineering"
-      - "Metallurgical Engineering"
-      - "Materials Science and Engineering"
-      - "Metallurgical Engineering and Materials Science"
-      - "Materials Engineering"
+      - "Metallurgical & Materials Engineering"
   - canonical_name: "Biotechnology"
     branch_code: "BT"
     aliases:
       - "Biotechnology"
-      - "Biotechnology and Biochemical Engineering"
-      - "Bio Engineering"
-      - "Biosciences and Bioengineering"
-      - "Biomedical Engineering"
   - canonical_name: "Engineering Physics"
     branch_code: "EP"
     aliases:
@@ -119,22 +86,18 @@ programs:
     branch_code: "MIN"
     aliases:
       - "Mining Engineering"
-      - "Mining Machinery Engineering"
   - canonical_name: "Architecture"
     branch_code: "ARCH"
     aliases:
       - "Architecture"
-      - "Architecture and Planning"
   - canonical_name: "Planning"
     branch_code: "PLAN"
     aliases:
       - "Planning"
-      - "Urban and Regional Planning"
   - canonical_name: "Physics"
     branch_code: "PHYS"
     aliases:
       - "Physics"
-      - "Engineering and Computational Mechanics"
   - canonical_name: "Chemistry"
     branch_code: "CHEM"
     aliases:
@@ -143,16 +106,6 @@ programs:
     branch_code: "ECON"
     aliases:
       - "Economics"
-  - canonical_name: "Food Technology"
-    branch_code: "FT"
-    aliases:
-      - "Food Technology and Management"
-      - "Food Engineering and Technology"
-  - canonical_name: "Textile Technology"
-    branch_code: "TT"
-    aliases:
-      - "Textile Technology"
-      - "Handloom and Textile Technology"
   - canonical_name: "Energy Engineering"
     branch_code: "ENE"
     aliases:
@@ -161,14 +114,11 @@ programs:
     branch_code: "ENV"
     aliases:
       - "Environmental Engineering"
-      - "Environmental Science and Engineering"
   - canonical_name: "Naval Architecture and Ocean Engineering"
     branch_code: "NA"
     aliases:
       - "Naval Architecture and Ocean Engineering"
-      - "Ocean Engineering and Naval Architecture"
   - canonical_name: "Agricultural and Food Engineering"
     branch_code: "AG"
     aliases:
       - "Agricultural and Food Engineering"
-      - "Agricultural Engineering"

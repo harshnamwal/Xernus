@@ -131,12 +131,12 @@ def discover_portal_endpoints(
             elif "instituteview.aspx" in href.lower():
                 discovered["institutes_url"] = href
             elif href.lower().endswith(".pdf") and any(
-                kw in combo for kw in ("opening", "closing", "or-cr", "orcr", "cutoff", "round")
+                kw in combo for kw in ("opening", "closing", "or-cr", "orcr", "cutoff")
             ):
                 # Avoid non-cutoff notices/forms if possible
                 if not any(
                     skip in combo
-                    for skip in ("percentile", "schedule", "business rule", "certificate", "form", "faq", "withdrawal")
+                    for skip in ("percentile", "schedule", "business rule", "certificate", "form", "faq", "withdrawal", "csab", "helping")
                 ):
                     discovered["pdf_links"].append({"url": href, "label": text})
 

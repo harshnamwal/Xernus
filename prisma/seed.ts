@@ -38,7 +38,13 @@ type CutoffCsvRow = {
   rank_basis: "JEE_MAIN_CRL" | "JEE_ADV_AIR";
   source_file: string;
   source_sha256: string;
+  source_url?: string;
+};
+
+type SourceCsvRow = {
   source_url: string;
+  source_file: string;
+  source_sha256: string;
 };
 
 function readCsv<T>(filePath: string): T[] {
@@ -75,6 +81,7 @@ async function main() {
   const institutesPath = path.join(processedDir, "institutes.csv");
   const programsPath = path.join(processedDir, "programs.csv");
   const cutoffsPath = path.join(processedDir, "cutoffs.csv");
+  const sourcesPath = path.join(processedDir, "sources.csv");
   const reportPath = path.join(processedDir, "last_run_report.json");
 
   if (!fs.existsSync(institutesPath) || !fs.existsSync(programsPath) || !fs.existsSync(cutoffsPath)) {
@@ -84,6 +91,13 @@ async function main() {
   const institutes = readCsv<InstituteCsvRow>(institutesPath);
   const programs = readCsv<ProgramCsvRow>(programsPath);
   const cutoffs = readCsv<CutoffCsvRow>(cutoffsPath);
+  const sources = fs.existsSync(sourcesPath) ? readCsv<SourceCsvRow>(sourcesPath) : [];
+  const sourceUrlBySha = new Map<string, string>();
+  for (const s of sources) {
+    if (s.source_sha256 && s.source_url) {
+      sourceUrlBySha.set(s.source_sha256, s.source_url);
+    }
+  }
 
   const reportJson = fs.existsSync(reportPath)
     ? JSON.parse(fs.readFileSync(reportPath, "utf-8"))
@@ -204,7 +218,9 @@ async function main() {
           rankBases.push(c.rank_basis);
           sourceFiles.push(c.source_file);
           sourceShas.push(c.source_sha256);
-          sourceUrls.push(c.source_url || "");
+          sourceUrls.push(
+            c.source_url || sourceUrlBySha.get(c.source_sha256) || "https://josaa.nic.in"
+          );
         }
 
         await tx.$executeRaw`

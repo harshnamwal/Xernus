@@ -237,6 +237,76 @@ def test_alias_normalization_and_fuzzy_threshold() -> None:
     assert normalize_gender("Gender-Neutral") == "GN"
 
 
+def test_normalize_clears_mixed_regular_open_and_preparatory_close(tmp_path: Path) -> None:
+    from pipeline.normalize import main as normalize_main
+
+    in_csv = tmp_path / "parsed.csv"
+    pd.DataFrame(
+        [
+            {
+                "year": 2024,
+                "round": 2,
+                "institute_group": "IIT",
+                "institute_name_raw": "IIT Kanpur",
+                "program_name_raw": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+                "degree": "BTECH",
+                "duration_years": "4",
+                "quota_raw": "AI",
+                "seat_type_raw": "OPEN (PwD)",
+                "gender_raw": "Gender-Neutral",
+                "open_rank_raw": "186",
+                "close_rank_raw": "34P",
+                "open_rank": "186",
+                "close_rank": "34",
+                "rank_basis": "JEE_ADV_AIR",
+                "source_file": "r2.html",
+                "source_sha256": "abc12345",
+                "source_url": "https://josaa.nic.in",
+            },
+            {
+                "year": 2024,
+                "round": 2,
+                "institute_group": "IIT",
+                "institute_name_raw": "IIT Bombay",
+                "program_name_raw": "Mechanical Engineering (4 Years, Bachelor of Technology)",
+                "degree": "BTECH",
+                "duration_years": "4",
+                "quota_raw": "AI",
+                "seat_type_raw": "OPEN (PwD)",
+                "gender_raw": "Gender-Neutral",
+                "open_rank_raw": "50P",
+                "close_rank_raw": "165P",
+                "open_rank": "50",
+                "close_rank": "165",
+                "rank_basis": "JEE_ADV_AIR",
+                "source_file": "r2.html",
+                "source_sha256": "abc12345",
+                "source_url": "https://josaa.nic.in",
+            },
+        ]
+    ).to_csv(in_csv, index=False)
+
+    assert (
+        normalize_main(
+            [
+                "--in-csv",
+                str(in_csv),
+                "--out-dir",
+                str(tmp_path),
+                "--processed-dir",
+                str(tmp_path),
+            ]
+        )
+        == 0
+    )
+    staged = pd.read_csv(tmp_path / "staged_cutoffs.csv", dtype=str, keep_default_na=False)
+    assert staged.loc[0, "open_rank"] == "186"
+    assert staged.loc[0, "close_rank"] == ""
+    assert staged.loc[0, "close_rank_raw"] == "34P"
+    assert staged.loc[1, "open_rank"] == "50"
+    assert staged.loc[1, "close_rank"] == "165"
+
+
 def _base_valid_rows() -> list[dict[str, str | int]]:
     return [
         {

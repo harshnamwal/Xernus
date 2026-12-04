@@ -4,6 +4,7 @@ from __future__ import annotations
 
 import argparse
 import csv
+import hashlib
 import logging
 import re
 import sys
@@ -206,7 +207,7 @@ def parse_participating_institutes_html(html_path: Path) -> dict[str, dict[str, 
 
 def strip_program_duration_suffix(raw_program: str) -> str:
     cleaned = re.sub(r"\s+", " ", raw_program).strip()
-    cleaned = re.sub(r"\s*\(\d+\s*Years?,\s*[^)]+\)\s*$", "", cleaned, flags=re.I)
+    cleaned = re.sub(r"\s*\(\d+\s*Years?,.*\)\s*$", "", cleaned, flags=re.I)
     return cleaned.strip()
 
 
@@ -343,8 +344,11 @@ def normalize_program(
         matched_str, score, _ = match
         matched_cname = alias_lookup.get(clean_key(matched_str))
         if matched_cname and matched_cname in by_canonical:
-            # Require high token_sort_ratio so "Computer Science and Engineering" doesn't absorb AI/DS variants
-            if fuzz.token_sort_ratio(key, clean_key(matched_cname)) >= 90 or score >= 97:
+            # Guard against collapsing distinct specializations (e.g., CSE vs CSE Cyber Security)
+            if (
+                fuzz.token_sort_ratio(key, clean_key(matched_cname)) >= 95
+                and fuzz.ratio(key, clean_key(matched_cname)) >= 92
+            ):
                 res = (matched_cname, str(by_canonical[matched_cname]["branch_code"]))
                 fuzzy_cache[key] = res
                 return res
@@ -381,6 +385,16 @@ def main(argv: list[str] | None = None) -> int:
         "--programs-config",
         type=Path,
         default=CONFIG_DIR / "program_aliases.yaml",
+    )
+    parser.add_argument(
+        "--out-dir",
+        type=Path,
+        default=DATA_RAW_DIR,
+    )
+    parser.add_argument(
+        "--processed-dir",
+        type=Path,
+        default=DATA_PROCESSED_DIR,
     )
     args = parser.parse_args(argv)
 
@@ -422,7 +436,7 @@ def main(argv: list[str] | None = None) -> int:
             continue
 
         inst_cfg = inst_by_canon[cname_inst]
-        inst_id = slugify(cname_inst)
+        inst_id = slugify(str(inst_cfg.get("short_name", cname_inst)))
         if inst_id not in institutes_records:
             meta = dir_meta.get(clean_key(cname_inst), {})
             institutes_records[inst_id] = {
@@ -440,7 +454,8 @@ def main(argv: list[str] | None = None) -> int:
         )
         degree = str(row["degree"])
         duration_years = str(row["duration_years"]) if str(row["duration_years"]).strip() else ""
-        prog_id = f"{inst_id}__{slugify(cname_prog)}__{degree.lower()}"
+        prog_hash = hashlib.sha1(f"{cname_prog}|{degree}".encode()).hexdigest()[:8]
+        prog_id = f"{inst_id}__{(branch_code or 'oth').lower()}__{prog_hash}"
 
         if prog_id not in programs_records:
             programs_records[prog_id] = {
@@ -459,6 +474,23 @@ def main(argv: list[str] | None = None) -> int:
         # Enforce rank_basis from canonical institute type (Section 4.4)
         rank_basis = "JEE_ADV_AIR" if inst_cfg["type"] == "IIT" else "JEE_MAIN_CRL"
 
+        open_val_str = str(row["open_rank"]).strip()
+        close_val_str = str(row["close_rank"]).strip()
+        open_raw_str = str(row["open_rank_raw"]).strip()
+        close_raw_str = str(row["close_rank_raw"]).strip()
+
+        # In IIT rows where opening rank is regular AIR and closing rank is Preparatory ('P'/'P*'),
+        # both numbers come from disjoint rank scales and open > close numerically.
+        # Preserve raw strings for audit and clear close_rank when mixed regular/Preparatory scales conflict.
+        if (
+            open_val_str
+            and close_val_str
+            and not re.search(r"[Pp]\*?$", open_raw_str)
+            and re.search(r"[Pp]\*?$", close_raw_str)
+            and int(float(open_val_str)) > int(float(close_val_str))
+        ):
+            close_val_str = ""
+
         cutoffs_rows.append(
             {
                 "year": int(row["year"]),
@@ -469,23 +501,21 @@ def main(argv: list[str] | None = None) -> int:
                 "program_id": prog_id,
                 "program_name_raw": raw_prog,
                 "degree": degree,
-                "duration_years": duration_years,
                 "quota": quota,
                 "seat_type": seat_type,
                 "gender": gender,
-                "open_rank": str(row["open_rank"]).strip(),
-                "close_rank": str(row["close_rank"]).strip(),
+                "open_rank": open_val_str,
+                "close_rank": close_val_str,
                 "open_rank_raw": str(row["open_rank_raw"]),
                 "close_rank_raw": str(row["close_rank_raw"]),
                 "rank_basis": rank_basis,
                 "source_file": str(row["source_file"]),
                 "source_sha256": str(row["source_sha256"]),
-                "source_url": str(row["source_url"]),
             }
         )
 
-    DATA_PROCESSED_DIR.mkdir(parents=True, exist_ok=True)
-    unmapped_csv = DATA_PROCESSED_DIR / "unmapped_institutes.csv"
+    args.processed_dir.mkdir(parents=True, exist_ok=True)
+    unmapped_csv = args.processed_dir / "unmapped_institutes.csv"
     with unmapped_csv.open("w", newline="", encoding="utf-8") as fh:
         writer = csv.DictWriter(fh, fieldnames=["institute_name_raw", "row_count"])
         writer.writeheader()
@@ -509,15 +539,16 @@ def main(argv: list[str] | None = None) -> int:
         )
         return 1
 
-    # Write to staging inside data/raw/ so validate.py runs before touching data/processed/
+    # Write to staging directory so validate.py runs before touching data/processed/
+    args.out_dir.mkdir(parents=True, exist_ok=True)
     pd.DataFrame(list(institutes_records.values())).to_csv(
-        DATA_RAW_DIR / "staged_institutes.csv", index=False
+        args.out_dir / "staged_institutes.csv", index=False
     )
     pd.DataFrame(list(programs_records.values())).to_csv(
-        DATA_RAW_DIR / "staged_programs.csv", index=False
+        args.out_dir / "staged_programs.csv", index=False
     )
     pd.DataFrame(cutoffs_rows).to_csv(
-        DATA_RAW_DIR / "staged_cutoffs.csv", index=False
+        args.out_dir / "staged_cutoffs.csv", index=False
     )
     logger.info(
         "Staged %d institutes, %d programs, %d cutoffs.",
