@@ -97,7 +97,7 @@ export function AppShell({
 
   return (
     <div className="min-h-screen flex bg-[var(--paper)] text-[var(--ink)]">
-      {/* Desktop Fixed Sidebar (Jellykit-inspired 248px Swiss-grid nav) */}
+      {/* Desktop Fixed Sidebar (248px Swiss-grid nav) */}
       <aside
         aria-label="Primary navigation"
         className="hidden lg:flex lg:w-[248px] lg:shrink-0 lg:flex-col lg:fixed lg:inset-y-0 lg:left-0 bg-[var(--paper-2)] border-r-2 border-[var(--ink)] z-30"
@@ -335,7 +335,7 @@ export function AppShell({
         </footer>
       </div>
 
-      {/* Mobile Fixed 5-Item Bottom Nav Bar (inspired by Jellykit mobile shell) */}
+      {/* Mobile Fixed 5-Item Bottom Nav Bar */}
       <nav
         aria-label="Mobile navigation"
         className="lg:hidden fixed bottom-0 inset-x-0 z-30 h-16 bg-[var(--paper-2)] border-t-2 border-[var(--ink)] px-2 flex items-center justify-around no-print"
@@ -397,7 +397,7 @@ export function AppShell({
         </button>
       </nav>
 
-      {/* Command Palette Search Modal (Jellykit ⌘K modal) */}
+      {/* Command Palette Search Modal (⌘K) */}
       <DialogPrimitive.Root open={searchOpen} onOpenChange={setSearchOpen}>
         <DialogPrimitive.Portal>
           <DialogPrimitive.Overlay className="fixed inset-0 z-50 bg-black/50 backdrop-blur-[2px]" />

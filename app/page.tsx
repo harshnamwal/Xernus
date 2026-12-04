@@ -54,7 +54,7 @@ export default async function HomePage() {
       />
 
       <div className="space-y-8">
-        {/* Hero + Predictor Form Split (Jellykit neo-brutalist Swiss grid) */}
+        {/* Hero + Predictor Form Split */}
         <div className="grid grid-cols-1 xl:grid-cols-12 gap-6 items-start">
           {/* Left Hero Column */}
           <div className="xl:col-span-5 space-y-5">

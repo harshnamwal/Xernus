@@ -123,7 +123,7 @@ export function RankPredictorForm({
       noValidate
       className="nb-card-lg bg-[var(--surface)] overflow-hidden"
     >
-      {/* Card Header Strip (Jellykit yellow tactile accent) */}
+      {/* Card Header Strip */}
       <div className="nb-stripe-yellow px-5 py-3.5 border-b-2 border-[var(--ink)] flex flex-wrap items-center justify-between gap-2">
         <div className="flex items-center gap-2">
           <span className="inline-block px-2 py-0.5 rounded-[4px] border-2 border-[#141413] bg-[var(--surface)] text-[var(--ink)] font-mono text-[10px] font-black uppercase tracking-wider">
