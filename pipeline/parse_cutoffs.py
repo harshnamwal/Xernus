@@ -13,7 +13,7 @@ from pathlib import Path
 from typing import Any
 
 import pdfplumber
-from bs4 import BeautifulSoup
+from bs4 import BeautifulSoup, Tag
 
 logging.basicConfig(
     level=logging.INFO,
@@ -177,24 +177,32 @@ def _cluster_words_to_rows(page: Any, y_tolerance: float = 3.5) -> list[list[str
         lines.append(sorted(current_line, key=lambda item: float(item["x0"])))
 
     # Locate header line to learn exact 7 column x-boundaries if present
+    header_specs: list[tuple[str, ...]] = [
+        ("institute",),
+        ("academic", "program"),
+        ("quota",),
+        ("seat",),
+        ("gender",),
+        ("opening",),
+        ("closing",),
+    ]
     col_starts: list[float] | None = None
     for line in lines:
         line_text = " ".join(str(w["text"]).lower() for w in line)
         if "institute" in line_text and "quota" in line_text and "opening" in line_text:
-            anchors = []
-            for w in line:
-                txt = str(w["text"]).lower()
-                if txt.startswith(("institute", "academic", "program", "quota", "seat", "gender", "opening", "closing")):
-                    anchors.append((txt, float(w["x0"])))
-            # Pick first occurrence of 7 semantic columns if detectable
-            if len(anchors) >= 6:
-                dedup_x: list[float] = []
-                for _, x in anchors:
-                    if not dedup_x or abs(x - dedup_x[-1]) > 18:
-                        dedup_x.append(x)
-                if len(dedup_x) >= 7:
-                    col_starts = dedup_x[:7]
-                    break
+            found_starts: list[float] = []
+            search_idx = 0
+            for spec in header_specs:
+                while search_idx < len(line):
+                    w_txt = str(line[search_idx]["text"]).lower()
+                    wx0 = float(line[search_idx]["x0"])
+                    search_idx += 1
+                    if w_txt.startswith(spec) and (not found_starts or wx0 > found_starts[-1] + 15.0):
+                        found_starts.append(wx0)
+                        break
+            if len(found_starts) == 7:
+                col_starts = found_starts
+                break
 
     rows: list[list[str]] = []
     for line in lines:
@@ -333,12 +341,12 @@ def parse_html_file(
             if "institute" in hdr_text and "opening rank" in hdr_text:
                 target_table = tbl
                 break
-    if target_table is None:
+    if not isinstance(target_table, Tag):
         return []
 
     rows_out: list[RawCutoffRow] = []
     for tr in target_table.find_all("tr"):
-        if tr.find("th"):
+        if not isinstance(tr, Tag) or tr.find("th"):
             continue
         tds = tr.find_all("td")
         if len(tds) < 7:

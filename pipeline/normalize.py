@@ -341,11 +341,11 @@ def normalize_program(
     )
     if match:
         matched_str, score, _ = match
-        cname = alias_lookup.get(clean_key(matched_str))
-        if cname and cname in by_canonical:
+        matched_cname = alias_lookup.get(clean_key(matched_str))
+        if matched_cname and matched_cname in by_canonical:
             # Require high token_sort_ratio so "Computer Science and Engineering" doesn't absorb AI/DS variants
-            if fuzz.token_sort_ratio(key, clean_key(cname)) >= 90 or score >= 97:
-                res = (cname, str(by_canonical[cname]["branch_code"]))
+            if fuzz.token_sort_ratio(key, clean_key(matched_cname)) >= 90 or score >= 97:
+                res = (matched_cname, str(by_canonical[matched_cname]["branch_code"]))
                 fuzzy_cache[key] = res
                 return res
 

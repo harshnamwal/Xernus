@@ -205,12 +205,12 @@ def main(argv: list[str] | None = None) -> int:
 
     for p in (staged_cutoffs, staged_institutes, staged_programs):
         if not p.exists():
-            report = {
+            fail_missing: dict[str, Any] = {
                 "status": "FAILED",
                 "timestamp": datetime.now(UTC).isoformat(),
                 "errors": [f"Missing staged file: {p}"],
             }
-            report_path.write_text(json.dumps(report, indent=2), encoding="utf-8")
+            report_path.write_text(json.dumps(fail_missing, indent=2), encoding="utf-8")
             logger.error("Validation failed: missing %s", p)
             return 1
 
@@ -218,13 +218,13 @@ def main(argv: list[str] | None = None) -> int:
     ok, errors, summary = validate_cutoff_dataframe(df)
 
     if not ok:
-        report = {
+        fail_report: dict[str, Any] = {
             "status": "FAILED",
             "timestamp": datetime.now(UTC).isoformat(),
             "errors": errors,
             "summary": summary,
         }
-        report_path.write_text(json.dumps(report, indent=2), encoding="utf-8")
+        report_path.write_text(json.dumps(fail_report, indent=2), encoding="utf-8")
         logger.error("Validation FAILED (%d error(s)); data/processed/ preserved.", len(errors))
         for e in errors[:10]:
             logger.error("  %s", e)
@@ -240,7 +240,7 @@ def main(argv: list[str] | None = None) -> int:
     inst_df = pd.read_csv(args.processed_dir / "institutes.csv")
     prog_df = pd.read_csv(args.processed_dir / "programs.csv")
 
-    report = {
+    report: dict[str, Any] = {
         "status": "SUCCESS",
         "timestamp": datetime.now(UTC).isoformat(),
         "errors": [],

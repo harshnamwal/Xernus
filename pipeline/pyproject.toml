@@ -13,5 +13,5 @@ warn_unused_ignores = true
 ignore_missing_imports = false
 
 [[tool.mypy.overrides]]
-module = ["pdfplumber.*", "rapidfuzz.*"]
+module = ["pdfplumber.*", "rapidfuzz.*", "reportlab.*"]
 ignore_missing_imports = true
