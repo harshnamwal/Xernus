@@ -83,25 +83,31 @@ export default async function HomePage() {
 
             {/* Trust Stats Row */}
             <div className="grid grid-cols-3 gap-2.5 font-mono">
-              <div className="nb-card p-3 bg-[var(--surface)]">
+              <div className="nb-card min-w-0 p-3 bg-[var(--surface)]">
                 <div className="text-[10px] font-bold uppercase text-[var(--ink-3)]">
                   Institutes
                 </div>
-                <div className="text-xl font-black tabular-nums">{totalInstitutes || 121}</div>
+                <div className="text-base sm:text-lg font-black tabular-nums truncate">
+                  {totalInstitutes || 121}
+                </div>
               </div>
-              <div className="nb-card p-3 bg-[var(--surface)]">
+              <div className="nb-card min-w-0 p-3 bg-[var(--surface)]">
                 <div className="text-[10px] font-bold uppercase text-[var(--ink-3)]">
                   Years
                 </div>
-                <div className="text-xl font-black tabular-nums">
-                  {meta.years.length > 0 ? meta.years.slice(0, 3).join("/") : "2026"}
+                <div className="text-base sm:text-lg font-black tabular-nums truncate">
+                  {meta.years.length > 1
+                    ? `${Math.min(...meta.years)}–${String(Math.max(...meta.years)).slice(-2)}`
+                    : meta.years.length === 1
+                      ? String(meta.years[0])
+                      : "2026"}
                 </div>
               </div>
-              <div className="nb-card p-3 bg-[var(--surface)]">
+              <div className="nb-card min-w-0 p-3 bg-[var(--surface)]">
                 <div className="text-[10px] font-bold uppercase text-[var(--ink-3)]">
                   Stored
                 </div>
-                <div className="text-xl font-black">0 PII</div>
+                <div className="text-base sm:text-lg font-black truncate">0 PII</div>
               </div>
             </div>
 

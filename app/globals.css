@@ -117,9 +117,11 @@ html[data-theme="dark"] {
   --danger: #ff7a6e;
 }
 
-* {
-  box-sizing: border-box;
-  border-color: var(--line-soft);
+@layer base {
+  * {
+    box-sizing: border-box;
+    border-color: var(--line-soft);
+  }
 }
 
 html {

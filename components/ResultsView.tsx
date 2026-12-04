@@ -134,16 +134,16 @@ function BucketSectionTable({
         cell: ({ row }) => {
           const inst = row.original.institute;
           return (
-            <div className="min-w-[180px]">
+            <div className="min-w-[135px] max-w-[175px]">
               <Link
                 href={`/colleges/${inst.id}`}
-                className="font-bold hover:underline decoration-2 underline-offset-2"
+                className="font-bold text-xs sm:text-sm leading-snug hover:underline decoration-2 underline-offset-2 block"
               >
                 {inst.shortName}
               </Link>
-              <div className="mt-1 flex items-center gap-1.5 text-[11px] text-[var(--ink-3)]">
+              <div className="mt-1 flex flex-wrap items-center gap-1 text-[10px] text-[var(--ink-3)]">
                 <InstituteTypeBadge type={inst.type} />
-                <span>{inst.state}</span>
+                <span className="truncate max-w-[95px]">{inst.state}</span>
               </div>
             </div>
           );
@@ -156,9 +156,9 @@ function BucketSectionTable({
         cell: ({ row }) => {
           const p = row.original.program;
           return (
-            <div className="min-w-[190px]">
-              <div className="font-semibold text-sm leading-snug">{p.name}</div>
-              <div className="mt-0.5 font-mono text-[11px] text-[var(--ink-3)]">
+            <div className="min-w-[150px] max-w-[215px]">
+              <div className="font-semibold text-xs sm:text-sm leading-snug">{p.name}</div>
+              <div className="mt-0.5 font-mono text-[10px] text-[var(--ink-3)]">
                 {p.branchCode ? `${p.branchCode} · ` : ""}
                 {DEGREE_LABELS[p.degree]}
                 {p.durationYears ? ` (${p.durationYears}y)` : ""}
@@ -176,9 +176,9 @@ function BucketSectionTable({
       {
         id: "seatType",
         accessorKey: "seatType",
-        header: "Seat Type",
+        header: "Seat",
         cell: ({ row }) => (
-          <span className="font-mono text-xs font-bold whitespace-nowrap">
+          <span className="font-mono text-[11px] font-bold whitespace-nowrap">
             {row.original.seatType}
           </span>
         ),
@@ -186,17 +186,17 @@ function BucketSectionTable({
       {
         id: "gender",
         accessorKey: "gender",
-        header: "Gender",
+        header: "Sex",
         cell: ({ row }) => (
-          <span className="font-mono text-xs font-bold">{row.original.gender}</span>
+          <span className="font-mono text-[11px] font-bold">{row.original.gender}</span>
         ),
       },
       {
         id: "openRank",
         accessorFn: (r) => r.openRank ?? Number.MAX_SAFE_INTEGER,
-        header: "Opening Rank",
+        header: "Open",
         cell: ({ row }) => (
-          <span className="font-mono text-xs font-bold tabular-nums">
+          <span className="font-mono text-xs font-bold tabular-nums whitespace-nowrap">
             {formatRank(row.original.openRank)}
           </span>
         ),
@@ -204,9 +204,9 @@ function BucketSectionTable({
       {
         id: "closeRank",
         accessorFn: (r) => r.closeRank ?? Number.MAX_SAFE_INTEGER,
-        header: "Closing Rank",
+        header: "Close",
         cell: ({ row }) => (
-          <span className="font-mono text-sm font-black tabular-nums">
+          <span className="font-mono text-xs sm:text-sm font-black tabular-nums whitespace-nowrap">
             {formatRank(row.original.closeRank)}
           </span>
         ),
@@ -216,15 +216,15 @@ function BucketSectionTable({
         accessorKey: "round",
         header: "Round",
         cell: ({ row }) => (
-          <div className="font-mono text-xs">
+          <div className="font-mono text-[11px] max-w-[92px]">
             <span className="font-bold">R{row.original.round}</span>
             {row.original.trend && row.original.trend.length > 1 ? (
-              <div className="text-[10px] text-[var(--ink-3)] whitespace-nowrap">
+              <div className="text-[10px] text-[var(--ink-3)] leading-tight">
                 {row.original.trend
                   .map((t) => `R${t.round}:${t.closeRank ?? "—"}`)
-                  .slice(0, 3)
+                  .slice(0, 2)
                   .join(" ")}
-                {row.original.trend.length > 3 ? "…" : ""}
+                {row.original.trend.length > 2 ? "…" : ""}
               </div>
             ) : null}
           </div>
@@ -327,7 +327,7 @@ function BucketSectionTable({
                           <th
                             key={header.id}
                             scope="col"
-                            className="px-3 py-2.5 font-mono text-[11px] font-black uppercase tracking-wider text-[var(--ink)] whitespace-nowrap"
+                            className="px-2 py-2 font-mono text-[10px] font-black uppercase tracking-wider text-[var(--ink)] whitespace-nowrap"
                           >
                             <button
                               type="button"
@@ -367,7 +367,7 @@ function BucketSectionTable({
                               className="hover:bg-[var(--hover)] transition-colors"
                             >
                               {row.getVisibleCells().map((cell) => (
-                                <td key={cell.id} className="px-3 py-2.5 align-top text-sm">
+                                <td key={cell.id} className="px-2 py-2 align-top text-xs sm:text-sm">
                                   {flexRender(cell.column.columnDef.cell, cell.getContext())}
                                 </td>
                               ))}
@@ -397,7 +397,7 @@ function BucketSectionTable({
                           className="hover:bg-[var(--hover)] transition-colors"
                         >
                           {row.getVisibleCells().map((cell) => (
-                            <td key={cell.id} className="px-3 py-2.5 align-top text-sm">
+                            <td key={cell.id} className="px-2 py-2 align-top text-xs sm:text-sm">
                               {flexRender(cell.column.columnDef.cell, cell.getContext())}
                             </td>
                           ))}

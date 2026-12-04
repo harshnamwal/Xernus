@@ -234,7 +234,7 @@ export function RankPredictorForm({
         </div>
 
         {/* Category + PwD Row */}
-        <div className="grid grid-cols-1 sm:grid-cols-12 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-12 gap-4 items-end">
           <div className="sm:col-span-8 space-y-2">
             <Label htmlFor="category-select">{en.form.categoryLabel}</Label>
             <select
@@ -252,7 +252,9 @@ export function RankPredictorForm({
           </div>
 
           <div className="sm:col-span-4 space-y-2">
-            <Label id="pwd-label">{en.form.pwdLabel}</Label>
+            <Label id="pwd-label" title={en.form.pwdLabel}>
+              PwD Status
+            </Label>
             <button
               type="button"
               role="switch"
