@@ -1,0 +1,101 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+
+jobs:
+  lint-typecheck-unit:
+    name: Lint, Typecheck & Unit Tests
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Node dependencies
+        run: pnpm install --frozen-lockfile
+
+      - name: Generate Prisma client
+        run: pnpm db:generate
+
+      - name: Lint & Typecheck TypeScript
+        run: |
+          pnpm lint
+          pnpm typecheck
+
+      - name: Run Vitest unit & component tests
+        run: pnpm test
+
+      - name: Install Python pipeline dependencies
+        run: |
+          uv venv pipeline/.venv --python 3.12
+          uv pip install --python pipeline/.venv/bin/python -r pipeline/requirements.txt
+
+      - name: Lint, Typecheck & Test Python pipeline
+        run: |
+          pipeline/.venv/bin/ruff check pipeline/
+          pipeline/.venv/bin/mypy --config-file pipeline/pyproject.toml pipeline/
+          pipeline/.venv/bin/pytest pipeline/tests/
+
+  build-and-e2e:
+    name: Next.js Build & Playwright E2E
+    runs-on: ubuntu-latest
+    needs: lint-typecheck-unit
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: josaa
+          POSTGRES_PASSWORD: josaa_local_pass
+          POSTGRES_DB: josaa_finder
+        ports:
+          - "5432:5432"
+        options: >-
+          --health-cmd "pg_isready -U josaa -d josaa_finder"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://josaa:josaa_local_pass@127.0.0.1:5432/josaa_finder?schema=public
+      NEXT_PUBLIC_SITE_URL: http://127.0.0.1:3000
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - name: Install Node dependencies & Playwright Chromium
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm exec playwright install --with-deps chromium
+
+      - name: Migrate & seed PostgreSQL from processed CSVs
+        run: |
+          pnpm db:generate
+          pnpm db:migrate
+          pnpm db:seed
+
+      - name: Build Next.js production bundle
+        run: pnpm build
+
+      - name: Run Playwright E2E & axe-core accessibility suite
+        run: pnpm test:e2e

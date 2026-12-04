@@ -1,0 +1,133 @@
+name: Refresh JoSAA Data
+
+on:
+  schedule:
+    # Weekly refresh every Monday at 00:00 UTC
+    - cron: "0 0 * * 1"
+    # Daily check at 01:00 UTC; gated by repo variable JOSAA_ACTIVE == 'true'
+    - cron: "0 1 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  refresh-cutoffs:
+    name: Fetch, Parse, Validate & Refresh Cutoffs
+    runs-on: ubuntu-latest
+    if: >-
+      github.event_name == 'workflow_dispatch' ||
+      github.event.schedule == '0 0 * * 1' ||
+      (github.event.schedule == '0 1 * * *' && vars.JOSAA_ACTIVE == 'true')
+    services:
+      postgres:
+        image: postgres:16-alpine
+        env:
+          POSTGRES_USER: josaa
+          POSTGRES_PASSWORD: josaa_local_pass
+          POSTGRES_DB: josaa_finder
+        ports:
+          - "5432:5432"
+        options: >-
+          --health-cmd "pg_isready -U josaa -d josaa_finder"
+          --health-interval 5s
+          --health-timeout 5s
+          --health-retries 10
+    env:
+      DATABASE_URL: postgresql://josaa:josaa_local_pass@127.0.0.1:5432/josaa_finder?schema=public
+      NEXT_PUBLIC_SITE_URL: http://127.0.0.1:3000
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: pnpm/action-setup@v4
+        with:
+          version: 10
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: "pnpm"
+
+      - uses: astral-sh/setup-uv@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install dependencies
+        run: |
+          pnpm install --frozen-lockfile
+          pnpm exec playwright install --with-deps chromium
+          uv venv pipeline/.venv --python 3.12
+          uv pip install --python pipeline/.venv/bin/python -r pipeline/requirements.txt
+
+      - name: Cleanup cached raw files older than 365 days
+        run: find data/raw -type f ! -name '.gitkeep' -mtime +365 -delete || true
+
+      - name: Run JoSAA data acquisition, parsing, normalization & validation
+        id: pipeline
+        run: |
+          pipeline/.venv/bin/python -m pipeline.fetch_josaa --refresh
+          pipeline/.venv/bin/python -m pipeline.parse_cutoffs
+          pipeline/.venv/bin/python -m pipeline.normalize
+          pipeline/.venv/bin/python -m pipeline.validate
+
+      - name: Migrate & seed PostgreSQL and run verification suite
+        run: |
+          pnpm db:generate
+          pnpm db:migrate
+          pipeline/.venv/bin/python -m pipeline.load
+          pnpm test
+          pipeline/.venv/bin/pytest pipeline/tests/
+          pnpm build
+          pnpm test:e2e
+
+      - name: Open GitHub Issue on validation or pipeline failure
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            let report = 'No report JSON generated.';
+            if (fs.existsSync('data/processed/last_run_report.json')) {
+              report = fs.readFileSync('data/processed/last_run_report.json', 'utf8');
+            }
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `JoSAA Data Refresh Failed (${new Date().toISOString().slice(0, 10)})`,
+              body: [
+                'Automated JoSAA cutoff refresh failed during validation or verification.',
+                `Workflow run: ${context.serverUrl}/${context.repo.owner}/${context.repo.repo}/actions/runs/${context.runId}`,
+                '',
+                '### Validation Report (`data/processed/last_run_report.json`)',
+                '```json',
+                report.slice(0, 50000),
+                '```',
+              ].join('\n'),
+              labels: ['data-refresh-failure'],
+            });
+
+      - name: Commit updated data/processed snapshot if changed
+        id: commit_data
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/processed/
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          else
+            git commit -m "data: refresh cutoffs $(date -u +%Y-%m-%d)"
+            git push
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Trigger Vercel deployment hook
+        if: steps.commit_data.outputs.changed == 'true'
+        env:
+          VERCEL_DEPLOY_HOOK_URL: ${{ secrets.VERCEL_DEPLOY_HOOK_URL }}
+        run: |
+          if [ -n "$VERCEL_DEPLOY_HOOK_URL" ]; then
+            curl -fsSL -X POST "$VERCEL_DEPLOY_HOOK_URL"
+          else
+            echo "VERCEL_DEPLOY_HOOK_URL secret not configured; skipping deploy hook."
+          fi

@@ -2,7 +2,7 @@
 
 import * as React from "react";
 import { useRouter } from "next/navigation";
-import { Controller, useForm } from "react-hook-form";
+import { Controller, useForm, type SubmitHandler } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import { AlertCircle, ArrowRight, HelpCircle, RotateCcw } from "lucide-react";
 import { z } from "zod";
@@ -31,12 +31,13 @@ const formSchema = eligibleInputSchema.extend({
     .max(2500000, "Rank exceeds valid range"),
 });
 
-type FormValues = z.input<typeof formSchema>;
+type FormInput = z.input<typeof formSchema>;
+type FormOutput = z.output<typeof formSchema>;
 
 type RankPredictorFormProps = {
   availableYears: number[];
   availableRounds: number[];
-  initialValues?: Partial<FormValues>;
+  initialValues?: Partial<FormInput>;
 };
 
 export function RankPredictorForm({
@@ -58,12 +59,12 @@ export function RankPredictorForm({
     setValue,
     reset,
     formState: { errors, isSubmitting },
-  } = useForm<FormValues>({
+  } = useForm<FormInput, unknown, FormOutput>({
     resolver: zodResolver(formSchema),
     mode: "onBlur",
     defaultValues: {
       exam: initialValues?.exam ?? "JEE_MAIN",
-      rank: initialValues?.rank ?? "",
+      rank: initialValues?.rank ?? undefined,
       category: initialValues?.category ?? "GEN",
       pwd: initialValues?.pwd ?? false,
       gender: initialValues?.gender ?? "MALE",
@@ -94,8 +95,7 @@ export function RankPredictorForm({
     setValue("degrees", next, { shouldValidate: true });
   };
 
-  const onSubmit = (raw: FormValues) => {
-    const parsed = formSchema.parse(raw);
+  const onSubmit: SubmitHandler<FormOutput> = (parsed) => {
     const params = new URLSearchParams();
     params.set("exam", parsed.exam);
     params.set("rank", String(parsed.rank));
