@@ -328,9 +328,62 @@ describe("evaluateEligibility", () => {
 
     const cseOnly = evaluateEligibility(
       makeInput({ rank: 1400, round: 1, branchCodes: ["cse"], instituteTypes: ["NIT"] }),
-      rows
+      [
+        ...rows,
+        makeRow({
+          round: 2, // Should be skipped when round === 1
+          institute: { id: "nit-c", name: "NIT C", shortName: "NIT C", type: "NIT", state: "Kerala", city: null },
+          program: { id: "p-cse-r2", name: "Computer Science and Engineering", branchCode: "CSE", degree: "BTECH", durationYears: 4 },
+        }),
+        makeRow({
+          round: 1,
+          institute: { id: "nit-c", name: "NIT C", shortName: "NIT C", type: "NIT", state: "Kerala", city: null },
+          program: { id: "p-null-branch", name: "Unknown", branchCode: null, degree: "BTECH", durationYears: 4 },
+        }),
+      ]
     );
     expect(cseOnly).toHaveLength(2);
+
+    // Tie-breaker sorting: same bucket, type, tier, closeRank -> sort by institute name, program name, quota
+    const tied = evaluateEligibility(
+      makeInput({ rank: 1500, round: 1, domicileState: "Kerala" }),
+      [
+        makeRow({
+          quota: "HS",
+          openRank: 1000,
+          closeRank: 2000,
+          institute: { id: "nit-b", name: "NIT Beta", shortName: "NIT B", type: "NIT", state: "Kerala", city: null },
+          program: { id: "p1", name: "Computer Science", branchCode: "CSE", degree: "BTECH", durationYears: 4 },
+        }),
+        makeRow({
+          quota: "AI",
+          openRank: 1000,
+          closeRank: 2000,
+          institute: { id: "nit-a", name: "NIT Alpha", shortName: "NIT A", type: "NIT", state: "Kerala", city: null },
+          program: { id: "p2", name: "Information Technology", branchCode: "IT", degree: "BTECH", durationYears: 4 },
+        }),
+        makeRow({
+          quota: "HS",
+          openRank: 1000,
+          closeRank: 2000,
+          institute: { id: "nit-a", name: "NIT Alpha", shortName: "NIT A", type: "NIT", state: "Kerala", city: null },
+          program: { id: "p1", name: "Computer Science", branchCode: "CSE", degree: "BTECH", durationYears: 4 },
+        }),
+        makeRow({
+          quota: "AI",
+          openRank: 1000,
+          closeRank: 2000,
+          institute: { id: "nit-a", name: "NIT Alpha", shortName: "NIT A", type: "NIT", state: "Kerala", city: null },
+          program: { id: "p1", name: "Computer Science", branchCode: "CSE", degree: "BTECH", durationYears: 4 },
+        }),
+      ]
+    );
+    expect(tied.map((t) => `${t.institute.name}|${t.program.name}|${t.quota}`)).toEqual([
+      "NIT Alpha|Computer Science|AI",
+      "NIT Alpha|Computer Science|HS",
+      "NIT Alpha|Information Technology|AI",
+      "NIT Beta|Computer Science|HS",
+    ]);
 
     const advMatches = evaluateEligibility(
       makeInput({ exam: "JEE_ADVANCED", rank: 50, round: 1 }),
@@ -346,5 +399,28 @@ describe("evaluateEligibility", () => {
     );
     expect(advMatches).toHaveLength(1);
     expect(advMatches[0]?.bucket).toBe("POSSIBLE");
+
+    // Prestige tier ordering within same bucket and institute type (CSE before ECE before ME)
+    const tierOrder = evaluateEligibility(
+      makeInput({ rank: 1500, round: 1, instituteTypes: ["NIT"] }),
+      [
+        makeRow({
+          program: { id: "p-ee", name: "Electrical Engineering", branchCode: "EE", degree: "BTECH", durationYears: 4 },
+          openRank: 500,
+          closeRank: 2000,
+        }),
+        makeRow({
+          program: { id: "p-cse", name: "Computer Science and Engineering", branchCode: "CSE", degree: "BTECH", durationYears: 4 },
+          openRank: 500,
+          closeRank: 3000,
+        }),
+        makeRow({
+          program: { id: "p-ece", name: "Electronics and Communication Engineering", branchCode: "ECE", degree: "BTECH", durationYears: 4 },
+          openRank: 500,
+          closeRank: 2500,
+        }),
+      ]
+    );
+    expect(tierOrder.map((m) => m.program.branchCode)).toEqual(["CSE", "ECE", "EE"]);
   });
 });

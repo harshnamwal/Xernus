@@ -163,9 +163,9 @@ export function getProgramPrestigeTier(
   programName: string
 ): number {
   if (branchCode) {
-    const code = branchCode.toUpperCase();
-    if (code in PRESTIGE_BRANCH_TIERS) {
-      return PRESTIGE_BRANCH_TIERS[code] ?? 5;
+    const tier = PRESTIGE_BRANCH_TIERS[branchCode.toUpperCase()];
+    if (tier !== undefined) {
+      return tier;
     }
   }
   const lower = programName.toLowerCase();
@@ -198,9 +198,9 @@ function compareMatches(a: Match, b: Match): number {
   if (tierDiff !== 0) return tierDiff;
 
   // More selective programs (lower numeric closing rank) appear first.
-  const aClose = a.closeRank ?? Number.MAX_SAFE_INTEGER;
-  const bClose = b.closeRank ?? Number.MAX_SAFE_INTEGER;
-  if (aClose !== bClose) return aClose - bClose;
+  if (a.closeRank !== b.closeRank) {
+    return Number(a.closeRank) - Number(b.closeRank);
+  }
 
   const instDiff = a.institute.name.localeCompare(b.institute.name);
   if (instDiff !== 0) return instDiff;
