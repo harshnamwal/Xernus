@@ -1,13 +1,7 @@
 import type { NextRequest } from "next/server";
 import { NextResponse } from "next/server";
-import type { Prisma } from "@prisma/client";
-import { prisma } from "@/lib/db";
-import {
-  evaluateEligibility,
-  getEligibleRowGenders,
-  getEligibleSeatTypes,
-  type CutoffRow,
-} from "@/lib/eligibility";
+import { queryCutoffsForEligibility } from "@/lib/cutoff-query";
+import { evaluateEligibility } from "@/lib/eligibility";
 import {
   eligiblePaginationSchema,
   parseEligibleSearchParams,
@@ -52,138 +46,8 @@ export async function GET(req: NextRequest) {
   const input = parsedInput.data;
   const { page, limit } = parsedPage.data;
 
-  const expectedRankBasis =
-    input.exam === "JEE_ADVANCED" ? "JEE_ADV_AIR" : "JEE_MAIN_CRL";
-  const allowedSeatTypes = getEligibleSeatTypes(input.category, input.pwd);
-  const allowedGenders = getEligibleRowGenders(input.gender);
-  // Pre-filter closing rank by exact integer floor of rank / 1.05 to keep Postgres fast
-  const minCloseRank = Math.floor((input.rank * 100) / 105);
-
-  const programFilter: Prisma.ProgramWhereInput | undefined =
-    input.degrees || input.branchCodes
-      ? {
-          ...(input.degrees ? { degree: { in: input.degrees } } : {}),
-          ...(input.branchCodes
-            ? {
-                branchCode: {
-                  in: input.branchCodes.map((b) => b.toUpperCase()),
-                  mode: "insensitive",
-                },
-              }
-            : {}),
-        }
-      : undefined;
-
-  const baseWhere: Prisma.CutoffWhereInput = {
-    year: input.year,
-    rankBasis: expectedRankBasis,
-    seatType: { in: allowedSeatTypes },
-    gender: { in: allowedGenders },
-    institute: {
-      type: { in: input.instituteTypes },
-    },
-    ...(programFilter ? { program: programFilter } : {}),
-  };
-
   try {
-    let dbRows: CutoffRow[] = [];
-
-    if (input.round !== "ALL") {
-      const rows = await prisma.cutoff.findMany({
-        where: {
-          ...baseWhere,
-          round: input.round,
-          closeRank: { gte: minCloseRank },
-        },
-        select: {
-          year: true,
-          round: true,
-          quota: true,
-          seatType: true,
-          gender: true,
-          openRank: true,
-          closeRank: true,
-          rankBasis: true,
-          sourceFile: true,
-          sourceSha256: true,
-          sourceUrl: true,
-          institute: {
-            select: {
-              id: true,
-              name: true,
-              shortName: true,
-              type: true,
-              state: true,
-              city: true,
-            },
-          },
-          program: {
-            select: {
-              id: true,
-              name: true,
-              branchCode: true,
-              degree: true,
-              durationYears: true,
-            },
-          },
-        },
-      });
-      dbRows = rows;
-    } else {
-      // First locate qualifying programIds with closeRank >= minCloseRank in ANY round,
-      // then pull all rounds for those programs so the full round trend is accurate.
-      const qualifyingProgs = await prisma.cutoff.findMany({
-        where: {
-          ...baseWhere,
-          closeRank: { gte: minCloseRank },
-        },
-        select: { programId: true },
-        distinct: ["programId"],
-      });
-
-      const qualifyingIds = qualifyingProgs.map((p) => p.programId);
-      if (qualifyingIds.length > 0) {
-        dbRows = await prisma.cutoff.findMany({
-          where: {
-            ...baseWhere,
-            programId: { in: qualifyingIds },
-          },
-          select: {
-            year: true,
-            round: true,
-            quota: true,
-            seatType: true,
-            gender: true,
-            openRank: true,
-            closeRank: true,
-            rankBasis: true,
-            sourceFile: true,
-            sourceSha256: true,
-            sourceUrl: true,
-            institute: {
-              select: {
-                id: true,
-                name: true,
-                shortName: true,
-                type: true,
-                state: true,
-                city: true,
-              },
-            },
-            program: {
-              select: {
-                id: true,
-                name: true,
-                branchCode: true,
-                degree: true,
-                durationYears: true,
-              },
-            },
-          },
-        });
-      }
-    }
-
+    const dbRows = await queryCutoffsForEligibility(input);
     const allMatches = evaluateEligibility(input, dbRows);
 
     const counts = {

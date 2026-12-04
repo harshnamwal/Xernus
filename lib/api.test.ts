@@ -4,13 +4,16 @@ import { checkInMemoryRateLimit, resetInMemoryRateLimiter } from "./rate-limit";
 
 const mockFindManyCutoff = vi.fn();
 const mockCountCutoff = vi.fn();
+const mockQueryRaw = vi.fn();
 const mockFindFirstDataRun = vi.fn();
 const mockFindManyInstitute = vi.fn();
 const mockCountInstitute = vi.fn();
 const mockFindUniqueInstitute = vi.fn();
+const mockFindManyProgram = vi.fn();
 
 vi.mock("@/lib/db", () => ({
   prisma: {
+    $queryRaw: mockQueryRaw,
     cutoff: {
       findMany: mockFindManyCutoff,
       count: mockCountCutoff,
@@ -22,6 +25,9 @@ vi.mock("@/lib/db", () => ({
       findMany: mockFindManyInstitute,
       count: mockCountInstitute,
       findUnique: mockFindUniqueInstitute,
+    },
+    program: {
+      findMany: mockFindManyProgram,
     },
   },
 }));
@@ -73,66 +79,70 @@ describe("API routes validation, headers, pagination, and rate limiting", () => 
   });
 
   it("GET /api/eligible returns paginated matches and counts with Cache-Control", async () => {
-    mockFindManyCutoff
-      .mockResolvedValueOnce([{ programId: "p1" }, { programId: "p2" }])
-      .mockResolvedValueOnce([
-        {
-          year: 2025,
-          round: 1,
-          quota: "OS",
-          seatType: "OBC-NCL",
-          gender: "GN",
-          openRank: 10000,
-          closeRank: 18000,
-          rankBasis: "JEE_MAIN_CRL",
-          sourceFile: "r1.html",
-          sourceSha256: "sha1",
-          sourceUrl: "https://josaa.nic.in",
-          institute: {
-            id: "nit-trichy",
-            name: "National Institute of Technology, Tiruchirappalli",
-            shortName: "NIT Trichy",
-            type: "NIT",
-            state: "Tamil Nadu",
-            city: "Tiruchirappalli",
-          },
-          program: {
-            id: "p1",
-            name: "Computer Science and Engineering",
-            branchCode: "CSE",
-            degree: "BTECH",
-            durationYears: 4,
-          },
-        },
-        {
-          year: 2025,
-          round: 1,
-          quota: "OS",
-          seatType: "OBC-NCL",
-          gender: "GN",
-          openRank: 16000,
-          closeRank: 24000,
-          rankBasis: "JEE_MAIN_CRL",
-          sourceFile: "r1.html",
-          sourceSha256: "sha1",
-          sourceUrl: "https://josaa.nic.in",
-          institute: {
-            id: "nit-warangal",
-            name: "National Institute of Technology, Warangal",
-            shortName: "NIT Warangal",
-            type: "NIT",
-            state: "Telangana",
-            city: "Warangal",
-          },
-          program: {
-            id: "p2",
-            name: "Mechanical Engineering",
-            branchCode: "ME",
-            degree: "BTECH",
-            durationYears: 4,
-          },
-        },
-      ]);
+    mockFindManyInstitute.mockResolvedValueOnce([
+      {
+        id: "nit-trichy",
+        name: "National Institute of Technology, Tiruchirappalli",
+        shortName: "NIT Trichy",
+        type: "NIT",
+        state: "Tamil Nadu",
+        city: "Tiruchirappalli",
+      },
+      {
+        id: "nit-warangal",
+        name: "National Institute of Technology, Warangal",
+        shortName: "NIT Warangal",
+        type: "NIT",
+        state: "Telangana",
+        city: "Warangal",
+      },
+    ]);
+    mockFindManyProgram.mockResolvedValueOnce([
+      {
+        id: "p1",
+        instituteId: "nit-trichy",
+        name: "Computer Science and Engineering",
+        branchCode: "CSE",
+        degree: "BTECH",
+        durationYears: 4,
+      },
+      {
+        id: "p2",
+        instituteId: "nit-warangal",
+        name: "Mechanical Engineering",
+        branchCode: "ME",
+        degree: "BTECH",
+        durationYears: 4,
+      },
+    ]);
+    mockQueryRaw.mockResolvedValueOnce([
+      {
+        instituteId: "nit-trichy",
+        programId: "p1",
+        quota: "OS",
+        seatType: "OBC-NCL",
+        gender: "GN",
+        rounds: [1],
+        opens: [10000],
+        closes: [18000],
+        sfiles: ["r1.html"],
+        sshas: ["sha1"],
+        surls: ["https://josaa.nic.in"],
+      },
+      {
+        instituteId: "nit-warangal",
+        programId: "p2",
+        quota: "OS",
+        seatType: "OBC-NCL",
+        gender: "GN",
+        rounds: [1],
+        opens: [16000],
+        closes: [24000],
+        sfiles: ["r1.html"],
+        sshas: ["sha1"],
+        surls: ["https://josaa.nic.in"],
+      },
+    ]);
 
     const { GET } = await import("@/app/api/eligible/route");
     const req = new NextRequest(

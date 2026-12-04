@@ -89,6 +89,7 @@ model Cutoff {
 
   @@unique([year, round, programId, quota, seatType, gender])
   @@index([year, round, rankBasis, seatType, quota])
+  @@index([year, rankBasis, seatType, gender, closeRank])
   @@index([instituteId, year, round])
 }
 
