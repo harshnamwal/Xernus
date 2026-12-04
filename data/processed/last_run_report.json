@@ -1,0 +1,105 @@
+{
+  "status": "SUCCESS",
+  "timestamp": "2026-12-04T07:04:44.499001+00:00",
+  "errors": [],
+  "counts": {
+    "institutes": 138,
+    "programs": 1084,
+    "cutoffs": 194328
+  },
+  "summary": {
+    "total_rows": 194328,
+    "duplicate_count": 0,
+    "row_validation_errors": 0,
+    "round_counts": {
+      "2024-R1": 11687,
+      "2024-R2": 11377,
+      "2024-R3": 11307,
+      "2024-R4": 11281,
+      "2024-R5": 11261,
+      "2025-R1": 12274,
+      "2025-R2": 12046,
+      "2025-R3": 11981,
+      "2025-R4": 11973,
+      "2025-R5": 11965,
+      "2025-R6": 11944,
+      "2026-R1": 13292,
+      "2026-R2": 13047,
+      "2026-R3": 12989,
+      "2026-R4": 12968,
+      "2026-R5": 12936
+    },
+    "yoy_checks": [
+      {
+        "year": 2025,
+        "round": 1,
+        "count": 12274,
+        "prev_year_count": 11687,
+        "diff_pct": 5.02
+      },
+      {
+        "year": 2025,
+        "round": 2,
+        "count": 12046,
+        "prev_year_count": 11377,
+        "diff_pct": 5.88
+      },
+      {
+        "year": 2025,
+        "round": 3,
+        "count": 11981,
+        "prev_year_count": 11307,
+        "diff_pct": 5.96
+      },
+      {
+        "year": 2025,
+        "round": 4,
+        "count": 11973,
+        "prev_year_count": 11281,
+        "diff_pct": 6.13
+      },
+      {
+        "year": 2025,
+        "round": 5,
+        "count": 11965,
+        "prev_year_count": 11261,
+        "diff_pct": 6.25
+      },
+      {
+        "year": 2026,
+        "round": 1,
+        "count": 13292,
+        "prev_year_count": 12274,
+        "diff_pct": 8.29
+      },
+      {
+        "year": 2026,
+        "round": 2,
+        "count": 13047,
+        "prev_year_count": 12046,
+        "diff_pct": 8.31
+      },
+      {
+        "year": 2026,
+        "round": 3,
+        "count": 12989,
+        "prev_year_count": 11981,
+        "diff_pct": 8.41
+      },
+      {
+        "year": 2026,
+        "round": 4,
+        "count": 12968,
+        "prev_year_count": 11973,
+        "diff_pct": 8.31
+      },
+      {
+        "year": 2026,
+        "round": 5,
+        "count": 12936,
+        "prev_year_count": 11965,
+        "diff_pct": 8.12
+      }
+    ]
+  }
+}

@@ -1,0 +1,139 @@
+institute_id,name,short_name,type,state,city,website
+iit-bhubaneswar,Indian Institute of Technology Bhubaneswar,IIT Bhubaneswar,IIT,Odisha,Bhubaneswar,https://www.iitbbs.ac.in
+iit-bombay,Indian Institute of Technology Bombay,IIT Bombay,IIT,Maharashtra,Mumbai,https://www.iitb.ac.in
+iit-mandi,Indian Institute of Technology Mandi,IIT Mandi,IIT,Himachal Pradesh,Mandi,https://www.iitmandi.ac.in
+iit-delhi,Indian Institute of Technology Delhi,IIT Delhi,IIT,Delhi,New Delhi,https://www.iitd.ac.in
+iit-indore,Indian Institute of Technology Indore,IIT Indore,IIT,Madhya Pradesh,Indore,https://www.iiti.ac.in
+iit-kharagpur,Indian Institute of Technology Kharagpur,IIT Kharagpur,IIT,West Bengal,Kharagpur,https://www.iitkgp.ac.in
+iit-hyderabad,Indian Institute of Technology Hyderabad,IIT Hyderabad,IIT,Telangana,Hyderabad,https://www.iith.ac.in
+iit-jodhpur,Indian Institute of Technology Jodhpur,IIT Jodhpur,IIT,Rajasthan,Jodhpur,https://www.iitj.ac.in
+iit-kanpur,Indian Institute of Technology Kanpur,IIT Kanpur,IIT,Uttar Pradesh,Kanpur,https://www.iitk.ac.in
+iit-madras,Indian Institute of Technology Madras,IIT Madras,IIT,Tamil Nadu,Chennai,https://www.iitm.ac.in
+iit-gandhinagar,Indian Institute of Technology Gandhinagar,IIT Gandhinagar,IIT,Gujarat,Gandhinagar,https://www.iitgn.ac.in
+iit-patna,Indian Institute of Technology Patna,IIT Patna,IIT,Bihar,Patna,https://www.iitp.ac.in
+iit-roorkee,Indian Institute of Technology Roorkee,IIT Roorkee,IIT,Uttarakhand,Roorkee,https://www.iitr.ac.in
+iit-ism-dhanbad,Indian Institute of Technology (ISM) Dhanbad,IIT (ISM) Dhanbad,IIT,Jharkhand,Dhanbad,https://www.iitism.ac.in
+iit-ropar,Indian Institute of Technology Ropar,IIT Ropar,IIT,Punjab,Rupnagar,https://www.iitrpr.ac.in
+iit-bhu-varanasi,Indian Institute of Technology (BHU) Varanasi,IIT (BHU) Varanasi,IIT,Uttar Pradesh,Varanasi,https://www.iitbhu.ac.in
+iit-guwahati,Indian Institute of Technology Guwahati,IIT Guwahati,IIT,Assam,Guwahati,https://www.iitg.ac.in
+iit-bhilai,Indian Institute of Technology Bhilai,IIT Bhilai,IIT,Chhattisgarh,Bhilai,https://www.iitbhilai.ac.in
+iit-goa,Indian Institute of Technology Goa,IIT Goa,IIT,Goa,Ponda,https://www.iitgoa.ac.in
+iit-palakkad,Indian Institute of Technology Palakkad,IIT Palakkad,IIT,Kerala,Palakkad,https://iitpkd.ac.in
+iit-tirupati,Indian Institute of Technology Tirupati,IIT Tirupati,IIT,Andhra Pradesh,Tirupati,https://www.iittp.ac.in
+iit-jammu,Indian Institute of Technology Jammu,IIT Jammu,IIT,Jammu and Kashmir,Jammu,https://iitjammu.ac.in
+iit-dharwad,Indian Institute of Technology Dharwad,IIT Dharwad,IIT,Karnataka,Dharwad,https://www.iitdh.ac.in
+nit-jalandhar,"Dr. B R Ambedkar National Institute of Technology, Jalandhar",NIT Jalandhar,NIT,Punjab,Jalandhar,https://www.nitj.ac.in
+mnit-jaipur,Malaviya National Institute of Technology Jaipur,MNIT Jaipur,NIT,Rajasthan,Jaipur,https://www.mnit.ac.in
+manit-bhopal,Maulana Azad National Institute of Technology Bhopal,MANIT Bhopal,NIT,Madhya Pradesh,Bhopal,https://www.manit.ac.in
+mnnit-allahabad,Motilal Nehru National Institute of Technology Allahabad,MNNIT Allahabad,NIT,Uttar Pradesh,Prayagraj,https://www.mnnit.ac.in
+nit-agartala,National Institute of Technology Agartala,NIT Agartala,NIT,Tripura,Agartala,https://www.nita.ac.in
+nit-calicut,National Institute of Technology Calicut,NIT Calicut,NIT,Kerala,Kozhikode,https://www.nitc.ac.in
+nit-delhi,National Institute of Technology Delhi,NIT Delhi,NIT,Delhi,New Delhi,https://www.nitdelhi.ac.in
+nit-durgapur,National Institute of Technology Durgapur,NIT Durgapur,NIT,West Bengal,Durgapur,https://www.nitdgp.ac.in
+nit-goa,National Institute of Technology Goa,NIT Goa,NIT,Goa,Ponda,https://www.nitgoa.ac.in
+nit-hamirpur,National Institute of Technology Hamirpur,NIT Hamirpur,NIT,Himachal Pradesh,Hamirpur,https://www.nith.ac.in
+nitk-surathkal,"National Institute of Technology Karnataka, Surathkal",NITK Surathkal,NIT,Karnataka,Mangaluru,https://www.nitk.ac.in
+nit-meghalaya,National Institute of Technology Meghalaya,NIT Meghalaya,NIT,Meghalaya,Sohra,https://www.nitm.ac.in
+nit-nagaland,National Institute of Technology Nagaland,NIT Nagaland,NIT,Nagaland,Dimapur,https://nitnagaland.ac.in
+nit-patna,National Institute of Technology Patna,NIT Patna,NIT,Bihar,Patna,https://www.nitp.ac.in
+nit-puducherry,National Institute of Technology Puducherry,NIT Puducherry,NIT,Puducherry,Karaikal,https://www.nitpy.ac.in
+nit-raipur,National Institute of Technology Raipur,NIT Raipur,NIT,Chhattisgarh,Raipur,https://www.nitrr.ac.in
+nit-sikkim,National Institute of Technology Sikkim,NIT Sikkim,NIT,Sikkim,Ravangla,https://www.nitsikkim.ac.in
+nit-arunachal-pradesh,National Institute of Technology Arunachal Pradesh,NIT Arunachal Pradesh,NIT,Arunachal Pradesh,Jote,https://www.nitap.ac.in
+nit-jamshedpur,"National Institute of Technology, Jamshedpur",NIT Jamshedpur,NIT,Jharkhand,Jamshedpur,https://www.nitjsr.ac.in
+nit-kurukshetra,"National Institute of Technology, Kurukshetra",NIT Kurukshetra,NIT,Haryana,Kurukshetra,https://www.nitkkr.ac.in
+nit-manipur,"National Institute of Technology, Manipur",NIT Manipur,NIT,Manipur,Imphal,https://www.nitmanipur.ac.in
+nit-mizoram,"National Institute of Technology, Mizoram",NIT Mizoram,NIT,Mizoram,Aizawl,https://www.nitmz.ac.in
+nit-rourkela,"National Institute of Technology, Rourkela",NIT Rourkela,NIT,Odisha,Rourkela,https://www.nitrkl.ac.in
+nit-silchar,"National Institute of Technology, Silchar",NIT Silchar,NIT,Assam,Silchar,https://www.nits.ac.in
+nit-srinagar,"National Institute of Technology, Srinagar",NIT Srinagar,NIT,Jammu and Kashmir,Srinagar,https://nitsri.ac.in
+nit-trichy,"National Institute of Technology, Tiruchirappalli",NIT Trichy,NIT,Tamil Nadu,Tiruchirappalli,https://www.nitt.edu
+nit-uttarakhand,"National Institute of Technology, Uttarakhand",NIT Uttarakhand,NIT,Uttarakhand,Srinagar,https://www.nituk.ac.in
+nit-warangal,"National Institute of Technology, Warangal",NIT Warangal,NIT,Telangana,Warangal,https://www.nitw.ac.in
+svnit-surat,"Sardar Vallabhbhai National Institute of Technology, Surat",SVNIT Surat,NIT,Gujarat,Surat,https://www.svnit.ac.in
+vnit-nagpur,"Visvesvaraya National Institute of Technology, Nagpur",VNIT Nagpur,NIT,Maharashtra,Nagpur,https://www.vnit.ac.in
+nit-andhra-pradesh,"National Institute of Technology, Andhra Pradesh",NIT Andhra Pradesh,NIT,Andhra Pradesh,Tadepalligudem,https://www.nitandhra.ac.in
+iiest-shibpur,"Indian Institute of Engineering Science and Technology, Shibpur",IIEST Shibpur,NIT,West Bengal,Howrah,https://www.iiests.ac.in
+abv-iiitm-gwalior,Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior,ABV-IIITM Gwalior,IIIT,Madhya Pradesh,Gwalior,https://www.iiitm.ac.in
+iiit-kota,"Indian Institute of Information Technology (IIIT) Kota, Rajasthan",IIIT Kota,IIIT,Rajasthan,Kota,https://www.iiitkota.ac.in
+iiit-guwahati,Indian Institute of Information Technology Guwahati,IIIT Guwahati,IIIT,Assam,Guwahati,https://www.iiitg.ac.in
+iiit-kalyani,"Indian Institute of Information Technology (IIIT) Kalyani, West Bengal",IIIT Kalyani,IIIT,West Bengal,Kalyani,https://www.iiitkalyani.ac.in
+iiit-sonepat,"Indian Institute of Information Technology (IIIT) Kilohrad, Sonepat, Haryana",IIIT Sonepat,IIIT,Haryana,Sonepat,https://www.iiitsonepat.ac.in
+iiit-una,"Indian Institute of Information Technology (IIIT) Una, Himachal Pradesh",IIIT Una,IIIT,Himachal Pradesh,Una,https://www.iiitu.ac.in
+iiit-sri-city,"Indian Institute of Information Technology (IIIT), Sri City, Chittoor",IIIT Sri City,IIIT,Andhra Pradesh,Sri City,https://www.iiits.ac.in
+iiit-vadodara,"Indian Institute of Information Technology (IIIT), Vadodara, Gujarat",IIIT Vadodara,IIIT,Gujarat,Gandhinagar,https://www.iiitvadodara.ac.in
+iiit-allahabad,"Indian Institute of Information Technology, Allahabad",IIIT Allahabad,IIIT,Uttar Pradesh,Prayagraj,https://www.iiita.ac.in
+iiitdm-kancheepuram,"Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram",IIITDM Kancheepuram,IIIT,Tamil Nadu,Chennai,https://www.iiitdm.ac.in
+iiitdm-jabalpur,"Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur",IIITDM Jabalpur,IIIT,Madhya Pradesh,Jabalpur,https://www.iiitdmj.ac.in
+iiit-manipur,Indian Institute of Information Technology Senapati Manipur,IIIT Manipur,IIIT,Manipur,Imphal,https://www.iiitmanipur.ac.in
+iiit-trichy,Indian Institute of Information Technology Tiruchirappalli,IIIT Trichy,IIIT,Tamil Nadu,Tiruchirappalli,https://www.iiitt.ac.in
+iiit-lucknow,Indian Institute of Information Technology Lucknow,IIIT Lucknow,IIIT,Uttar Pradesh,Lucknow,https://iiitl.ac.in
+iiit-dharwad,Indian Institute of Information Technology (IIIT) Dharwad,IIIT Dharwad,IIIT,Karnataka,Dharwad,https://www.iiitdwd.ac.in
+iiitdm-kurnool,"Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh",IIITDM Kurnool,IIIT,Andhra Pradesh,Kurnool,https://www.iiitk.ac.in
+iiit-kottayam,Indian Institute of Information Technology (IIIT) Kottayam,IIIT Kottayam,IIIT,Kerala,Kottayam,https://www.iiitkottayam.ac.in
+iiit-ranchi,Indian Institute of Information Technology (IIIT) Ranchi,IIIT Ranchi,IIIT,Jharkhand,Ranchi,https://www.iiitranchi.ac.in
+iiit-nagpur,Indian Institute of Information Technology (IIIT) Nagpur,IIIT Nagpur,IIIT,Maharashtra,Nagpur,https://www.iiitn.ac.in
+iiit-pune,Indian Institute of Information Technology (IIIT) Pune,IIIT Pune,IIIT,Maharashtra,Pune,https://iiitp.ac.in
+iiit-bhagalpur,Indian Institute of Information Technology Bhagalpur,IIIT Bhagalpur,IIIT,Bihar,Bhagalpur,https://iiitbh.ac.in
+iiit-bhopal,Indian Institute of Information Technology Bhopal,IIIT Bhopal,IIIT,Madhya Pradesh,Bhopal,https://www.iiitbhopal.ac.in
+iiit-surat,Indian Institute of Information Technology Surat,IIIT Surat,IIIT,Gujarat,Surat,https://www.iiitsurat.ac.in
+iiit-agartala,"Indian Institute of Information Technology, Agartala",IIIT Agartala,IIIT,Tripura,Agartala,https://www.iiitagartala.ac.in
+iiit-raichur,"Indian Institute of Information Technology, Raichur, Karnataka",IIIT Raichur,IIIT,Karnataka,Raichur,https://iiitr.ac.in
+iiitv-icd-diu,"Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)",IIITV-ICD Diu,IIIT,Dadra and Nagar Haveli and Daman and Diu,Diu,https://diu.iiitvadodara.ac.in
+assam-university-silchar,"Assam University, Silchar",Assam University Silchar,GFTI,Assam,Silchar,https://www.aus.ac.in
+bit-mesra,"Birla Institute of Technology, Mesra, Ranchi",BIT Mesra,GFTI,Jharkhand,Ranchi,https://www.bitmesra.ac.in
+gkv-haridwar,"Gurukula Kangri Vishwavidyalaya, Haridwar",GKV Haridwar,GFTI,Uttarakhand,Haridwar,https://www.gkv.ac.in
+iict-bhadohi,"Indian Institute of Carpet Technology, Bhadohi",IICT Bhadohi,GFTI,Uttar Pradesh,Bhadohi,https://www.iict.ac.in
+iitram-ahmedabad,"Institute of Infrastructure, Technology, Research and Management-Ahmedabad",IITRAM Ahmedabad,GFTI,Gujarat,Ahmedabad,https://www.iitram.ac.in
+ggu-bilaspur,"School of Studies of Engineering and Technology, Guru Ghasidas Vishwavidyalaya, Bilaspur",GGU Bilaspur,GFTI,Chhattisgarh,Bilaspur,https://www.ggu.ac.in
+jkiapt-allahabad,"J.K. Institute of Applied Physics & Technology, Department of Electronics & Communication, University of Allahabad- Allahabad",JKIAPT Allahabad,GFTI,Uttar Pradesh,Prayagraj,https://www.jkinstitute.ac.in
+nielit-aurangabad,"National Institute of Electronics and Information Technology, Aurangabad (Maharashtra)",NIELIT Aurangabad,GFTI,Maharashtra,Chhatrapati Sambhajinagar,https://nielit.gov.in/aurangabad
+niamt-ranchi,"National Institute of Advanced Manufacturing Technology, Ranchi",NIAMT Ranchi,GFTI,Jharkhand,Ranchi,https://www.niamt.ac.in
+sliet-longowal,Sant Longowal Institute of Engineering and Technology,SLIET Longowal,GFTI,Punjab,Longowal,https://www.sliet.ac.in
+mizoram-university,"Mizoram University, Aizawl",Mizoram University,GFTI,Mizoram,Aizawl,https://www.mzu.edu.in
+tezpur-university,"School of Engineering, Tezpur University, Napaam, Tezpur",Tezpur University,GFTI,Assam,Tezpur,https://www.tezu.ernet.in
+spa-bhopal,"School of Planning & Architecture, Bhopal",SPA Bhopal,GFTI,Madhya Pradesh,Bhopal,https://spabhopal.ac.in
+spa-delhi,"School of Planning & Architecture, New Delhi",SPA Delhi,GFTI,Delhi,New Delhi,https://spa.ac.in
+spa-vijayawada,School of Planning & Architecture: Vijayawada,SPA Vijayawada,GFTI,Andhra Pradesh,Vijayawada,https://www.spav.ac.in
+smvdu-katra,"Shri Mata Vaishno Devi University, Katra, Jammu & Kashmir",SMVDU Katra,GFTI,Jammu and Kashmir,Katra,https://www.smvdu.ac.in
+iiit-naya-raipur,"International Institute of Information Technology, Naya Raipur",IIIT Naya Raipur,GFTI,Chhattisgarh,Naya Raipur,https://www.iiitnr.ac.in
+university-of-hyderabad,University of Hyderabad,University of Hyderabad,GFTI,Telangana,Hyderabad,https://www.uohyd.ac.in
+pec-chandigarh,"Punjab Engineering College, Chandigarh",PEC Chandigarh,GFTI,Chandigarh,Chandigarh,https://pec.ac.in
+jnu-delhi,"Jawaharlal Nehru University, Delhi",JNU Delhi,GFTI,Delhi,New Delhi,https://soe.jnu.ac.in/home
+iiit-bhubaneswar,"International Institute of Information Technology, Bhubaneswar",IIIT Bhubaneswar,GFTI,Odisha,Bhubaneswar,https://www.iiit-bh.ac.in
+cit-kokrajhar,"Central institute of Technology Kokrajar, Assam",CIT Kokrajhar,GFTI,Assam,Kokrajhar,https://www.cit.ac.in
+ptu-puducherry,"Puducherry Technological University, Puducherry",PTU Puducherry,GFTI,Puducherry,Puducherry,https://www.ptuniv.edu.in
+gkciet-malda,"Ghani Khan Choudhary Institute of Engineering and Technology, Malda, West Bengal",GKCIET Malda,GFTI,West Bengal,Malda,https://www.gkciet.ac.in
+cu-rajasthan,"Central University of Rajasthan, Rajasthan",CU Rajasthan,GFTI,Rajasthan,Ajmer,https://www.curaj.ac.in
+niftem-kundli,"National Institute of Food Technology Entrepreneurship and Management, Kundli",NIFTEM Kundli,GFTI,Haryana,Sonepat,https://www.niftem.ac.in
+niftem-thanjavur,"National Institute of Food Technology Entrepreneurship and Management, Thanjavur",NIFTEM Thanjavur,GFTI,Tamil Nadu,Thanjavur,https://niftem-t.ac.in
+nerist-nirjuli,"North Eastern Regional Institute of Science and Technology, Nirjuli-791109 (Itanagar),Arunachal Pradesh",NERIST Nirjuli,GFTI,Arunachal Pradesh,Itanagar,https://nerist.ac.in
+iiht-varanasi,"Indian Institute of Handloom Technology(IIHT), Varanasi",IIHT Varanasi,GFTI,Uttar Pradesh,Varanasi,https://www.iihtvaranasi.edu.in
+csvtu-bhilai,"Chhattisgarh Swami Vivekanada Technical University, Bhilai (CSVTU Bhilai)",CSVTU Bhilai,GFTI,Chhattisgarh,Bhilai,https://csvtu.ac.in/ew/
+ict-ioc-bhubaneswar,"Institute of Chemical Technology, Mumbai: Indian Oil Odisha Campus, Bhubaneswar",ICT-IOC Bhubaneswar,GFTI,Odisha,Bhubaneswar,https://iocb.ictmumbai.edu.in
+nehu-shillong,"North-Eastern Hill University, Shillong",NEHU Shillong,GFTI,Meghalaya,Shillong,https://nehu.ac.in
+cu-jammu,Central University of Jammu,CU Jammu,GFTI,Jammu and Kashmir,Samba,https://www.cujammu.ac.in
+iet-sagar-dhsgsu,"Institute of Engineering and Technology, Dr. H. S. Gour University. Sagar (A Central University)",IET Sagar (DHSGSU),GFTI,Madhya Pradesh,Sagar,https://dhsgsu.edu.in
+cu-haryana,Central University of Haryana,CU Haryana,GFTI,Haryana,Mahendergarh,https://www.cuh.ac.in
+bit-deoghar,"Birla Institute of Technology, Deoghar Off-Campus",BIT Deoghar,GFTI,Jharkhand,Deoghar,https://bitmesra.ac.in/4
+bit-patna,"Birla Institute of Technology, Patna Off-Campus",BIT Patna,GFTI,Bihar,Patna,https://bitmesra.ac.in/bitpatna
+iiht-salem,"Indian Institute of Handloom Technology, Salem",IIHT Salem,GFTI,Tamil Nadu,Salem,https://www.iihtsalem.edu.in
+gsv-vadodara,"Gati Shakti Vishwavidyalaya, Vadodara",GSV Vadodara,GFTI,Gujarat,Vadodara,https://gsv.ac.in
+cu-jharkhand,CU Jharkhand,CU Jharkhand,GFTI,Jharkhand,Ranchi,https://cuj.ac.in
+nielit-ropar,"National Institute of Electronics and Information Technology, Ropar (Punjab)",NIELIT Ropar,GFTI,Punjab,Rupnagar,https://nielit.gov.in
+nielit-patna,"National Institute of Electronics and Information Technology, Patna (Bihar)",NIELIT Patna,GFTI,Bihar,Patna,https://nielit.gov.in/patna/index.php
+nielit-ajmer,"National Institute of Electronics and Information Technology, Ajmer (Rajasthan)",NIELIT Ajmer,GFTI,Rajasthan,Ajmer,https://nielit.gov.in/ajmer/index.php
+nielit-gorakhpur,"National Institute of Electronics and Information Technology, Gorakhpur (UP)",NIELIT Gorakhpur,GFTI,Uttar Pradesh,Gorakhpur,https://nielit.gov.in/gorakhpur/index.php
+rgnau-amethi,"Rajiv Gandhi National Aviation University, Fursatganj, Amethi (UP)",RGNAU Amethi,GFTI,Uttar Pradesh,Amethi,https://www.rgnau.ac.in
+iust-kashmir,Islamic University of Science and Technology Kashmir,IUST Kashmir,GFTI,Jammu and Kashmir,Awantipora,https://www.iust.ac.in
+sgsits-indore,Shri G. S. Institute of Technology and Science Indore,SGSITS Indore,GFTI,Madhya Pradesh,Indore,https://sgsits.ac.in
+iisc-bangalore,"Indian Institute of Science, Bangalore",IISc Bangalore,GFTI,Karnataka,Bengaluru,https://iisc.ac.in
+nitttr-bhopal,National Institute of Technical Teachers Training and Research Bhopal,NITTTR Bhopal,GFTI,Madhya Pradesh,Bhopal,https://www.nitttrbpl.ac.in
+cu-karnataka,Central University of Karnataka,CU Karnataka,GFTI,Karnataka,Kalaburagi,https://www.cuk.ac.in
+nielit-agartala,"National Institute of Electronics and Information Technology, Agartala",NIELIT Agartala,GFTI,Tripura,Agartala,https://www.nielit.gov.in/agartala/index.php
+nielit-aizawl,"National Institute of Electronics and Information Technology, Aizawl",NIELIT Aizawl,GFTI,Mizoram,Aizawl,https://www.aizawl.nielit.gov.in
+nielit-imphal,"National Institute of Electronics and Information Technology, Imphal",NIELIT Imphal,GFTI,Manipur,Imphal,https://www.nielit.gov.in/imphal
+nielit-calicut,"National Institute of Electronics and Information Technology, Calicut",NIELIT Calicut,GFTI,Kerala,Kozhikode,https://www.nielit.gov.in/calicut
+nielit-kohima,"National Institute of Electronics and Information Technology, Kohima",NIELIT Kohima,GFTI,Nagaland,Kohima,https://nielit.ac.in
+nielit-srinagar,"National Institute of Electronics and Information Technology, Srinagar",NIELIT Srinagar,GFTI,Jammu and Kashmir,Srinagar,https://www.nielit.gov.in/srinagar
+cu-punjab,"Central University of Punjab, Bathinda",CU Punjab,GFTI,Punjab,Bathinda,https://cup.edu.in

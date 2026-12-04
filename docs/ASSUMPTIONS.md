@@ -31,3 +31,7 @@ Every autonomous engineering decision made during implementation is recorded bel
 
 8. **Python 3.12 Virtual Environment & `pnpm` v12 Build Allowlist**:
    - `uv venv` explicitly pins Python 3.12 (`--python 3.12`) for binary wheel compatibility (`rapidfuzz`, `pandas`, `lxml`), and `pnpm-workspace.yaml` enables `allowBuilds` for `@prisma/client`, `@prisma/engines`, `esbuild`, `prisma`, `sharp`, and `unrs-resolver` so `make setup` runs non-interactively on clean clones.
+
+9. **Mixed Regular + Preparatory (`P`) IIT Rank Scale Rows**:
+   - Official JoSAA IIT cutoffs contain a small subset of rows (104 rows across 2024–2026) where the Opening Rank is from the regular category/PwD rank list and the Closing Rank carries a `P` suffix from the separate IIT Preparatory Course rank list (e.g. `open_rank = 1802`, `close_rank = 44P`).
+   - Decision: When `open_rank` is a regular rank and `close_rank` is a Preparatory (`P`/`P*`) rank with `open_rank > close_rank`, `normalize.py` preserves `open_rank_raw` and `close_rank_raw` (`"44P"`) for auditability while clearing `close_rank` to null (`""`) so regular-list candidates are not matched against Preparatory list numbers and `validate.py` continues to enforce `open_rank <= close_rank` strictly without relaxation. Rows where both ranks are Preparatory (`50P`..`165P`) retain both numeric bounds.

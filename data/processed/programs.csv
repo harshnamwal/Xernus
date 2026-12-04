@@ -1,0 +1,1085 @@
+program_id,institute_id,name,branch_code,degree,duration_years
+iit-bhubaneswar__ce__35aea1b7,iit-bhubaneswar,Civil Engineering,CE,BTECH,4
+iit-bhubaneswar__cse__b0584532,iit-bhubaneswar,Computer Science and Engineering,CSE,BTECH,4
+iit-bhubaneswar__ee__981a7a76,iit-bhubaneswar,Electrical Engineering,EE,BTECH,4
+iit-bhubaneswar__ece__cf97229c,iit-bhubaneswar,Electronics and Communication Engineering,ECE,BTECH,4
+iit-bhubaneswar__ep__a481a5c0,iit-bhubaneswar,Engineering Physics,EP,BTECH,4
+iit-bhubaneswar__me__2089b916,iit-bhubaneswar,Mechanical Engineering,ME,BTECH,4
+iit-bhubaneswar__mt__5bd486b4,iit-bhubaneswar,Metallurgical and Materials Engineering,MT,BTECH,4
+iit-bombay__ae__28175359,iit-bombay,Aerospace Engineering,AE,BTECH,4
+iit-bombay__bm__f0b98e40,iit-bombay,BS in Mathematics,BM,OTHER,4
+iit-bombay__che__94d3e673,iit-bombay,Chemical Engineering,CHE,BTECH,4
+iit-bombay__chem__efb7b2f5,iit-bombay,Chemistry,CHEM,OTHER,4
+iit-bombay__ce__35aea1b7,iit-bombay,Civil Engineering,CE,BTECH,4
+iit-bombay__cse__b0584532,iit-bombay,Computer Science and Engineering,CSE,BTECH,4
+iit-bombay__econ__83885f1a,iit-bombay,Economics,ECON,OTHER,4
+iit-bombay__ee__981a7a76,iit-bombay,Electrical Engineering,EE,BTECH,4
+iit-bombay__ee__d2a8dd08,iit-bombay,Electrical Engineering,EE,DUAL,5
+iit-bombay__ene__5a1738fe,iit-bombay,Energy Engineering,ENE,BTECH,4
+iit-bombay__ep__a481a5c0,iit-bombay,Engineering Physics,EP,BTECH,4
+iit-bombay__env__0138c34e,iit-bombay,Environmental Science and Engineering,ENV,BTECH,4
+iit-bombay__pie__868e2bf8,iit-bombay,Industrial Engineering and Operations Research,PIE,BTECH,4
+iit-bombay__me__2089b916,iit-bombay,Mechanical Engineering,ME,BTECH,4
+iit-bombay__mt__b3efd251,iit-bombay,Metallurgical Engineering and Materials Science,MT,BTECH,4
+iit-mandi__btg__cfdcfde5,iit-mandi,B.Tech in General Engineering,BTG,BTECH,4
+iit-mandi__mt__9f3ebf41,iit-mandi,B.Tech in Materials Science and Engineering,MT,BTECH,4
+iit-mandi__mnc__76693b29,iit-mandi,B.Tech in Mathematics and Computing,MNC,BTECH,4
+iit-mandi__ece__1bb4ed43,iit-mandi,B.Tech in Microelectronics & VLSI,ECE,BTECH,4
+iit-mandi__bt__fbc38d36,iit-mandi,Bio Engineering,BT,BTECH,4
+iit-mandi__che__247bcd70,iit-mandi,BS in Chemical Sciences,CHE,OTHER,4
+iit-mandi__ce__35aea1b7,iit-mandi,Civil Engineering,CE,BTECH,4
+iit-mandi__cse__b0584532,iit-mandi,Computer Science and Engineering,CSE,BTECH,4
+iit-mandi__ds__974058c2,iit-mandi,Data Science and Engineering,DS,BTECH,4
+iit-mandi__ee__981a7a76,iit-mandi,Electrical Engineering,EE,BTECH,4
+iit-mandi__ep__a481a5c0,iit-mandi,Engineering Physics,EP,BTECH,4
+iit-mandi__me__2089b916,iit-mandi,Mechanical Engineering,ME,BTECH,4
+iit-delhi__che__9a944bb6,iit-delhi,Biotechnology and Biochemical Engineering,CHE,BTECH,4
+iit-delhi__che__94d3e673,iit-delhi,Chemical Engineering,CHE,BTECH,4
+iit-delhi__che__891ac718,iit-delhi,Chemical Engineering,CHE,DUAL,5
+iit-delhi__ce__35aea1b7,iit-delhi,Civil Engineering,CE,BTECH,4
+iit-delhi__cse__b0584532,iit-delhi,Computer Science and Engineering,CSE,BTECH,4
+iit-delhi__cse__2febe8a2,iit-delhi,Computer Science and Engineering,CSE,DUAL,5
+iit-delhi__ee__981a7a76,iit-delhi,Electrical Engineering,EE,BTECH,4
+iit-delhi__ee__8017d3a2,iit-delhi,Electrical Engineering (Power and Automation),EE,BTECH,4
+iit-delhi__ene__5a1738fe,iit-delhi,Energy Engineering,ENE,BTECH,4
+iit-delhi__cm__98bb88c2,iit-delhi,Engineering and Computational Mechanics,CM,BTECH,4
+iit-delhi__ep__a481a5c0,iit-delhi,Engineering Physics,EP,BTECH,4
+iit-delhi__mt__debaa0c4,iit-delhi,Materials Engineering,MT,BTECH,4
+iit-delhi__mnc__1723b482,iit-delhi,Mathematics and Computing,MNC,BTECH,4
+iit-delhi__mnc__0af24c33,iit-delhi,Mathematics and Computing,MNC,DUAL,5
+iit-delhi__me__2089b916,iit-delhi,Mechanical Engineering,ME,BTECH,4
+iit-delhi__pie__8cd374a9,iit-delhi,Production and Industrial Engineering,PIE,BTECH,4
+iit-delhi__tt__abb81342,iit-delhi,Textile Technology,TT,BTECH,4
+iit-indore__che__94d3e673,iit-indore,Chemical Engineering,CHE,BTECH,4
+iit-indore__ce__35aea1b7,iit-indore,Civil Engineering,CE,BTECH,4
+iit-indore__cse__b0584532,iit-indore,Computer Science and Engineering,CSE,BTECH,4
+iit-indore__ee__981a7a76,iit-indore,Electrical Engineering,EE,BTECH,4
+iit-indore__ep__a481a5c0,iit-indore,Engineering Physics,EP,BTECH,4
+iit-indore__mnc__1723b482,iit-indore,Mathematics and Computing,MNC,BTECH,4
+iit-indore__me__2089b916,iit-indore,Mechanical Engineering,ME,BTECH,4
+iit-indore__mt__b3efd251,iit-indore,Metallurgical Engineering and Materials Science,MT,BTECH,4
+iit-indore__ss__25a42c4e,iit-indore,Space Sciences and Engineering,SS,BTECH,4
+iit-kharagpur__ae__28175359,iit-kharagpur,Aerospace Engineering,AE,BTECH,4
+iit-kharagpur__ag__b8265f7d,iit-kharagpur,Agricultural and Food Engineering,AG,BTECH,4
+iit-kharagpur__ag__68d8c307,iit-kharagpur,Applied Geology,AG,OTHER,4
+iit-kharagpur__arch__13df6d66,iit-kharagpur,Architecture,ARCH,BARCH,5
+iit-kharagpur__ai__8eab2f04,iit-kharagpur,Artificial Intelligence,AI,BTECH,4
+iit-kharagpur__che__9a944bb6,iit-kharagpur,Biotechnology and Biochemical Engineering,CHE,BTECH,4
+iit-kharagpur__che__94d3e673,iit-kharagpur,Chemical Engineering,CHE,BTECH,4
+iit-kharagpur__chem__efb7b2f5,iit-kharagpur,Chemistry,CHEM,OTHER,4
+iit-kharagpur__ce__35aea1b7,iit-kharagpur,Civil Engineering,CE,BTECH,4
+iit-kharagpur__cse__b0584532,iit-kharagpur,Computer Science and Engineering,CSE,BTECH,4
+iit-kharagpur__econ__83885f1a,iit-kharagpur,Economics,ECON,OTHER,4
+iit-kharagpur__ee__981a7a76,iit-kharagpur,Electrical Engineering,EE,BTECH,4
+iit-kharagpur__ece__4308a1c6,iit-kharagpur,Electronics and Electrical Communication Engineering,ECE,BTECH,4
+iit-kharagpur__phys__3463009e,iit-kharagpur,Exploration Geophysics,PHYS,OTHER,4
+iit-kharagpur__is__2c5615b5,iit-kharagpur,Industrial and Systems Engineering,IS,BTECH,4
+iit-kharagpur__other__c2f934ec,iit-kharagpur,Instrumentation Engineering,OTHER,BTECH,4
+iit-kharagpur__pie__05f9c322,iit-kharagpur,Manufacturing Science and Engineering,PIE,BTECH,4
+iit-kharagpur__mnc__7e6825a1,iit-kharagpur,Mathematics and Computing,MNC,OTHER,4
+iit-kharagpur__me__2089b916,iit-kharagpur,Mechanical Engineering,ME,BTECH,4
+iit-kharagpur__mt__5bd486b4,iit-kharagpur,Metallurgical and Materials Engineering,MT,BTECH,4
+iit-kharagpur__min__8bab0ccb,iit-kharagpur,Mining Engineering,MIN,BTECH,4
+iit-kharagpur__arch__56f0a22d,iit-kharagpur,Ocean Engineering and Naval Architecture,ARCH,BTECH,4
+iit-kharagpur__phys__7807c509,iit-kharagpur,Physics,PHYS,OTHER,4
+iit-hyderabad__ai__8eab2f04,iit-hyderabad,Artificial Intelligence,AI,BTECH,4
+iit-hyderabad__bt__bcc24226,iit-hyderabad,Biomedical Engineering,BT,BTECH,4
+iit-hyderabad__bt__8551e66f,iit-hyderabad,Biotechnology and Bioinformatics,BT,BTECH,4
+iit-hyderabad__che__94d3e673,iit-hyderabad,Chemical Engineering,CHE,BTECH,4
+iit-hyderabad__ce__35aea1b7,iit-hyderabad,Civil Engineering,CE,BTECH,4
+iit-hyderabad__other__eb5d7ca5,iit-hyderabad,Computational Engineering,OTHER,BTECH,4
+iit-hyderabad__cse__b0584532,iit-hyderabad,Computer Science and Engineering,CSE,BTECH,4
+iit-hyderabad__ee__981a7a76,iit-hyderabad,Electrical Engineering,EE,BTECH,4
+iit-hyderabad__ee__eb91273a,iit-hyderabad,Electrical Engineering (IC Design and Technology),EE,BTECH,4
+iit-hyderabad__ep__a481a5c0,iit-hyderabad,Engineering Physics,EP,BTECH,4
+iit-hyderabad__other__806b8e36,iit-hyderabad,Engineering Science,OTHER,BTECH,4
+iit-hyderabad__chem__00b41f19,iit-hyderabad,Industrial Chemistry,CHEM,BTECH,4
+iit-hyderabad__mt__966fcf46,iit-hyderabad,Materials Science and Metallurgical Engineering,MT,BTECH,4
+iit-hyderabad__mnc__1723b482,iit-hyderabad,Mathematics and Computing,MNC,BTECH,4
+iit-hyderabad__me__2089b916,iit-hyderabad,Mechanical Engineering,ME,BTECH,4
+iit-jodhpur__ai__d5dbd33f,iit-jodhpur,Artificial Intelligence and Data Science,AI,BTECH,4
+iit-jodhpur__bt__fbc38d36,iit-jodhpur,Bio Engineering,BT,BTECH,4
+iit-jodhpur__che__94d3e673,iit-jodhpur,Chemical Engineering,CHE,BTECH,4
+iit-jodhpur__chem__c8a6c21e,iit-jodhpur,Chemistry with Specialization,CHEM,OTHER,4
+iit-jodhpur__ce__ea596c10,iit-jodhpur,Civil and Infrastructure Engineering,CE,BTECH,4
+iit-jodhpur__cse__b0584532,iit-jodhpur,Computer Science and Engineering,CSE,BTECH,4
+iit-jodhpur__ee__981a7a76,iit-jodhpur,Electrical Engineering,EE,BTECH,4
+iit-jodhpur__mt__debaa0c4,iit-jodhpur,Materials Engineering,MT,BTECH,4
+iit-jodhpur__me__2089b916,iit-jodhpur,Mechanical Engineering,ME,BTECH,4
+iit-jodhpur__phys__ac21489f,iit-jodhpur,Physics with Specialization,PHYS,OTHER,4
+iit-kanpur__ae__28175359,iit-kanpur,Aerospace Engineering,AE,BTECH,4
+iit-kanpur__bsb__8e23c0d5,iit-kanpur,Biological Sciences and Bioengineering,BSB,BTECH,4
+iit-kanpur__che__94d3e673,iit-kanpur,Chemical Engineering,CHE,BTECH,4
+iit-kanpur__chem__efb7b2f5,iit-kanpur,Chemistry,CHEM,OTHER,4
+iit-kanpur__ce__35aea1b7,iit-kanpur,Civil Engineering,CE,BTECH,4
+iit-kanpur__cse__b0584532,iit-kanpur,Computer Science and Engineering,CSE,BTECH,4
+iit-kanpur__es__7a45bc52,iit-kanpur,Earth Sciences,ES,OTHER,4
+iit-kanpur__econ__83885f1a,iit-kanpur,Economics,ECON,OTHER,4
+iit-kanpur__ee__981a7a76,iit-kanpur,Electrical Engineering,EE,BTECH,4
+iit-kanpur__mt__50e4a2ed,iit-kanpur,Materials Science and Engineering,MT,BTECH,4
+iit-kanpur__mnc__45f6bc18,iit-kanpur,Mathematics and Scientific Computing,MNC,OTHER,4
+iit-kanpur__me__2089b916,iit-kanpur,Mechanical Engineering,ME,BTECH,4
+iit-kanpur__phys__7807c509,iit-kanpur,Physics,PHYS,OTHER,4
+iit-kanpur__ds__775fccc6,iit-kanpur,Statistics and Data Science,DS,OTHER,4
+iit-madras__ae__28175359,iit-madras,Aerospace Engineering,AE,BTECH,4
+iit-madras__ae__f947552c,iit-madras,Aerospace Engineering,AE,DUAL,5
+iit-madras__ai__206c1e58,iit-madras,Artificial Intelligence and Data Analytics,AI,BTECH,4
+iit-madras__other__5ddfd4b3,iit-madras,Biological Engineering,OTHER,BTECH,4
+iit-madras__bs__07201be2,iit-madras,Biological Science,BS,OTHER,4
+iit-madras__che__94d3e673,iit-madras,Chemical Engineering,CHE,BTECH,4
+iit-madras__ce__35aea1b7,iit-madras,Civil Engineering,CE,BTECH,4
+iit-madras__cse__b0584532,iit-madras,Computer Science and Engineering,CSE,BTECH,4
+iit-madras__ee__981a7a76,iit-madras,Electrical Engineering,EE,BTECH,4
+iit-madras__other__b9a79115,iit-madras,Engineering Design,OTHER,DUAL,5
+iit-madras__ep__a481a5c0,iit-madras,Engineering Physics,EP,BTECH,4
+iit-madras__me__2089b916,iit-madras,Mechanical Engineering,ME,BTECH,4
+iit-madras__mt__5bd486b4,iit-madras,Metallurgical and Materials Engineering,MT,BTECH,4
+iit-madras__na__9b5cc34b,iit-madras,Naval Architecture and Ocean Engineering,NA,BTECH,4
+iit-madras__phys__f778883c,iit-madras,Physics,PHYS,DUAL,5
+iit-gandhinagar__ai__8eab2f04,iit-gandhinagar,Artificial Intelligence,AI,BTECH,4
+iit-gandhinagar__che__94d3e673,iit-gandhinagar,Chemical Engineering,CHE,BTECH,4
+iit-gandhinagar__ce__35aea1b7,iit-gandhinagar,Civil Engineering,CE,BTECH,4
+iit-gandhinagar__cse__b0584532,iit-gandhinagar,Computer Science and Engineering,CSE,BTECH,4
+iit-gandhinagar__cse__2febe8a2,iit-gandhinagar,Computer Science and Engineering,CSE,DUAL,5
+iit-gandhinagar__ee__981a7a76,iit-gandhinagar,Electrical Engineering,EE,BTECH,4
+iit-gandhinagar__ee__d2a8dd08,iit-gandhinagar,Electrical Engineering,EE,DUAL,5
+iit-gandhinagar__icd__7c65e1e4,iit-gandhinagar,Integrated Circuit Design & Technology,ICD,BTECH,4
+iit-gandhinagar__mt__debaa0c4,iit-gandhinagar,Materials Engineering,MT,BTECH,4
+iit-gandhinagar__me__2089b916,iit-gandhinagar,Mechanical Engineering,ME,BTECH,4
+iit-gandhinagar__me__2d8e8817,iit-gandhinagar,Mechanical Engineering,ME,DUAL,5
+iit-patna__ai__d5dbd33f,iit-patna,Artificial Intelligence and Data Science,AI,BTECH,4
+iit-patna__btcm__f8d61c13,iit-patna,B. Tech in CE. - M. Tech. in Geotechnical Engineering,BTCM,DUAL,5
+iit-patna__btcm__274fd8e3,iit-patna,B. Tech in CE. - M. Tech. in Structural Engineering,BTCM,DUAL,5
+iit-patna__btcm__7ac36d8e,iit-patna,B. Tech. (CSE) and M.Tech in CSE,BTCM,DUAL,5
+iit-patna__btem__d422f57a,iit-patna,B. Tech. (ECE) -M. Tech. in VLSI,BTEM,DUAL,5
+iit-patna__btem__94f189f6,iit-patna,B. Tech. (EEE)-M. Tech. in (Power &. Control),BTEM,DUAL,5
+iit-patna__mnc__2e99c332,iit-patna,B. Tech. (Mathematics & Computing) M. Tech. in (Mathematics & Computing),MNC,DUAL,5
+iit-patna__btmm__ad44b97b,iit-patna,B. Tech. (ME) - M. Tech. in Mechatronics,BTMM,DUAL,5
+iit-patna__ai__65422e60,iit-patna,B.Tech (Artificial Intelligence and Data Science) - MBA in Digital Business Management (IIM Bodh Gaya),AI,DUAL,5
+iit-patna__che__99f93cef,iit-patna,B.Tech (Chemical Engineering) - MBA in Hospital and Health Care Management (IIM Bodh Gaya),CHE,DUAL,5
+iit-patna__che__2654213c,iit-patna,B.Tech (Chemical Science and Technology) - MBA in Hospital and Health Care Management (IIM Bodh Gaya),CHE,DUAL,5
+iit-patna__ce__6b03dc1e,iit-patna,B.Tech (Civil Engineering) - MBA (IIM Bodh Gaya),CE,DUAL,5
+iit-patna__csbs__0dc5edcc,iit-patna,B.Tech (Computer Science and Engineering) - MBA in Digital Business Management (IIM Bodh Gaya),CSBS,DUAL,5
+iit-patna__ee__605ba577,iit-patna,B.Tech (Electrical and Electronics Engineering) - MBA (IIM Bodh Gaya),EE,DUAL,5
+iit-patna__ece__dde3e8f2,iit-patna,B.Tech (Electronics and Communication Engineering) - MBA in Hospital and Healthcare Management (IIM Bodh Gaya),ECE,DUAL,5
+iit-patna__ep__4d6747cc,iit-patna,B.Tech (Engineering Physics) - MBA (IIM Bodh Gaya),EP,DUAL,5
+iit-patna__mnc__ec62a05b,iit-patna,B.Tech (Mathematics and Computing) - MBA in Digital Business Management (IIM Bodh Gaya),MNC,DUAL,5
+iit-patna__me__6d755f87,iit-patna,B.Tech (Mechanical Engineering) - MBA (IIM Mumbai),ME,DUAL,5
+iit-patna__mt__9d4c37aa,iit-patna,B.Tech (Metallurgical and Materials Engineering) - MBA (IIM Bodh Gaya),MT,DUAL,5
+iit-patna__ece__45a825cf,iit-patna,B.Tech. in Electronics and Communication Engineering and M.Tech. in Communication Systems,ECE,DUAL,5
+iit-patna__econ__e538e1ab,iit-patna,BS in Economics with MBA (IIM Bodh Gaya),ECON,DUAL,5
+iit-patna__che__94d3e673,iit-patna,Chemical Engineering,CHE,BTECH,4
+iit-patna__che__80610b4b,iit-patna,Chemical Science and Technology,CHE,BTECH,4
+iit-patna__ce__35aea1b7,iit-patna,Civil Engineering,CE,BTECH,4
+iit-patna__cse__b0584532,iit-patna,Computer Science and Engineering,CSE,BTECH,4
+iit-patna__econ__83885f1a,iit-patna,Economics,ECON,OTHER,4
+iit-patna__ee__b12d986a,iit-patna,Electrical and Electronics Engineering,EE,BTECH,4
+iit-patna__ece__cf97229c,iit-patna,Electronics and Communication Engineering,ECE,BTECH,4
+iit-patna__ep__a481a5c0,iit-patna,Engineering Physics,EP,BTECH,4
+iit-patna__mnc__1723b482,iit-patna,Mathematics and Computing,MNC,BTECH,4
+iit-patna__me__2089b916,iit-patna,Mechanical Engineering,ME,BTECH,4
+iit-patna__mt__5bd486b4,iit-patna,Metallurgical and Materials Engineering,MT,BTECH,4
+iit-roorkee__arch__13df6d66,iit-roorkee,Architecture,ARCH,BARCH,5
+iit-roorkee__bt__dbade9ba,iit-roorkee,Biosciences and Bioengineering,BT,BTECH,4
+iit-roorkee__che__94d3e673,iit-roorkee,Chemical Engineering,CHE,BTECH,4
+iit-roorkee__che__4fd33ded,iit-roorkee,Chemical Sciences,CHE,DUAL,5
+iit-roorkee__ce__35aea1b7,iit-roorkee,Civil Engineering,CE,BTECH,4
+iit-roorkee__cse__b0584532,iit-roorkee,Computer Science and Engineering,CSE,BTECH,4
+iit-roorkee__ai__3d1f4024,iit-roorkee,Data Science and Artificial Intelligence,AI,BTECH,4
+iit-roorkee__econ__905604b8,iit-roorkee,Economics,ECON,DUAL,5
+iit-roorkee__ee__981a7a76,iit-roorkee,Electrical Engineering,EE,BTECH,4
+iit-roorkee__ece__cf97229c,iit-roorkee,Electronics and Communication Engineering,ECE,BTECH,4
+iit-roorkee__ene__5a1738fe,iit-roorkee,Energy Engineering,ENE,BTECH,4
+iit-roorkee__ep__a481a5c0,iit-roorkee,Engineering Physics,EP,BTECH,4
+iit-roorkee__other__ac75c4d9,iit-roorkee,Geological Technology,OTHER,INTEGRATED_MTECH,5
+iit-roorkee__other__41dac92c,iit-roorkee,Geophysical Technology,OTHER,INTEGRATED_MTECH,5
+iit-roorkee__mnc__0af24c33,iit-roorkee,Mathematics and Computing,MNC,DUAL,5
+iit-roorkee__me__2089b916,iit-roorkee,Mechanical Engineering,ME,BTECH,4
+iit-roorkee__mt__5bd486b4,iit-roorkee,Metallurgical and Materials Engineering,MT,BTECH,4
+iit-roorkee__phys__f778883c,iit-roorkee,Physics,PHYS,DUAL,5
+iit-roorkee__pie__8cd374a9,iit-roorkee,Production and Industrial Engineering,PIE,BTECH,4
+iit-ism-dhanbad__ag__f16bcc8c,iit-ism-dhanbad,Applied Geology,AG,INTEGRATED_MTECH,5
+iit-ism-dhanbad__phys__68124a17,iit-ism-dhanbad,Applied Geophysics,PHYS,INTEGRATED_MTECH,5
+iit-ism-dhanbad__che__94d3e673,iit-ism-dhanbad,Chemical Engineering,CHE,BTECH,4
+iit-ism-dhanbad__ce__35aea1b7,iit-ism-dhanbad,Civil Engineering,CE,BTECH,4
+iit-ism-dhanbad__cse__b0584532,iit-ism-dhanbad,Computer Science and Engineering,CSE,BTECH,4
+iit-ism-dhanbad__ee__981a7a76,iit-ism-dhanbad,Electrical Engineering,EE,BTECH,4
+iit-ism-dhanbad__ece__cf97229c,iit-ism-dhanbad,Electronics and Communication Engineering,ECE,BTECH,4
+iit-ism-dhanbad__ep__a481a5c0,iit-ism-dhanbad,Engineering Physics,EP,BTECH,4
+iit-ism-dhanbad__env__0b6b3e25,iit-ism-dhanbad,Environmental Engineering,ENV,BTECH,4
+iit-ism-dhanbad__mnc__1723b482,iit-ism-dhanbad,Mathematics and Computing,MNC,BTECH,4
+iit-ism-dhanbad__me__2089b916,iit-ism-dhanbad,Mechanical Engineering,ME,BTECH,4
+iit-ism-dhanbad__mt__1be2a4d6,iit-ism-dhanbad,Mineral and Metallurgical Engineering,MT,BTECH,4
+iit-ism-dhanbad__min__8bab0ccb,iit-ism-dhanbad,Mining Engineering,MIN,BTECH,4
+iit-ism-dhanbad__min__70379fd1,iit-ism-dhanbad,Mining Machinery Engineering,MIN,BTECH,4
+iit-ism-dhanbad__other__99bd4cff,iit-ism-dhanbad,Petroleum Engineering,OTHER,BTECH,4
+iit-ropar__ai__c991dc01,iit-ropar,Artificial Intelligence and Data Engineering,AI,BTECH,4
+iit-ropar__che__94d3e673,iit-ropar,Chemical Engineering,CHE,BTECH,4
+iit-ropar__ce__35aea1b7,iit-ropar,Civil Engineering,CE,BTECH,4
+iit-ropar__cse__b0584532,iit-ropar,Computer Science and Engineering,CSE,BTECH,4
+iit-ropar__ee__981a7a76,iit-ropar,Electrical Engineering,EE,BTECH,4
+iit-ropar__ep__a481a5c0,iit-ropar,Engineering Physics,EP,BTECH,4
+iit-ropar__mnc__1723b482,iit-ropar,Mathematics and Computing,MNC,BTECH,4
+iit-ropar__me__2089b916,iit-ropar,Mechanical Engineering,ME,BTECH,4
+iit-ropar__mt__5bd486b4,iit-ropar,Metallurgical and Materials Engineering,MT,BTECH,4
+iit-bhu-varanasi__arch__13df6d66,iit-bhu-varanasi,Architecture,ARCH,BARCH,5
+iit-bhu-varanasi__che__4697595a,iit-bhu-varanasi,Biochemical Engineering with M.Tech. in Biochemical Engineering and Biotechnology,CHE,DUAL,5
+iit-bhu-varanasi__bt__76a8c89b,iit-bhu-varanasi,Bioengineering with M.Tech in Biomedical Technology,BT,DUAL,5
+iit-bhu-varanasi__other__c23ee009,iit-bhu-varanasi,Ceramic Engineering,OTHER,BTECH,4
+iit-bhu-varanasi__other__bfc8088a,iit-bhu-varanasi,Ceramic Engineering,OTHER,DUAL,5
+iit-bhu-varanasi__che__94d3e673,iit-bhu-varanasi,Chemical Engineering,CHE,BTECH,4
+iit-bhu-varanasi__ce__35aea1b7,iit-bhu-varanasi,Civil Engineering,CE,BTECH,4
+iit-bhu-varanasi__ce__d768b0a7,iit-bhu-varanasi,Civil Engineering,CE,DUAL,5
+iit-bhu-varanasi__cse__b0584532,iit-bhu-varanasi,Computer Science and Engineering,CSE,BTECH,4
+iit-bhu-varanasi__cse__2febe8a2,iit-bhu-varanasi,Computer Science and Engineering,CSE,DUAL,5
+iit-bhu-varanasi__ee__981a7a76,iit-bhu-varanasi,Electrical Engineering,EE,BTECH,4
+iit-bhu-varanasi__ee__4bbdd0bd,iit-bhu-varanasi,Electrical Engineering with M.Tech. in Power Electronics,EE,DUAL,5
+iit-bhu-varanasi__other__f28f1405,iit-bhu-varanasi,Electronics Engineering,OTHER,BTECH,4
+iit-bhu-varanasi__ep__f6d07ec6,iit-bhu-varanasi,Engineering Physics,EP,DUAL,5
+iit-bhu-varanasi__chem__870dd718,iit-bhu-varanasi,Industrial Chemistry,CHEM,DUAL,5
+iit-bhu-varanasi__mt__9837f6b9,iit-bhu-varanasi,Materials Science and Technology,MT,DUAL,5
+iit-bhu-varanasi__mnc__0af24c33,iit-bhu-varanasi,Mathematics and Computing,MNC,DUAL,5
+iit-bhu-varanasi__me__2089b916,iit-bhu-varanasi,Mechanical Engineering,ME,BTECH,4
+iit-bhu-varanasi__me__2d8e8817,iit-bhu-varanasi,Mechanical Engineering,ME,DUAL,5
+iit-bhu-varanasi__mt__a05fd851,iit-bhu-varanasi,Metallurgical Engineering,MT,BTECH,4
+iit-bhu-varanasi__mt__732c58fa,iit-bhu-varanasi,Metallurgical Engineering,MT,DUAL,5
+iit-bhu-varanasi__min__8bab0ccb,iit-bhu-varanasi,Mining Engineering,MIN,BTECH,4
+iit-bhu-varanasi__min__2c789df3,iit-bhu-varanasi,Mining Engineering,MIN,DUAL,5
+iit-bhu-varanasi__other__6887c60e,iit-bhu-varanasi,Pharmaceutical Engineering & Technology,OTHER,BTECH,4
+iit-bhu-varanasi__other__61df6bd8,iit-bhu-varanasi,Pharmaceutical Engineering & Technology,OTHER,DUAL,5
+iit-guwahati__bt__dbade9ba,iit-guwahati,Biosciences and Bioengineering,BT,BTECH,4
+iit-guwahati__che__94d3e673,iit-guwahati,Chemical Engineering,CHE,BTECH,4
+iit-guwahati__che__80610b4b,iit-guwahati,Chemical Science and Technology,CHE,BTECH,4
+iit-guwahati__ce__35aea1b7,iit-guwahati,Civil Engineering,CE,BTECH,4
+iit-guwahati__cse__b0584532,iit-guwahati,Computer Science and Engineering,CSE,BTECH,4
+iit-guwahati__ai__3d1f4024,iit-guwahati,Data Science and Artificial Intelligence,AI,BTECH,4
+iit-guwahati__ece__cf97229c,iit-guwahati,Electronics and Communication Engineering,ECE,BTECH,4
+iit-guwahati__ee__506bcc67,iit-guwahati,Electronics and Electrical Engineering,EE,BTECH,4
+iit-guwahati__ene__5a1738fe,iit-guwahati,Energy Engineering,ENE,BTECH,4
+iit-guwahati__ep__a481a5c0,iit-guwahati,Engineering Physics,EP,BTECH,4
+iit-guwahati__mnc__1723b482,iit-guwahati,Mathematics and Computing,MNC,BTECH,4
+iit-guwahati__me__2089b916,iit-guwahati,Mechanical Engineering,ME,BTECH,4
+iit-bhilai__cse__b0584532,iit-bhilai,Computer Science and Engineering,CSE,BTECH,4
+iit-bhilai__ai__3d1f4024,iit-bhilai,Data Science and Artificial Intelligence,AI,BTECH,4
+iit-bhilai__ee__981a7a76,iit-bhilai,Electrical Engineering,EE,BTECH,4
+iit-bhilai__ece__cf97229c,iit-bhilai,Electronics and Communication Engineering,ECE,BTECH,4
+iit-bhilai__mt__966fcf46,iit-bhilai,Materials Science and Metallurgical Engineering,MT,BTECH,4
+iit-bhilai__me__2089b916,iit-bhilai,Mechanical Engineering,ME,BTECH,4
+iit-bhilai__other__727aca66,iit-bhilai,Mechatronics Engineering,OTHER,BTECH,4
+iit-goa__cse__b0584532,iit-goa,Computer Science and Engineering,CSE,BTECH,4
+iit-goa__ee__981a7a76,iit-goa,Electrical Engineering,EE,BTECH,4
+iit-goa__mnc__1723b482,iit-goa,Mathematics and Computing,MNC,BTECH,4
+iit-goa__me__2089b916,iit-goa,Mechanical Engineering,ME,BTECH,4
+iit-palakkad__ce__35aea1b7,iit-palakkad,Civil Engineering,CE,BTECH,4
+iit-palakkad__cse__b0584532,iit-palakkad,Computer Science and Engineering,CSE,BTECH,4
+iit-palakkad__ds__974058c2,iit-palakkad,Data Science and Engineering,DS,BTECH,4
+iit-palakkad__ee__981a7a76,iit-palakkad,Electrical Engineering,EE,BTECH,4
+iit-palakkad__me__2089b916,iit-palakkad,Mechanical Engineering,ME,BTECH,4
+iit-tirupati__che__94d3e673,iit-tirupati,Chemical Engineering,CHE,BTECH,4
+iit-tirupati__ce__35aea1b7,iit-tirupati,Civil Engineering,CE,BTECH,4
+iit-tirupati__cse__b0584532,iit-tirupati,Computer Science and Engineering,CSE,BTECH,4
+iit-tirupati__ee__981a7a76,iit-tirupati,Electrical Engineering,EE,BTECH,4
+iit-tirupati__ep__a481a5c0,iit-tirupati,Engineering Physics,EP,BTECH,4
+iit-tirupati__me__2089b916,iit-tirupati,Mechanical Engineering,ME,BTECH,4
+iit-jammu__che__94d3e673,iit-jammu,Chemical Engineering,CHE,BTECH,4
+iit-jammu__ce__35aea1b7,iit-jammu,Civil Engineering,CE,BTECH,4
+iit-jammu__cse__b0584532,iit-jammu,Computer Science and Engineering,CSE,BTECH,4
+iit-jammu__ee__981a7a76,iit-jammu,Electrical Engineering,EE,BTECH,4
+iit-jammu__mt__debaa0c4,iit-jammu,Materials Engineering,MT,BTECH,4
+iit-jammu__mnc__1723b482,iit-jammu,Mathematics and Computing,MNC,BTECH,4
+iit-jammu__me__2089b916,iit-jammu,Mechanical Engineering,ME,BTECH,4
+iit-dharwad__che__5f20a14a,iit-dharwad,Chemical and Biochemical Engineering,CHE,BTECH,4
+iit-dharwad__ce__ea596c10,iit-dharwad,Civil and Infrastructure Engineering,CE,BTECH,4
+iit-dharwad__cse__b0584532,iit-dharwad,Computer Science and Engineering,CSE,BTECH,4
+iit-dharwad__ee__b12d986a,iit-dharwad,Electrical and Electronics Engineering,EE,BTECH,4
+iit-dharwad__ece__cf97229c,iit-dharwad,Electronics and Communication Engineering,ECE,BTECH,4
+iit-dharwad__ep__a481a5c0,iit-dharwad,Engineering Physics,EP,BTECH,4
+iit-dharwad__is__7efacfb3,iit-dharwad,Interdisciplinary Sciences,IS,DUAL,5
+iit-dharwad__mnc__1723b482,iit-dharwad,Mathematics and Computing,MNC,BTECH,4
+iit-dharwad__me__2089b916,iit-dharwad,Mechanical Engineering,ME,BTECH,4
+nit-jalandhar__other__8f29b372,nit-jalandhar,Bio Technology,OTHER,BTECH,4
+nit-jalandhar__che__94d3e673,nit-jalandhar,Chemical Engineering,CHE,BTECH,4
+nit-jalandhar__ce__35aea1b7,nit-jalandhar,Civil Engineering,CE,BTECH,4
+nit-jalandhar__cse__b0584532,nit-jalandhar,Computer Science and Engineering,CSE,BTECH,4
+nit-jalandhar__ds__974058c2,nit-jalandhar,Data Science and Engineering,DS,BTECH,4
+nit-jalandhar__ee__981a7a76,nit-jalandhar,Electrical Engineering,EE,BTECH,4
+nit-jalandhar__ece__cf97229c,nit-jalandhar,Electronics and Communication Engineering,ECE,BTECH,4
+nit-jalandhar__ece__68ecb186,nit-jalandhar,Electronics and VLSI Engineering,ECE,BTECH,4
+nit-jalandhar__pie__1a0c89cf,nit-jalandhar,Industrial and Production Engineering,PIE,BTECH,4
+nit-jalandhar__it__e2271674,nit-jalandhar,Information Technology,IT,BTECH,4
+nit-jalandhar__ic__3669984e,nit-jalandhar,Instrumentation and Control Engineering,IC,BTECH,4
+nit-jalandhar__mnc__1723b482,nit-jalandhar,Mathematics and Computing,MNC,BTECH,4
+nit-jalandhar__me__2089b916,nit-jalandhar,Mechanical Engineering,ME,BTECH,4
+nit-jalandhar__tt__abb81342,nit-jalandhar,Textile Technology,TT,BTECH,4
+mnit-jaipur__arch__13df6d66,mnit-jaipur,Architecture,ARCH,BARCH,5
+mnit-jaipur__ai__c991dc01,mnit-jaipur,Artificial Intelligence and Data Engineering,AI,BTECH,4
+mnit-jaipur__che__94d3e673,mnit-jaipur,Chemical Engineering,CHE,BTECH,4
+mnit-jaipur__ce__35aea1b7,mnit-jaipur,Civil Engineering,CE,BTECH,4
+mnit-jaipur__cse__b0584532,mnit-jaipur,Computer Science and Engineering,CSE,BTECH,4
+mnit-jaipur__ee__981a7a76,mnit-jaipur,Electrical Engineering,EE,BTECH,4
+mnit-jaipur__ece__cf97229c,mnit-jaipur,Electronics and Communication Engineering,ECE,BTECH,4
+mnit-jaipur__me__2089b916,mnit-jaipur,Mechanical Engineering,ME,BTECH,4
+mnit-jaipur__mt__5bd486b4,mnit-jaipur,Metallurgical and Materials Engineering,MT,BTECH,4
+manit-bhopal__arch__13df6d66,manit-bhopal,Architecture,ARCH,BARCH,5
+manit-bhopal__che__94d3e673,manit-bhopal,Chemical Engineering,CHE,BTECH,4
+manit-bhopal__ce__35aea1b7,manit-bhopal,Civil Engineering,CE,BTECH,4
+manit-bhopal__cse__b0584532,manit-bhopal,Computer Science and Engineering,CSE,BTECH,4
+manit-bhopal__ee__981a7a76,manit-bhopal,Electrical Engineering,EE,BTECH,4
+manit-bhopal__ece__cf97229c,manit-bhopal,Electronics and Communication Engineering,ECE,BTECH,4
+manit-bhopal__mt__966fcf46,manit-bhopal,Materials Science and Metallurgical Engineering,MT,BTECH,4
+manit-bhopal__ds__58fe5482,manit-bhopal,Mathematics and Data Science,DS,DUAL,5
+manit-bhopal__me__2089b916,manit-bhopal,Mechanical Engineering,ME,BTECH,4
+manit-bhopal__plan__4e9ac051,manit-bhopal,Planning,PLAN,BPLAN,4
+mnnit-allahabad__other__8f29b372,mnnit-allahabad,Bio Technology,OTHER,BTECH,4
+mnnit-allahabad__che__94d3e673,mnnit-allahabad,Chemical Engineering,CHE,BTECH,4
+mnnit-allahabad__ce__35aea1b7,mnnit-allahabad,Civil Engineering,CE,BTECH,4
+mnnit-allahabad__cse__b0584532,mnnit-allahabad,Computer Science and Engineering,CSE,BTECH,4
+mnnit-allahabad__ee__981a7a76,mnnit-allahabad,Electrical Engineering,EE,BTECH,4
+mnnit-allahabad__ece__cf97229c,mnnit-allahabad,Electronics and Communication Engineering,ECE,BTECH,4
+mnnit-allahabad__cm__98bb88c2,mnnit-allahabad,Engineering and Computational Mechanics,CM,BTECH,4
+mnnit-allahabad__mt__debaa0c4,mnnit-allahabad,Materials Engineering,MT,BTECH,4
+mnnit-allahabad__me__2089b916,mnnit-allahabad,Mechanical Engineering,ME,BTECH,4
+mnnit-allahabad__pie__8cd374a9,mnnit-allahabad,Production and Industrial Engineering,PIE,BTECH,4
+nit-agartala__che__9a944bb6,nit-agartala,Biotechnology and Biochemical Engineering,CHE,BTECH,4
+nit-agartala__che__94d3e673,nit-agartala,Chemical Engineering,CHE,BTECH,4
+nit-agartala__chem__9e870d58,nit-agartala,Chemistry,CHEM,DUAL,5
+nit-agartala__ce__35aea1b7,nit-agartala,Civil Engineering,CE,BTECH,4
+nit-agartala__cm__4778b719,nit-agartala,Computational Mathematics,CM,DUAL,5
+nit-agartala__cse__b0584532,nit-agartala,Computer Science and Engineering,CSE,BTECH,4
+nit-agartala__ee__981a7a76,nit-agartala,Electrical Engineering,EE,BTECH,4
+nit-agartala__ece__cf97229c,nit-agartala,Electronics and Communication Engineering,ECE,BTECH,4
+nit-agartala__eie__d0831cad,nit-agartala,Electronics and Instrumentation Engineering,EIE,BTECH,4
+nit-agartala__ep__f6d07ec6,nit-agartala,Engineering Physics,EP,DUAL,5
+nit-agartala__mnc__0af24c33,nit-agartala,Mathematics and Computing,MNC,DUAL,5
+nit-agartala__me__2089b916,nit-agartala,Mechanical Engineering,ME,BTECH,4
+nit-agartala__phys__f778883c,nit-agartala,Physics,PHYS,DUAL,5
+nit-agartala__pie__083539ca,nit-agartala,Production Engineering,PIE,BTECH,4
+nit-calicut__arch__13df6d66,nit-calicut,Architecture,ARCH,BARCH,5
+nit-calicut__other__8f29b372,nit-calicut,Bio Technology,OTHER,BTECH,4
+nit-calicut__che__94d3e673,nit-calicut,Chemical Engineering,CHE,BTECH,4
+nit-calicut__ce__35aea1b7,nit-calicut,Civil Engineering,CE,BTECH,4
+nit-calicut__cse__b0584532,nit-calicut,Computer Science and Engineering,CSE,BTECH,4
+nit-calicut__ee__b12d986a,nit-calicut,Electrical and Electronics Engineering,EE,BTECH,4
+nit-calicut__ece__cf97229c,nit-calicut,Electronics and Communication Engineering,ECE,BTECH,4
+nit-calicut__ep__a481a5c0,nit-calicut,Engineering Physics,EP,BTECH,4
+nit-calicut__mt__50e4a2ed,nit-calicut,Materials Science and Engineering,MT,BTECH,4
+nit-calicut__me__2089b916,nit-calicut,Mechanical Engineering,ME,BTECH,4
+nit-calicut__pie__083539ca,nit-calicut,Production Engineering,PIE,BTECH,4
+nit-delhi__ae__28175359,nit-delhi,Aerospace Engineering,AE,BTECH,4
+nit-delhi__ai__d5dbd33f,nit-delhi,Artificial Intelligence and Data Science,AI,BTECH,4
+nit-delhi__ce__35aea1b7,nit-delhi,Civil Engineering,CE,BTECH,4
+nit-delhi__cse__b0584532,nit-delhi,Computer Science and Engineering,CSE,BTECH,4
+nit-delhi__ee__981a7a76,nit-delhi,Electrical Engineering,EE,BTECH,4
+nit-delhi__ece__cf97229c,nit-delhi,Electronics and Communication Engineering,ECE,BTECH,4
+nit-delhi__me__2089b916,nit-delhi,Mechanical Engineering,ME,BTECH,4
+nit-delhi__vd__e83a7ed6,nit-delhi,VLSI Design and Technology,VD,BTECH,4
+nit-durgapur__mnc__76693b29,nit-durgapur,B.Tech in Mathematics and Computing,MNC,BTECH,4
+nit-durgapur__other__8f29b372,nit-durgapur,Bio Technology,OTHER,BTECH,4
+nit-durgapur__bt__65c074b1,nit-durgapur,Biotechnology,BT,DUAL,5
+nit-durgapur__che__94d3e673,nit-durgapur,Chemical Engineering,CHE,BTECH,4
+nit-durgapur__che__891ac718,nit-durgapur,Chemical Engineering,CHE,DUAL,5
+nit-durgapur__chem__e362ad22,nit-durgapur,Chemistry,CHEM,INTEGRATED_MTECH,5
+nit-durgapur__ce__35aea1b7,nit-durgapur,Civil Engineering,CE,BTECH,4
+nit-durgapur__cse__b0584532,nit-durgapur,Computer Science and Engineering,CSE,BTECH,4
+nit-durgapur__ee__981a7a76,nit-durgapur,Electrical Engineering,EE,BTECH,4
+nit-durgapur__ece__cf97229c,nit-durgapur,Electronics and Communication Engineering,ECE,BTECH,4
+nit-durgapur__me__2089b916,nit-durgapur,Mechanical Engineering,ME,BTECH,4
+nit-durgapur__mt__5bd486b4,nit-durgapur,Metallurgical and Materials Engineering,MT,BTECH,4
+nit-goa__ce__35aea1b7,nit-goa,Civil Engineering,CE,BTECH,4
+nit-goa__cse__b0584532,nit-goa,Computer Science and Engineering,CSE,BTECH,4
+nit-goa__ee__b12d986a,nit-goa,Electrical and Electronics Engineering,EE,BTECH,4
+nit-goa__ece__cf97229c,nit-goa,Electronics and Communication Engineering,ECE,BTECH,4
+nit-goa__me__2089b916,nit-goa,Mechanical Engineering,ME,BTECH,4
+nit-hamirpur__arch__13df6d66,nit-hamirpur,Architecture,ARCH,BARCH,5
+nit-hamirpur__che__94d3e673,nit-hamirpur,Chemical Engineering,CHE,BTECH,4
+nit-hamirpur__ce__35aea1b7,nit-hamirpur,Civil Engineering,CE,BTECH,4
+nit-hamirpur__cse__b0584532,nit-hamirpur,Computer Science and Engineering,CSE,BTECH,4
+nit-hamirpur__cse__2febe8a2,nit-hamirpur,Computer Science and Engineering,CSE,DUAL,5
+nit-hamirpur__ee__981a7a76,nit-hamirpur,Electrical Engineering,EE,BTECH,4
+nit-hamirpur__ece__cf97229c,nit-hamirpur,Electronics and Communication Engineering,ECE,BTECH,4
+nit-hamirpur__ece__949ff6ed,nit-hamirpur,Electronics and Communication Engineering,ECE,DUAL,5
+nit-hamirpur__ep__a481a5c0,nit-hamirpur,Engineering Physics,EP,BTECH,4
+nit-hamirpur__mt__50e4a2ed,nit-hamirpur,Materials Science and Engineering,MT,BTECH,4
+nit-hamirpur__mnc__1723b482,nit-hamirpur,Mathematics and Computing,MNC,BTECH,4
+nit-hamirpur__me__2089b916,nit-hamirpur,Mechanical Engineering,ME,BTECH,4
+nitk-surathkal__ai__8eab2f04,nitk-surathkal,Artificial Intelligence,AI,BTECH,4
+nitk-surathkal__che__94d3e673,nitk-surathkal,Chemical Engineering,CHE,BTECH,4
+nitk-surathkal__ce__35aea1b7,nitk-surathkal,Civil Engineering,CE,BTECH,4
+nitk-surathkal__ds__2cd79a47,nitk-surathkal,Computational and Data Science,DS,BTECH,4
+nitk-surathkal__cse__b0584532,nitk-surathkal,Computer Science and Engineering,CSE,BTECH,4
+nitk-surathkal__ee__b12d986a,nitk-surathkal,Electrical and Electronics Engineering,EE,BTECH,4
+nitk-surathkal__ece__cf97229c,nitk-surathkal,Electronics and Communication Engineering,ECE,BTECH,4
+nitk-surathkal__it__e2271674,nitk-surathkal,Information Technology,IT,BTECH,4
+nitk-surathkal__me__2089b916,nitk-surathkal,Mechanical Engineering,ME,BTECH,4
+nitk-surathkal__mt__5bd486b4,nitk-surathkal,Metallurgical and Materials Engineering,MT,BTECH,4
+nitk-surathkal__min__8bab0ccb,nitk-surathkal,Mining Engineering,MIN,BTECH,4
+nit-meghalaya__ce__35aea1b7,nit-meghalaya,Civil Engineering,CE,BTECH,4
+nit-meghalaya__cse__b0584532,nit-meghalaya,Computer Science and Engineering,CSE,BTECH,4
+nit-meghalaya__ee__b12d986a,nit-meghalaya,Electrical and Electronics Engineering,EE,BTECH,4
+nit-meghalaya__ece__cf97229c,nit-meghalaya,Electronics and Communication Engineering,ECE,BTECH,4
+nit-meghalaya__me__2089b916,nit-meghalaya,Mechanical Engineering,ME,BTECH,4
+nit-nagaland__ce__35aea1b7,nit-nagaland,Civil Engineering,CE,BTECH,4
+nit-nagaland__cse__b0584532,nit-nagaland,Computer Science and Engineering,CSE,BTECH,4
+nit-nagaland__ee__b12d986a,nit-nagaland,Electrical and Electronics Engineering,EE,BTECH,4
+nit-nagaland__ece__cf97229c,nit-nagaland,Electronics and Communication Engineering,ECE,BTECH,4
+nit-nagaland__eie__d0831cad,nit-nagaland,Electronics and Instrumentation Engineering,EIE,BTECH,4
+nit-nagaland__me__2089b916,nit-nagaland,Mechanical Engineering,ME,BTECH,4
+nit-patna__arch__13df6d66,nit-patna,Architecture,ARCH,BARCH,5
+nit-patna__che__cf058cc0,nit-patna,Chemical Technology,CHE,DUAL,5
+nit-patna__ce__35aea1b7,nit-patna,Civil Engineering,CE,BTECH,4
+nit-patna__ce__09890686,nit-patna,Civil Engineering with Specialization in Construction Technology and Management,CE,DUAL,5
+nit-patna__cse__b0584532,nit-patna,Computer Science and Engineering,CSE,BTECH,4
+nit-patna__cse__4dc968d9,nit-patna,Computer Science and Engineering with Specialization in Cyber Security,CSE,DUAL,5
+nit-patna__csds__50f9d634,nit-patna,Computer Science and Engineering with Specialization in Data Science,CSDS,DUAL,5
+nit-patna__ee__981a7a76,nit-patna,Electrical Engineering,EE,BTECH,4
+nit-patna__ee__a7724144,nit-patna,Electrical Engineering with Specialization In Power System Engineering,EE,DUAL,5
+nit-patna__ece__cf97229c,nit-patna,Electronics and Communication Engineering,ECE,BTECH,4
+nit-patna__ece__2a43017b,nit-patna,Electronics and Communication Engineering with Specialization in Microelectronics and VLSI System Design,ECE,DUAL,5
+nit-patna__ms__559fb49d,nit-patna,Material Science and Engineering,MS,DUAL,5
+nit-patna__mnc__33300c43,nit-patna,Mathematics and Computing Technology,MNC,DUAL,5
+nit-patna__me__2089b916,nit-patna,Mechanical Engineering,ME,BTECH,4
+nit-patna__pie__801cc3c1,nit-patna,Mechanical Engineering with Specialization in Manufacturing and Industrial Engineering,PIE,DUAL,5
+nit-patna__ma__4d235ee5,nit-patna,Mechatronics and Automation Engineering,MA,BTECH,4
+nit-puducherry__ce__35aea1b7,nit-puducherry,Civil Engineering,CE,BTECH,4
+nit-puducherry__cse__b0584532,nit-puducherry,Computer Science and Engineering,CSE,BTECH,4
+nit-puducherry__ee__b12d986a,nit-puducherry,Electrical and Electronics Engineering,EE,BTECH,4
+nit-puducherry__ece__cf97229c,nit-puducherry,Electronics and Communication Engineering,ECE,BTECH,4
+nit-puducherry__me__2089b916,nit-puducherry,Mechanical Engineering,ME,BTECH,4
+nit-raipur__arch__13df6d66,nit-raipur,Architecture,ARCH,BARCH,5
+nit-raipur__bm__f9be1972,nit-raipur,Bio Medical Engineering,BM,BTECH,4
+nit-raipur__other__8f29b372,nit-raipur,Bio Technology,OTHER,BTECH,4
+nit-raipur__che__94d3e673,nit-raipur,Chemical Engineering,CHE,BTECH,4
+nit-raipur__ce__35aea1b7,nit-raipur,Civil Engineering,CE,BTECH,4
+nit-raipur__cse__b0584532,nit-raipur,Computer Science and Engineering,CSE,BTECH,4
+nit-raipur__ee__981a7a76,nit-raipur,Electrical Engineering,EE,BTECH,4
+nit-raipur__ece__cf97229c,nit-raipur,Electronics and Communication Engineering,ECE,BTECH,4
+nit-raipur__it__e2271674,nit-raipur,Information Technology,IT,BTECH,4
+nit-raipur__me__2089b916,nit-raipur,Mechanical Engineering,ME,BTECH,4
+nit-raipur__mt__5bd486b4,nit-raipur,Metallurgical and Materials Engineering,MT,BTECH,4
+nit-raipur__min__8bab0ccb,nit-raipur,Mining Engineering,MIN,BTECH,4
+nit-sikkim__ai__449e55df,nit-sikkim,Artificial Intelligence and Machine Learning,AI,BTECH,4
+nit-sikkim__ce__35aea1b7,nit-sikkim,Civil Engineering,CE,BTECH,4
+nit-sikkim__cse__b0584532,nit-sikkim,Computer Science and Engineering,CSE,BTECH,4
+nit-sikkim__ee__b12d986a,nit-sikkim,Electrical and Electronics Engineering,EE,BTECH,4
+nit-sikkim__ece__cf97229c,nit-sikkim,Electronics and Communication Engineering,ECE,BTECH,4
+nit-sikkim__me__2089b916,nit-sikkim,Mechanical Engineering,ME,BTECH,4
+nit-arunachal-pradesh__ce__35aea1b7,nit-arunachal-pradesh,Civil Engineering,CE,BTECH,4
+nit-arunachal-pradesh__cse__b0584532,nit-arunachal-pradesh,Computer Science and Engineering,CSE,BTECH,4
+nit-arunachal-pradesh__ee__981a7a76,nit-arunachal-pradesh,Electrical Engineering,EE,BTECH,4
+nit-arunachal-pradesh__ece__cf97229c,nit-arunachal-pradesh,Electronics and Communication Engineering,ECE,BTECH,4
+nit-arunachal-pradesh__me__2089b916,nit-arunachal-pradesh,Mechanical Engineering,ME,BTECH,4
+nit-jamshedpur__ce__35aea1b7,nit-jamshedpur,Civil Engineering,CE,BTECH,4
+nit-jamshedpur__cse__b0584532,nit-jamshedpur,Computer Science and Engineering,CSE,BTECH,4
+nit-jamshedpur__ee__981a7a76,nit-jamshedpur,Electrical Engineering,EE,BTECH,4
+nit-jamshedpur__ece__cf97229c,nit-jamshedpur,Electronics and Communication Engineering,ECE,BTECH,4
+nit-jamshedpur__cm__98bb88c2,nit-jamshedpur,Engineering and Computational Mechanics,CM,BTECH,4
+nit-jamshedpur__me__2089b916,nit-jamshedpur,Mechanical Engineering,ME,BTECH,4
+nit-jamshedpur__mt__5bd486b4,nit-jamshedpur,Metallurgical and Materials Engineering,MT,BTECH,4
+nit-jamshedpur__pie__8cd374a9,nit-jamshedpur,Production and Industrial Engineering,PIE,BTECH,4
+nit-kurukshetra__arch__f557ec65,nit-kurukshetra,Architecture and Planning,ARCH,BARCH,5
+nit-kurukshetra__ai__d5dbd33f,nit-kurukshetra,Artificial Intelligence and Data Science,AI,BTECH,4
+nit-kurukshetra__ai__449e55df,nit-kurukshetra,Artificial Intelligence and Machine Learning,AI,BTECH,4
+nit-kurukshetra__ce__35aea1b7,nit-kurukshetra,Civil Engineering,CE,BTECH,4
+nit-kurukshetra__ce__d768b0a7,nit-kurukshetra,Civil Engineering,CE,DUAL,5
+nit-kurukshetra__cse__b0584532,nit-kurukshetra,Computer Science and Engineering,CSE,BTECH,4
+nit-kurukshetra__cse__2febe8a2,nit-kurukshetra,Computer Science and Engineering,CSE,DUAL,5
+nit-kurukshetra__ee__981a7a76,nit-kurukshetra,Electrical Engineering,EE,BTECH,4
+nit-kurukshetra__ee__d2a8dd08,nit-kurukshetra,Electrical Engineering,EE,DUAL,5
+nit-kurukshetra__ece__cf97229c,nit-kurukshetra,Electronics and Communication Engineering,ECE,BTECH,4
+nit-kurukshetra__ece__949ff6ed,nit-kurukshetra,Electronics and Communication Engineering,ECE,DUAL,5
+nit-kurukshetra__iit__a4b4245e,nit-kurukshetra,Industrial Internet of Things,IIT,BTECH,4
+nit-kurukshetra__it__e2271674,nit-kurukshetra,Information Technology,IT,BTECH,4
+nit-kurukshetra__mnc__1723b482,nit-kurukshetra,Mathematics and Computing,MNC,BTECH,4
+nit-kurukshetra__me__2089b916,nit-kurukshetra,Mechanical Engineering,ME,BTECH,4
+nit-kurukshetra__me__2d8e8817,nit-kurukshetra,Mechanical Engineering,ME,DUAL,5
+nit-kurukshetra__ece__2ca6435b,nit-kurukshetra,Microelectronics & VLSI Engineering,ECE,BTECH,4
+nit-kurukshetra__pie__8cd374a9,nit-kurukshetra,Production and Industrial Engineering,PIE,BTECH,4
+nit-kurukshetra__ra__9d36b517,nit-kurukshetra,ROBOTICS & AUTOMATION,RA,BTECH,4
+nit-kurukshetra__ene__ac5e52bf,nit-kurukshetra,SUSTAINABLE ENERGY TECHNOLOGIES,ENE,BTECH,4
+nit-manipur__ce__35aea1b7,nit-manipur,Civil Engineering,CE,BTECH,4
+nit-manipur__cse__b0584532,nit-manipur,Computer Science and Engineering,CSE,BTECH,4
+nit-manipur__ee__981a7a76,nit-manipur,Electrical Engineering,EE,BTECH,4
+nit-manipur__ece__cf97229c,nit-manipur,Electronics and Communication Engineering,ECE,BTECH,4
+nit-manipur__me__2089b916,nit-manipur,Mechanical Engineering,ME,BTECH,4
+nit-mizoram__ce__35aea1b7,nit-mizoram,Civil Engineering,CE,BTECH,4
+nit-mizoram__cse__b0584532,nit-mizoram,Computer Science and Engineering,CSE,BTECH,4
+nit-mizoram__ee__981a7a76,nit-mizoram,Electrical Engineering,EE,BTECH,4
+nit-mizoram__ece__cf97229c,nit-mizoram,Electronics and Communication Engineering,ECE,BTECH,4
+nit-mizoram__mnc__1723b482,nit-mizoram,Mathematics and Computing,MNC,BTECH,4
+nit-mizoram__me__2089b916,nit-mizoram,Mechanical Engineering,ME,BTECH,4
+nit-rourkela__arch__13df6d66,nit-rourkela,Architecture,ARCH,BARCH,5
+nit-rourkela__ai__8eab2f04,nit-rourkela,Artificial Intelligence,AI,BTECH,4
+nit-rourkela__bm__f9be1972,nit-rourkela,Bio Medical Engineering,BM,BTECH,4
+nit-rourkela__other__8f29b372,nit-rourkela,Bio Technology,OTHER,BTECH,4
+nit-rourkela__other__c23ee009,nit-rourkela,Ceramic Engineering,OTHER,BTECH,4
+nit-rourkela__cmti__cd0c0c89,nit-rourkela,Ceramic Engineering and M.Tech Industrial Ceramic,CMTI,DUAL,5
+nit-rourkela__che__94d3e673,nit-rourkela,Chemical Engineering,CHE,BTECH,4
+nit-rourkela__che__891ac718,nit-rourkela,Chemical Engineering,CHE,DUAL,5
+nit-rourkela__chem__e362ad22,nit-rourkela,Chemistry,CHEM,INTEGRATED_MTECH,5
+nit-rourkela__ce__35aea1b7,nit-rourkela,Civil Engineering,CE,BTECH,4
+nit-rourkela__cse__b0584532,nit-rourkela,Computer Science and Engineering,CSE,BTECH,4
+nit-rourkela__ee__981a7a76,nit-rourkela,Electrical Engineering,EE,BTECH,4
+nit-rourkela__ece__cf97229c,nit-rourkela,Electronics and Communication Engineering,ECE,BTECH,4
+nit-rourkela__eie__d0831cad,nit-rourkela,Electronics and Instrumentation Engineering,EIE,BTECH,4
+nit-rourkela__ft__18c3b1f8,nit-rourkela,Food Process Engineering,FT,BTECH,4
+nit-rourkela__id__505b8436,nit-rourkela,Industrial Design,ID,BTECH,4
+nit-rourkela__ls__b8055ec6,nit-rourkela,Life Science,LS,INTEGRATED_MTECH,5
+nit-rourkela__other__4b6ef6f9,nit-rourkela,Mathematics,OTHER,INTEGRATED_MTECH,5
+nit-rourkela__me__2089b916,nit-rourkela,Mechanical Engineering,ME,BTECH,4
+nit-rourkela__mt__5bd486b4,nit-rourkela,Metallurgical and Materials Engineering,MT,BTECH,4
+nit-rourkela__mt__d237dfd3,nit-rourkela,Metallurgical and Materials Engineering,MT,DUAL,5
+nit-rourkela__min__8bab0ccb,nit-rourkela,Mining Engineering,MIN,BTECH,4
+nit-rourkela__min__2c789df3,nit-rourkela,Mining Engineering,MIN,DUAL,5
+nit-rourkela__phys__d168f772,nit-rourkela,Physics,PHYS,INTEGRATED_MTECH,5
+nit-silchar__ce__35aea1b7,nit-silchar,Civil Engineering,CE,BTECH,4
+nit-silchar__cse__b0584532,nit-silchar,Computer Science and Engineering,CSE,BTECH,4
+nit-silchar__ee__981a7a76,nit-silchar,Electrical Engineering,EE,BTECH,4
+nit-silchar__ece__cf97229c,nit-silchar,Electronics and Communication Engineering,ECE,BTECH,4
+nit-silchar__eie__d0831cad,nit-silchar,Electronics and Instrumentation Engineering,EIE,BTECH,4
+nit-silchar__me__2089b916,nit-silchar,Mechanical Engineering,ME,BTECH,4
+nit-srinagar__che__94d3e673,nit-srinagar,Chemical Engineering,CHE,BTECH,4
+nit-srinagar__ce__35aea1b7,nit-srinagar,Civil Engineering,CE,BTECH,4
+nit-srinagar__cse__b0584532,nit-srinagar,Computer Science and Engineering,CSE,BTECH,4
+nit-srinagar__ee__981a7a76,nit-srinagar,Electrical Engineering,EE,BTECH,4
+nit-srinagar__ece__cf97229c,nit-srinagar,Electronics and Communication Engineering,ECE,BTECH,4
+nit-srinagar__it__e2271674,nit-srinagar,Information Technology,IT,BTECH,4
+nit-srinagar__me__2089b916,nit-srinagar,Mechanical Engineering,ME,BTECH,4
+nit-srinagar__mt__5bd486b4,nit-srinagar,Metallurgical and Materials Engineering,MT,BTECH,4
+nit-trichy__arch__13df6d66,nit-trichy,Architecture,ARCH,BARCH,5
+nit-trichy__che__94d3e673,nit-trichy,Chemical Engineering,CHE,BTECH,4
+nit-trichy__ce__35aea1b7,nit-trichy,Civil Engineering,CE,BTECH,4
+nit-trichy__cse__b0584532,nit-trichy,Computer Science and Engineering,CSE,BTECH,4
+nit-trichy__ee__b12d986a,nit-trichy,Electrical and Electronics Engineering,EE,BTECH,4
+nit-trichy__ece__cf97229c,nit-trichy,Electronics and Communication Engineering,ECE,BTECH,4
+nit-trichy__ic__3669984e,nit-trichy,Instrumentation and Control Engineering,IC,BTECH,4
+nit-trichy__me__2089b916,nit-trichy,Mechanical Engineering,ME,BTECH,4
+nit-trichy__mt__5bd486b4,nit-trichy,Metallurgical and Materials Engineering,MT,BTECH,4
+nit-trichy__pie__083539ca,nit-trichy,Production Engineering,PIE,BTECH,4
+nit-uttarakhand__ce__35aea1b7,nit-uttarakhand,Civil Engineering,CE,BTECH,4
+nit-uttarakhand__cse__b0584532,nit-uttarakhand,Computer Science and Engineering,CSE,BTECH,4
+nit-uttarakhand__ee__b12d986a,nit-uttarakhand,Electrical and Electronics Engineering,EE,BTECH,4
+nit-uttarakhand__ece__cf97229c,nit-uttarakhand,Electronics and Communication Engineering,ECE,BTECH,4
+nit-uttarakhand__me__2089b916,nit-uttarakhand,Mechanical Engineering,ME,BTECH,4
+nit-warangal__other__8f29b372,nit-warangal,Bio Technology,OTHER,BTECH,4
+nit-warangal__che__94d3e673,nit-warangal,Chemical Engineering,CHE,BTECH,4
+nit-warangal__chem__e362ad22,nit-warangal,Chemistry,CHEM,INTEGRATED_MTECH,5
+nit-warangal__ce__35aea1b7,nit-warangal,Civil Engineering,CE,BTECH,4
+nit-warangal__csai__55ba71b1,nit-warangal,Computer Science and Engineering ( Artificial Intelligence & Data Science),CSAI,BTECH,4
+nit-warangal__cse__b0584532,nit-warangal,Computer Science and Engineering,CSE,BTECH,4
+nit-warangal__ee__b12d986a,nit-warangal,Electrical and Electronics Engineering,EE,BTECH,4
+nit-warangal__ece__cf97229c,nit-warangal,Electronics and Communication Engineering,ECE,BTECH,4
+nit-warangal__ece__c467df88,nit-warangal,Electronics and Communication Engineering (VLSI Design and Technology),ECE,BTECH,4
+nit-warangal__other__4b6ef6f9,nit-warangal,Mathematics,OTHER,INTEGRATED_MTECH,5
+nit-warangal__mnc__1723b482,nit-warangal,Mathematics and Computing,MNC,BTECH,4
+nit-warangal__me__2089b916,nit-warangal,Mechanical Engineering,ME,BTECH,4
+nit-warangal__mt__5bd486b4,nit-warangal,Metallurgical and Materials Engineering,MT,BTECH,4
+nit-warangal__phys__d168f772,nit-warangal,Physics,PHYS,INTEGRATED_MTECH,5
+svnit-surat__ai__8eab2f04,svnit-surat,Artificial Intelligence,AI,BTECH,4
+svnit-surat__ai__fdde2608,svnit-surat,Artificial Intelligence,AI,INTEGRATED_MTECH,5
+svnit-surat__che__94d3e673,svnit-surat,Chemical Engineering,CHE,BTECH,4
+svnit-surat__chem__e362ad22,svnit-surat,Chemistry,CHEM,INTEGRATED_MTECH,5
+svnit-surat__ce__35aea1b7,svnit-surat,Civil Engineering,CE,BTECH,4
+svnit-surat__cse__b0584532,svnit-surat,Computer Science and Engineering,CSE,BTECH,4
+svnit-surat__ee__981a7a76,svnit-surat,Electrical Engineering,EE,BTECH,4
+svnit-surat__ece__cf97229c,svnit-surat,Electronics and Communication Engineering,ECE,BTECH,4
+svnit-surat__ece__68ecb186,svnit-surat,Electronics and VLSI Engineering,ECE,BTECH,4
+svnit-surat__ep__a481a5c0,svnit-surat,Engineering Physics,EP,BTECH,4
+svnit-surat__chem__00b41f19,svnit-surat,Industrial Chemistry,CHEM,BTECH,4
+svnit-surat__other__4b6ef6f9,svnit-surat,Mathematics,OTHER,INTEGRATED_MTECH,5
+svnit-surat__mnc__1723b482,svnit-surat,Mathematics and Computing,MNC,BTECH,4
+svnit-surat__me__2089b916,svnit-surat,Mechanical Engineering,ME,BTECH,4
+svnit-surat__phys__d168f772,svnit-surat,Physics,PHYS,INTEGRATED_MTECH,5
+vnit-nagpur__arch__13df6d66,vnit-nagpur,Architecture,ARCH,BARCH,5
+vnit-nagpur__che__94d3e673,vnit-nagpur,Chemical Engineering,CHE,BTECH,4
+vnit-nagpur__ce__35aea1b7,vnit-nagpur,Civil Engineering,CE,BTECH,4
+vnit-nagpur__cse__b0584532,vnit-nagpur,Computer Science and Engineering,CSE,BTECH,4
+vnit-nagpur__ee__b12d986a,vnit-nagpur,Electrical and Electronics Engineering,EE,BTECH,4
+vnit-nagpur__ece__cf97229c,vnit-nagpur,Electronics and Communication Engineering,ECE,BTECH,4
+vnit-nagpur__me__2089b916,vnit-nagpur,Mechanical Engineering,ME,BTECH,4
+vnit-nagpur__mt__5bd486b4,vnit-nagpur,Metallurgical and Materials Engineering,MT,BTECH,4
+vnit-nagpur__min__8bab0ccb,vnit-nagpur,Mining Engineering,MIN,BTECH,4
+nit-andhra-pradesh__other__8f29b372,nit-andhra-pradesh,Bio Technology,OTHER,BTECH,4
+nit-andhra-pradesh__che__94d3e673,nit-andhra-pradesh,Chemical Engineering,CHE,BTECH,4
+nit-andhra-pradesh__ce__35aea1b7,nit-andhra-pradesh,Civil Engineering,CE,BTECH,4
+nit-andhra-pradesh__cse__b0584532,nit-andhra-pradesh,Computer Science and Engineering,CSE,BTECH,4
+nit-andhra-pradesh__ee__b12d986a,nit-andhra-pradesh,Electrical and Electronics Engineering,EE,BTECH,4
+nit-andhra-pradesh__ece__cf97229c,nit-andhra-pradesh,Electronics and Communication Engineering,ECE,BTECH,4
+nit-andhra-pradesh__me__2089b916,nit-andhra-pradesh,Mechanical Engineering,ME,BTECH,4
+nit-andhra-pradesh__mt__5bd486b4,nit-andhra-pradesh,Metallurgical and Materials Engineering,MT,BTECH,4
+iiest-shibpur__ae__28175359,iiest-shibpur,Aerospace Engineering,AE,BTECH,4
+iiest-shibpur__arch__13df6d66,iiest-shibpur,Architecture,ARCH,BARCH,5
+iiest-shibpur__ce__35aea1b7,iiest-shibpur,Civil Engineering,CE,BTECH,4
+iiest-shibpur__cse__b0584532,iiest-shibpur,Computer Science and Engineering,CSE,BTECH,4
+iiest-shibpur__ee__981a7a76,iiest-shibpur,Electrical Engineering,EE,BTECH,4
+iiest-shibpur__ece__a7e003d1,iiest-shibpur,Electronics and Telecommunication Engineering,ECE,BTECH,4
+iiest-shibpur__it__e2271674,iiest-shibpur,Information Technology,IT,BTECH,4
+iiest-shibpur__me__2089b916,iiest-shibpur,Mechanical Engineering,ME,BTECH,4
+iiest-shibpur__mt__1be3f361,iiest-shibpur,Metallurgy and Materials Engineering,MT,BTECH,4
+iiest-shibpur__min__8bab0ccb,iiest-shibpur,Mining Engineering,MIN,BTECH,4
+abv-iiitm-gwalior__cse__b0584532,abv-iiitm-gwalior,Computer Science and Engineering,CSE,BTECH,4
+abv-iiitm-gwalior__ee__b12d986a,abv-iiitm-gwalior,Electrical and Electronics Engineering,EE,BTECH,4
+abv-iiitm-gwalior__ibti__d5498e28,abv-iiitm-gwalior,Integrated B. Tech.(IT) and M. Tech (IT),IBTI,INTEGRATED_MTECH,5
+abv-iiitm-gwalior__ibti__717bb84a,abv-iiitm-gwalior,Integrated B. Tech.(IT) and MBA,IBTI,DUAL,5
+abv-iiitm-gwalior__mnc__7bc187c4,abv-iiitm-gwalior,Mathematics and Scientific Computing,MNC,BTECH,4
+iiit-kota__ai__c991dc01,iiit-kota,Artificial Intelligence and Data Engineering,AI,BTECH,4
+iiit-kota__cse__b0584532,iiit-kota,Computer Science and Engineering,CSE,BTECH,4
+iiit-kota__ece__cf97229c,iiit-kota,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-guwahati__cse__b0584532,iiit-guwahati,Computer Science and Engineering,CSE,BTECH,4
+iiit-guwahati__ece__cf97229c,iiit-guwahati,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-kalyani__cse__b0584532,iiit-kalyani,Computer Science and Engineering,CSE,BTECH,4
+iiit-kalyani__ece__cf97229c,iiit-kalyani,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-sonepat__cse__b0584532,iiit-sonepat,Computer Science and Engineering,CSE,BTECH,4
+iiit-sonepat__ds__7dcbed75,iiit-sonepat,CSE ( Data Science & Analytics),DS,BTECH,4
+iiit-sonepat__it__e2271674,iiit-sonepat,Information Technology,IT,BTECH,4
+iiit-una__cse__b0584532,iiit-una,Computer Science and Engineering,CSE,BTECH,4
+iiit-una__cse__372089a8,iiit-una,Computer Science and Engineering (Cyber Security),CSE,BTECH,4
+iiit-una__csds__7ffd6b5f,iiit-una,Computer Science and Engineering (Data Science),CSDS,BTECH,4
+iiit-una__ece__cf97229c,iiit-una,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-una__it__e2271674,iiit-una,Information Technology,IT,BTECH,4
+iiit-sri-city__ai__d5dbd33f,iiit-sri-city,Artificial Intelligence and Data Science,AI,BTECH,4
+iiit-sri-city__cse__b0584532,iiit-sri-city,Computer Science and Engineering,CSE,BTECH,4
+iiit-sri-city__ece__cf97229c,iiit-sri-city,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-vadodara__cse__b0584532,iiit-vadodara,Computer Science and Engineering,CSE,BTECH,4
+iiit-vadodara__it__e2271674,iiit-vadodara,Information Technology,IT,BTECH,4
+iiit-allahabad__ece__cf97229c,iiit-allahabad,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-allahabad__it__e2271674,iiit-allahabad,Information Technology,IT,BTECH,4
+iiit-allahabad__it__5fbd3e05,iiit-allahabad,Information Technology-Business Informatics,IT,BTECH,4
+iiitdm-kancheepuram__me__7e429012,iiitdm-kancheepuram,B.Tech in Mechanical Engineering and M.Tech in AI and Robotics,ME,DUAL,5
+iiitdm-kancheepuram__ece__45a825cf,iiitdm-kancheepuram,B.Tech. in Electronics and Communication Engineering and M.Tech. in Communication Systems,ECE,DUAL,5
+iiitdm-kancheepuram__ece__cf42b78c,iiitdm-kancheepuram,B.Tech. in Electronics and Communication Engineering and M.Tech. in VLSI Design,ECE,DUAL,5
+iiitdm-kancheepuram__cse__b0584532,iiitdm-kancheepuram,Computer Science and Engineering,CSE,BTECH,4
+iiitdm-kancheepuram__cse__2febe8a2,iiitdm-kancheepuram,Computer Science and Engineering,CSE,DUAL,5
+iiitdm-kancheepuram__csai__c172919c,iiitdm-kancheepuram,Computer Science and Engineering with Major in Artificial Intelligence,CSAI,BTECH,4
+iiitdm-kancheepuram__ece__cf97229c,iiitdm-kancheepuram,Electronics and Communication Engineering,ECE,BTECH,4
+iiitdm-kancheepuram__me__2089b916,iiitdm-kancheepuram,Mechanical Engineering,ME,BTECH,4
+iiitdm-kancheepuram__pie__ce26cb71,iiitdm-kancheepuram,Smart Manufacturing,PIE,BTECH,4
+iiitdm-jabalpur__cse__b0584532,iiitdm-jabalpur,Computer Science and Engineering,CSE,BTECH,4
+iiitdm-jabalpur__ece__cf97229c,iiitdm-jabalpur,Electronics and Communication Engineering,ECE,BTECH,4
+iiitdm-jabalpur__me__2089b916,iiitdm-jabalpur,Mechanical Engineering,ME,BTECH,4
+iiitdm-jabalpur__pie__ce26cb71,iiitdm-jabalpur,Smart Manufacturing,PIE,BTECH,4
+iiit-manipur__cse__b0584532,iiit-manipur,Computer Science and Engineering,CSE,BTECH,4
+iiit-manipur__csai__de7303c8,iiit-manipur,Computer Science and Engineering with specialization in Artificial Intelligence and Data Science,CSAI,BTECH,4
+iiit-manipur__ece__cf97229c,iiit-manipur,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-manipur__ece__485e632d,iiit-manipur,Electronics and Communication Engineering with specialization in VLSI and Embedded Systems,ECE,BTECH,4
+iiit-trichy__cse__b0584532,iiit-trichy,Computer Science and Engineering,CSE,BTECH,4
+iiit-trichy__ece__cf97229c,iiit-trichy,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-lucknow__cse__4d06cd02,iiit-lucknow,Computer Science,CSE,BTECH,4
+iiit-lucknow__csai__3d49bfa5,iiit-lucknow,Computer Science and Artificial Intelligence,CSAI,BTECH,4
+iiit-lucknow__csbs__192c3dc2,iiit-lucknow,Computer Science and Business,CSBS,BTECH,4
+iiit-lucknow__it__e2271674,iiit-lucknow,Information Technology,IT,BTECH,4
+iiit-dharwad__cse__b0584532,iiit-dharwad,Computer Science and Engineering,CSE,BTECH,4
+iiit-dharwad__ai__3d1f4024,iiit-dharwad,Data Science and Artificial Intelligence,AI,BTECH,4
+iiit-dharwad__ece__cf97229c,iiit-dharwad,Electronics and Communication Engineering,ECE,BTECH,4
+iiitdm-kurnool__ai__d5dbd33f,iiitdm-kurnool,Artificial Intelligence and Data Science,AI,BTECH,4
+iiitdm-kurnool__cse__b0584532,iiitdm-kurnool,Computer Science and Engineering,CSE,BTECH,4
+iiitdm-kurnool__cse__2febe8a2,iiitdm-kurnool,Computer Science and Engineering,CSE,DUAL,5
+iiitdm-kurnool__ece__949ff6ed,iiitdm-kurnool,Electronics and Communication Engineering,ECE,DUAL,5
+iiitdm-kurnool__ece__24a2a3e0,iiitdm-kurnool,Electronics and Communication Engineering with specialization in Design and Manufacturing,ECE,BTECH,4
+iiitdm-kurnool__me__2d8e8817,iiitdm-kurnool,Mechanical Engineering,ME,DUAL,5
+iiitdm-kurnool__pie__72b26fee,iiitdm-kurnool,Mechanical Engineering with specialization in Design and Manufacturing,PIE,BTECH,4
+iiit-kottayam__cse__b0584532,iiit-kottayam,Computer Science and Engineering,CSE,BTECH,4
+iiit-kottayam__csai__de7303c8,iiit-kottayam,Computer Science and Engineering with specialization in Artificial Intelligence and Data Science,CSAI,BTECH,4
+iiit-kottayam__cse__720ac532,iiit-kottayam,Computer Science and Engineering with Specialization in Cyber Security,CSE,BTECH,4
+iiit-kottayam__ece__cf97229c,iiit-kottayam,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-ranchi__cse__b0584532,iiit-ranchi,Computer Science and Engineering,CSE,BTECH,4
+iiit-ranchi__csai__19ab3ee4,iiit-ranchi,Computer Science and Engineering (with Specialization of Data Science and Artificial Intelligence),CSAI,BTECH,4
+iiit-ranchi__ece__cf97229c,iiit-ranchi,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-ranchi__ece__f06294e2,iiit-ranchi,Electronics and Communication Engineering (with Specialization of Embedded Systems and Internet of Things),ECE,BTECH,4
+iiit-nagpur__cse__b0584532,iiit-nagpur,Computer Science and Engineering,CSE,BTECH,4
+iiit-nagpur__cse__8b14b70e,iiit-nagpur,Computer Science Engineering (Artificial lntelligence and Machine Learning),CSE,BTECH,4
+iiit-nagpur__csds__fde77af6,iiit-nagpur,Computer Science Engineering (Data Science and Analytics),CSDS,BTECH,4
+iiit-nagpur__cse__cdd15d88,iiit-nagpur,Computer Science Engineering (Human Computer lnteraction and Gaming Technology),CSE,BTECH,4
+iiit-nagpur__ece__cf97229c,iiit-nagpur,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-nagpur__ece__615aeb4a,iiit-nagpur,Electronics and Communication Engineering (Internet of Things),ECE,BTECH,4
+iiit-pune__cse__b0584532,iiit-pune,Computer Science and Engineering,CSE,BTECH,4
+iiit-pune__ece__cf97229c,iiit-pune,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-bhagalpur__cse__b0584532,iiit-bhagalpur,Computer Science and Engineering,CSE,BTECH,4
+iiit-bhagalpur__ece__cf97229c,iiit-bhagalpur,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-bhagalpur__mnc__1723b482,iiit-bhagalpur,Mathematics and Computing,MNC,BTECH,4
+iiit-bhagalpur__ma__4d235ee5,iiit-bhagalpur,Mechatronics and Automation Engineering,MA,BTECH,4
+iiit-bhopal__cse__b0584532,iiit-bhopal,Computer Science and Engineering,CSE,BTECH,4
+iiit-bhopal__csai__5c2de773,iiit-bhopal,Computer Science and Engineering (Artificial Intelligence),CSAI,BTECH,4
+iiit-bhopal__cse__ca4eac76,iiit-bhopal,Computer Science and Engineering (Cyber Physical System),CSE,BTECH,4
+iiit-bhopal__cse__372089a8,iiit-bhopal,Computer Science and Engineering (Cyber Security),CSE,BTECH,4
+iiit-bhopal__csds__7ffd6b5f,iiit-bhopal,Computer Science and Engineering (Data Science),CSDS,BTECH,4
+iiit-bhopal__ece__cf97229c,iiit-bhopal,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-bhopal__it__e2271674,iiit-bhopal,Information Technology,IT,BTECH,4
+iiit-surat__cse__b0584532,iiit-surat,Computer Science and Engineering,CSE,BTECH,4
+iiit-surat__ece__cf97229c,iiit-surat,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-agartala__cse__b0584532,iiit-agartala,Computer Science and Engineering,CSE,BTECH,4
+iiit-raichur__ai__d5dbd33f,iiit-raichur,Artificial Intelligence and Data Science,AI,BTECH,4
+iiit-raichur__cse__b0584532,iiit-raichur,Computer Science and Engineering,CSE,BTECH,4
+iiit-raichur__mnc__1723b482,iiit-raichur,Mathematics and Computing,MNC,BTECH,4
+iiitv-icd-diu__cse__b0584532,iiitv-icd-diu,Computer Science and Engineering,CSE,BTECH,4
+assam-university-silchar__other__26529ac8,assam-university-silchar,Agricultural Engineering,OTHER,BTECH,4
+assam-university-silchar__cse__b0584532,assam-university-silchar,Computer Science and Engineering,CSE,BTECH,4
+assam-university-silchar__ece__cf97229c,assam-university-silchar,Electronics and Communication Engineering,ECE,BTECH,4
+bit-mesra__arch__13df6d66,bit-mesra,Architecture,ARCH,BARCH,5
+bit-mesra__ai__449e55df,bit-mesra,Artificial Intelligence and Machine Learning,AI,BTECH,4
+bit-mesra__other__8f29b372,bit-mesra,Bio Technology,OTHER,BTECH,4
+bit-mesra__che__94d3e673,bit-mesra,Chemical Engineering,CHE,BTECH,4
+bit-mesra__ce__35aea1b7,bit-mesra,Civil Engineering,CE,BTECH,4
+bit-mesra__cse__b0584532,bit-mesra,Computer Science and Engineering,CSE,BTECH,4
+bit-mesra__ee__b12d986a,bit-mesra,Electrical and Electronics Engineering,EE,BTECH,4
+bit-mesra__ece__cf97229c,bit-mesra,Electronics and Communication Engineering,ECE,BTECH,4
+bit-mesra__ft__9c0d1545,bit-mesra,Food Engineering and Technology,FT,BTECH,4
+bit-mesra__mnc__80112d05,bit-mesra,Mathematics and Computing,MNC,INTEGRATED_MTECH,5
+bit-mesra__me__2089b916,bit-mesra,Mechanical Engineering,ME,BTECH,4
+bit-mesra__phys__d168f772,bit-mesra,Physics,PHYS,INTEGRATED_MTECH,5
+bit-mesra__pie__8cd374a9,bit-mesra,Production and Industrial Engineering,PIE,BTECH,4
+bit-mesra__ds__7ffb5319,bit-mesra,Quantitative Economics & Data Science,DS,INTEGRATED_MTECH,5
+gkv-haridwar__cse__b0584532,gkv-haridwar,Computer Science and Engineering,CSE,BTECH,4
+gkv-haridwar__ee__981a7a76,gkv-haridwar,Electrical Engineering,EE,BTECH,4
+gkv-haridwar__ece__cf97229c,gkv-haridwar,Electronics and Communication Engineering,ECE,BTECH,4
+gkv-haridwar__me__2089b916,gkv-haridwar,Mechanical Engineering,ME,BTECH,4
+iict-bhadohi__tt__6dee4646,iict-bhadohi,Carpet and Textile Technology,TT,BTECH,4
+iitram-ahmedabad__ce__35aea1b7,iitram-ahmedabad,Civil Engineering,CE,BTECH,4
+iitram-ahmedabad__cse__846f79fc,iitram-ahmedabad,Computer Engineering,CSE,BTECH,4
+iitram-ahmedabad__ee__981a7a76,iitram-ahmedabad,Electrical Engineering,EE,BTECH,4
+iitram-ahmedabad__me__2089b916,iitram-ahmedabad,Mechanical Engineering,ME,BTECH,4
+ggu-bilaspur__che__94d3e673,ggu-bilaspur,Chemical Engineering,CHE,BTECH,4
+ggu-bilaspur__ce__35aea1b7,ggu-bilaspur,Civil Engineering,CE,BTECH,4
+ggu-bilaspur__cse__b0584532,ggu-bilaspur,Computer Science and Engineering,CSE,BTECH,4
+ggu-bilaspur__ee__981a7a76,ggu-bilaspur,Electrical Engineering,EE,BTECH,4
+ggu-bilaspur__ece__cf97229c,ggu-bilaspur,Electronics and Communication Engineering,ECE,BTECH,4
+ggu-bilaspur__pie__1a0c89cf,ggu-bilaspur,Industrial and Production Engineering,PIE,BTECH,4
+ggu-bilaspur__it__e2271674,ggu-bilaspur,Information Technology,IT,BTECH,4
+ggu-bilaspur__me__2089b916,ggu-bilaspur,Mechanical Engineering,ME,BTECH,4
+jkiapt-allahabad__csai__c172919c,jkiapt-allahabad,Computer Science and Engineering with Major in Artificial Intelligence,CSAI,BTECH,4
+jkiapt-allahabad__ece__cf97229c,jkiapt-allahabad,Electronics and Communication Engineering,ECE,BTECH,4
+nielit-aurangabad__other__1487a5ee,nielit-aurangabad,Electronic Engineering,OTHER,BTECH,4
+niamt-ranchi__cse__846f79fc,niamt-ranchi,Computer Engineering,CSE,BTECH,4
+niamt-ranchi__me__2089b916,niamt-ranchi,Mechanical Engineering,ME,BTECH,4
+niamt-ranchi__mt__1be3f361,niamt-ranchi,Metallurgy and Materials Engineering,MT,BTECH,4
+niamt-ranchi__pie__8cd374a9,niamt-ranchi,Production and Industrial Engineering,PIE,BTECH,4
+sliet-longowal__che__94d3e673,sliet-longowal,Chemical Engineering,CHE,BTECH,4
+sliet-longowal__chem__e362ad22,sliet-longowal,Chemistry,CHEM,INTEGRATED_MTECH,5
+sliet-longowal__ce__35aea1b7,sliet-longowal,Civil Engineering,CE,BTECH,4
+sliet-longowal__cse__b0584532,sliet-longowal,Computer Science and Engineering,CSE,BTECH,4
+sliet-longowal__ee__981a7a76,sliet-longowal,Electrical Engineering,EE,BTECH,4
+sliet-longowal__ece__cf97229c,sliet-longowal,Electronics and Communication Engineering,ECE,BTECH,4
+sliet-longowal__ft__191f2f78,sliet-longowal,Food Technology,FT,BTECH,4
+sliet-longowal__ic__3669984e,sliet-longowal,Instrumentation and Control Engineering,IC,BTECH,4
+sliet-longowal__other__4b6ef6f9,sliet-longowal,Mathematics,OTHER,INTEGRATED_MTECH,5
+sliet-longowal__me__2089b916,sliet-longowal,Mechanical Engineering,ME,BTECH,4
+sliet-longowal__phys__d168f772,sliet-longowal,Physics,PHYS,INTEGRATED_MTECH,5
+mizoram-university__arch__13df6d66,mizoram-university,Architecture,ARCH,BARCH,5
+mizoram-university__ce__35aea1b7,mizoram-university,Civil Engineering,CE,BTECH,4
+mizoram-university__cse__846f79fc,mizoram-university,Computer Engineering,CSE,BTECH,4
+mizoram-university__ee__981a7a76,mizoram-university,Electrical Engineering,EE,BTECH,4
+mizoram-university__ece__cf97229c,mizoram-university,Electronics and Communication Engineering,ECE,BTECH,4
+mizoram-university__it__e2271674,mizoram-university,Information Technology,IT,BTECH,4
+tezpur-university__bd__5b0e822a,tezpur-university,Bachelor of Design,BD,OTHER,4
+tezpur-university__ce__35aea1b7,tezpur-university,Civil Engineering,CE,BTECH,4
+tezpur-university__cse__b0584532,tezpur-university,Computer Science and Engineering,CSE,BTECH,4
+tezpur-university__ee__981a7a76,tezpur-university,Electrical Engineering,EE,BTECH,4
+tezpur-university__ece__cf97229c,tezpur-university,Electronics and Communication Engineering,ECE,BTECH,4
+tezpur-university__ft__9c0d1545,tezpur-university,Food Engineering and Technology,FT,BTECH,4
+tezpur-university__me__2089b916,tezpur-university,Mechanical Engineering,ME,BTECH,4
+spa-bhopal__arch__13df6d66,spa-bhopal,Architecture,ARCH,BARCH,5
+spa-bhopal__plan__4e9ac051,spa-bhopal,Planning,PLAN,BPLAN,4
+spa-delhi__arch__13df6d66,spa-delhi,Architecture,ARCH,BARCH,5
+spa-delhi__plan__4e9ac051,spa-delhi,Planning,PLAN,BPLAN,4
+spa-vijayawada__arch__13df6d66,spa-vijayawada,Architecture,ARCH,BARCH,5
+spa-vijayawada__plan__4e9ac051,spa-vijayawada,Planning,PLAN,BPLAN,4
+smvdu-katra__arch__13df6d66,smvdu-katra,Architecture,ARCH,BARCH,5
+smvdu-katra__mnc__76693b29,smvdu-katra,B.Tech in Mathematics and Computing,MNC,BTECH,4
+smvdu-katra__other__8f29b372,smvdu-katra,Bio Technology,OTHER,BTECH,4
+smvdu-katra__ce__35aea1b7,smvdu-katra,Civil Engineering,CE,BTECH,4
+smvdu-katra__cse__b0584532,smvdu-katra,Computer Science and Engineering,CSE,BTECH,4
+smvdu-katra__ee__981a7a76,smvdu-katra,Electrical Engineering,EE,BTECH,4
+smvdu-katra__ece__cf97229c,smvdu-katra,Electronics and Communication Engineering,ECE,BTECH,4
+smvdu-katra__me__2089b916,smvdu-katra,Mechanical Engineering,ME,BTECH,4
+iiit-naya-raipur__cse__b0584532,iiit-naya-raipur,Computer Science and Engineering,CSE,BTECH,4
+iiit-naya-raipur__ai__3d1f4024,iiit-naya-raipur,Data Science and Artificial Intelligence,AI,BTECH,4
+iiit-naya-raipur__ece__cf97229c,iiit-naya-raipur,Electronics and Communication Engineering,ECE,BTECH,4
+university-of-hyderabad__cse__2febe8a2,university-of-hyderabad,Computer Science and Engineering,CSE,DUAL,5
+university-of-hyderabad__mt__393952e9,university-of-hyderabad,Materials Engineering,MT,INTEGRATED_MTECH,5
+pec-chandigarh__ae__28175359,pec-chandigarh,Aerospace Engineering,AE,BTECH,4
+pec-chandigarh__ce__35aea1b7,pec-chandigarh,Civil Engineering,CE,BTECH,4
+pec-chandigarh__cse__b0584532,pec-chandigarh,Computer Science and Engineering,CSE,BTECH,4
+pec-chandigarh__csai__81ff9961,pec-chandigarh,Computer Science Engineering (Artificial Intelligence),CSAI,BTECH,4
+pec-chandigarh__csds__a1b6aa31,pec-chandigarh,Computer Science Engineering (Data Science),CSDS,BTECH,4
+pec-chandigarh__ee__981a7a76,pec-chandigarh,Electrical Engineering,EE,BTECH,4
+pec-chandigarh__ece__cf97229c,pec-chandigarh,Electronics and Communication Engineering,ECE,BTECH,4
+pec-chandigarh__ece__3f7ce3c1,pec-chandigarh,Electronics Engineering (VLSI Design and Technology),ECE,BTECH,4
+pec-chandigarh__mnc__1723b482,pec-chandigarh,Mathematics and Computing,MNC,BTECH,4
+pec-chandigarh__me__2089b916,pec-chandigarh,Mechanical Engineering,ME,BTECH,4
+pec-chandigarh__mt__5bd486b4,pec-chandigarh,Metallurgical and Materials Engineering,MT,BTECH,4
+pec-chandigarh__pie__8cd374a9,pec-chandigarh,Production and Industrial Engineering,PIE,BTECH,4
+jnu-delhi__cse__b0584532,jnu-delhi,Computer Science and Engineering,CSE,BTECH,4
+jnu-delhi__ece__cf97229c,jnu-delhi,Electronics and Communication Engineering,ECE,BTECH,4
+iiit-bhubaneswar__cse__846f79fc,iiit-bhubaneswar,Computer Engineering,CSE,BTECH,4
+iiit-bhubaneswar__cse__b0584532,iiit-bhubaneswar,Computer Science and Engineering,CSE,BTECH,4
+iiit-bhubaneswar__ee__b12d986a,iiit-bhubaneswar,Electrical and Electronics Engineering,EE,BTECH,4
+iiit-bhubaneswar__ece__a7e003d1,iiit-bhubaneswar,Electronics and Telecommunication Engineering,ECE,BTECH,4
+iiit-bhubaneswar__it__e2271674,iiit-bhubaneswar,Information Technology,IT,BTECH,4
+cit-kokrajhar__ce__35aea1b7,cit-kokrajhar,Civil Engineering,CE,BTECH,4
+cit-kokrajhar__cse__b0584532,cit-kokrajhar,Computer Science and Engineering,CSE,BTECH,4
+cit-kokrajhar__ece__cf97229c,cit-kokrajhar,Electronics and Communication Engineering,ECE,BTECH,4
+cit-kokrajhar__ft__9c0d1545,cit-kokrajhar,Food Engineering and Technology,FT,BTECH,4
+cit-kokrajhar__other__c2f934ec,cit-kokrajhar,Instrumentation Engineering,OTHER,BTECH,4
+ptu-puducherry__che__94d3e673,ptu-puducherry,Chemical Engineering,CHE,BTECH,4
+ptu-puducherry__ce__35aea1b7,ptu-puducherry,Civil Engineering,CE,BTECH,4
+ptu-puducherry__cse__b0584532,ptu-puducherry,Computer Science and Engineering,CSE,BTECH,4
+ptu-puducherry__ee__b12d986a,ptu-puducherry,Electrical and Electronics Engineering,EE,BTECH,4
+ptu-puducherry__ece__cf97229c,ptu-puducherry,Electronics and Communication Engineering,ECE,BTECH,4
+ptu-puducherry__eie__d0831cad,ptu-puducherry,Electronics and Instrumentation Engineering,EIE,BTECH,4
+ptu-puducherry__it__e2271674,ptu-puducherry,Information Technology,IT,BTECH,4
+ptu-puducherry__me__2089b916,ptu-puducherry,Mechanical Engineering,ME,BTECH,4
+ptu-puducherry__other__727aca66,ptu-puducherry,Mechatronics Engineering,OTHER,BTECH,4
+gkciet-malda__ce__534c1899,gkciet-malda,Civil and Environmental Engineering,CE,BTECH,4
+gkciet-malda__cse__8b14b70e,gkciet-malda,Computer Science Engineering (Artificial lntelligence and Machine Learning),CSE,BTECH,4
+gkciet-malda__ee__981a7a76,gkciet-malda,Electrical Engineering,EE,BTECH,4
+gkciet-malda__ft__191f2f78,gkciet-malda,Food Technology,FT,BTECH,4
+gkciet-malda__me__2089b916,gkciet-malda,Mechanical Engineering,ME,BTECH,4
+cu-rajasthan__bm__f9be1972,cu-rajasthan,Bio Medical Engineering,BM,BTECH,4
+cu-rajasthan__cse__b0584532,cu-rajasthan,Computer Science and Engineering,CSE,BTECH,4
+cu-rajasthan__ece__cf97229c,cu-rajasthan,Electronics and Communication Engineering,ECE,BTECH,4
+niftem-kundli__ft__b43b9731,niftem-kundli,Food Technology and Management,FT,BTECH,4
+niftem-thanjavur__ft__191f2f78,niftem-thanjavur,Food Technology,FT,BTECH,4
+nerist-nirjuli__other__26529ac8,nerist-nirjuli,Agricultural Engineering,OTHER,BTECH,4
+nerist-nirjuli__ce__35aea1b7,nerist-nirjuli,Civil Engineering,CE,BTECH,4
+nerist-nirjuli__cse__b0584532,nerist-nirjuli,Computer Science and Engineering,CSE,BTECH,4
+nerist-nirjuli__ee__981a7a76,nerist-nirjuli,Electrical Engineering,EE,BTECH,4
+nerist-nirjuli__ece__cf97229c,nerist-nirjuli,Electronics and Communication Engineering,ECE,BTECH,4
+nerist-nirjuli__me__2089b916,nerist-nirjuli,Mechanical Engineering,ME,BTECH,4
+iiht-varanasi__tt__5394a887,iiht-varanasi,Handloom and Textile Technology,TT,BTECH,4
+csvtu-bhilai__ce__35aea1b7,csvtu-bhilai,Civil Engineering,CE,BTECH,4
+csvtu-bhilai__csai__81ff9961,csvtu-bhilai,Computer Science Engineering (Artificial Intelligence),CSAI,BTECH,4
+csvtu-bhilai__csds__a1b6aa31,csvtu-bhilai,Computer Science Engineering (Data Science),CSDS,BTECH,4
+ict-ioc-bhubaneswar__che__ab11e22d,ict-ioc-bhubaneswar,Chemical Engineering,CHE,INTEGRATED_MTECH,5
+nehu-shillong__bt__bcc24226,nehu-shillong,Biomedical Engineering,BT,BTECH,4
+nehu-shillong__ece__cf97229c,nehu-shillong,Electronics and Communication Engineering,ECE,BTECH,4
+nehu-shillong__ene__5a1738fe,nehu-shillong,Energy Engineering,ENE,BTECH,4
+nehu-shillong__it__e2271674,nehu-shillong,Information Technology,IT,BTECH,4
+cu-jammu__cse__b0584532,cu-jammu,Computer Science and Engineering,CSE,BTECH,4
+cu-jammu__cse__720ac532,cu-jammu,Computer Science and Engineering with Specialization in Cyber Security,CSE,BTECH,4
+cu-jammu__ece__cf97229c,cu-jammu,Electronics and Communication Engineering,ECE,BTECH,4
+cu-jammu__ece__de0e8d74,cu-jammu,Electronics and Communication Engineering (Avionics),ECE,BTECH,4
+iet-sagar-dhsgsu__ae__69e0ef97,iet-sagar-dhsgsu,Aeronautical Engineering,AE,BTECH,4
+iet-sagar-dhsgsu__cse__b0584532,iet-sagar-dhsgsu,Computer Science and Engineering,CSE,BTECH,4
+iet-sagar-dhsgsu__other__bf89a9b2,iet-sagar-dhsgsu,Dairy Engineering,OTHER,BTECH,4
+iet-sagar-dhsgsu__ece__cf97229c,iet-sagar-dhsgsu,Electronics and Communication Engineering,ECE,BTECH,4
+iet-sagar-dhsgsu__fa__dc035fa4,iet-sagar-dhsgsu,Fashion and Apparel Engineering,FA,BTECH,4
+iet-sagar-dhsgsu__ft__9c0d1545,iet-sagar-dhsgsu,Food Engineering and Technology,FT,BTECH,4
+cu-haryana__ce__35aea1b7,cu-haryana,Civil Engineering,CE,BTECH,4
+cu-haryana__cse__b0584532,cu-haryana,Computer Science and Engineering,CSE,BTECH,4
+cu-haryana__ee__981a7a76,cu-haryana,Electrical Engineering,EE,BTECH,4
+cu-haryana__pp__192e7b90,cu-haryana,Printing and Packaging Technology,PP,BTECH,4
+bit-deoghar__cse__b0584532,bit-deoghar,Computer Science and Engineering,CSE,BTECH,4
+bit-deoghar__ee__b12d986a,bit-deoghar,Electrical and Electronics Engineering,EE,BTECH,4
+bit-deoghar__ece__cf97229c,bit-deoghar,Electronics and Communication Engineering,ECE,BTECH,4
+bit-deoghar__me__2089b916,bit-deoghar,Mechanical Engineering,ME,BTECH,4
+bit-patna__ai__449e55df,bit-patna,Artificial Intelligence and Machine Learning,AI,BTECH,4
+bit-patna__ce__35aea1b7,bit-patna,Civil Engineering,CE,BTECH,4
+bit-patna__cse__b0584532,bit-patna,Computer Science and Engineering,CSE,BTECH,4
+bit-patna__ee__b12d986a,bit-patna,Electrical and Electronics Engineering,EE,BTECH,4
+bit-patna__ece__cf97229c,bit-patna,Electronics and Communication Engineering,ECE,BTECH,4
+bit-patna__me__2089b916,bit-patna,Mechanical Engineering,ME,BTECH,4
+iiht-salem__tt__5394a887,iiht-salem,Handloom and Textile Technology,TT,BTECH,4
+gsv-vadodara__ds__50480f9c,gsv-vadodara,B.Tech in Artificial Intelligenece and Data Science (Transportation and Logistics),DS,BTECH,4
+gsv-vadodara__bta__cf836a5e,gsv-vadodara,B.Tech in Aviation Engineering,BTA,BTECH,4
+gsv-vadodara__ce__90e36ec5,gsv-vadodara,B.Tech in Civil Engineering (Rail Engineering),CE,BTECH,4
+gsv-vadodara__ee__5c9cf3d2,gsv-vadodara,B.Tech in Electrical Engineering ( Rail Engineering),EE,BTECH,4
+gsv-vadodara__ece__16b6f357,gsv-vadodara,B.Tech in Electronics & Communication Engineering (Rail Engineering),ECE,BTECH,4
+gsv-vadodara__me__1257d24e,gsv-vadodara,B.Tech in Mechanical Engineering ( Rail Engineering),ME,BTECH,4
+cu-jharkhand__ce__368cff63,cu-jharkhand,Integrated B. Tech. - M. Tech in Civil Engineering,CE,INTEGRATED_MTECH,5
+cu-jharkhand__cse__e22609b5,cu-jharkhand,Integrated B. Tech. - M. Tech in Computer Science & Engineering,CSE,INTEGRATED_MTECH,5
+cu-jharkhand__ee__34658f7c,cu-jharkhand,Integrated B. Tech. - M. Tech in Electrical Engineering,EE,INTEGRATED_MTECH,5
+cu-jharkhand__mt__d45c4724,cu-jharkhand,Integrated B. Tech.- M. Tech in Metallurgical & Materials Engineering,MT,INTEGRATED_MTECH,5
+iit-bhubaneswar__mnc__1723b482,iit-bhubaneswar,Mathematics and Computing,MNC,BTECH,4
+iit-bombay__phys__14d795c5,iit-bombay,Applied Geophysics,PHYS,OTHER,4
+iit-mandi__ai__3d1f4024,iit-mandi,Data Science and Artificial Intelligence,AI,BTECH,4
+iit-delhi__che__a37bbcb5,iit-delhi,Abu Dhabi Campus - Chemical Engineering,CHE,BTECH,4
+iit-delhi__cse__d509a136,iit-delhi,Abu Dhabi Campus - Computer Science and Engineering,CSE,BTECH,4
+iit-delhi__ene__916a35b5,iit-delhi,Abu Dhabi Campus - Energy Engineering,ENE,BTECH,4
+iit-delhi__chem__efb7b2f5,iit-delhi,Chemistry,CHEM,OTHER,4
+iit-delhi__other__7bea5527,iit-delhi,Design,OTHER,BTECH,4
+iit-indore__ss__6fc2d420,iit-indore,Space Science and Engineering,SS,BTECH,4
+iit-jodhpur__other__f28f1405,iit-jodhpur,Electronics Engineering,OTHER,BTECH,4
+iit-madras__cm__4d4b1031,iit-madras,Computational Engineering and Mechanics,CM,BTECH,4
+iit-madras__bt__d09f1610,iit-madras,Instrumentation and Biomedical Engineering,BT,BTECH,4
+iit-madras__phys__7807c509,iit-madras,Physics,PHYS,OTHER,4
+iit-ism-dhanbad__min__dc021e51,iit-ism-dhanbad,B.Tech Mining Engineering and MBA in Logistic and Supply Chain Management (IIM Mumbai),MIN,DUAL,5
+iit-ism-dhanbad__che__2da0a91d,iit-ism-dhanbad,Chemical Science,CHE,INTEGRATED_MTECH,5
+iit-ism-dhanbad__ps__3062af17,iit-ism-dhanbad,Physical Science,PS,INTEGRATED_MTECH,5
+iit-ropar__da__cae79b30,iit-ropar,Digital Agriculture,DA,BTECH,4
+iit-ropar__ee__56130616,iit-ropar,Electrical Engineering (Integrated Circuit Design and Technology),EE,BTECH,4
+iit-bhu-varanasi__che__56b08fa0,iit-bhu-varanasi,Biochemical Engineering,CHE,BTECH,4
+iit-bhu-varanasi__other__359cc7b2,iit-bhu-varanasi,Bioengineering,OTHER,BTECH,4
+iit-bhu-varanasi__ep__a481a5c0,iit-bhu-varanasi,Engineering Physics,EP,BTECH,4
+iit-bhu-varanasi__chem__00b41f19,iit-bhu-varanasi,Industrial Chemistry,CHEM,BTECH,4
+iit-bhu-varanasi__mt__3bf535f1,iit-bhu-varanasi,Materials Science and Technology,MT,BTECH,4
+iit-bhu-varanasi__mnc__1723b482,iit-bhu-varanasi,Mathematics and Computing,MNC,BTECH,4
+iit-jammu__ep__a481a5c0,iit-jammu,Engineering Physics,EP,BTECH,4
+manit-bhopal__btmt__0c0ea52e,manit-bhopal,B. Tech. and M. Tech. in Engineering and Computational Mechanics (Dual Degree),BTMT,DUAL,5
+manit-bhopal__ee__b89a9af5,manit-bhopal,Energy and Electrical Vehicle Engineering,EE,BTECH,4
+nit-calicut__ene__5a1738fe,nit-calicut,Energy Engineering,ENE,BTECH,4
+nit-patna__ai__d5dbd33f,nit-patna,Artificial Intelligence and Data Science,AI,BTECH,4
+nit-patna__ece__3f7ce3c1,nit-patna,Electronics Engineering (VLSI Design and Technology),ECE,BTECH,4
+nit-arunachal-pradesh__bt__dbade9ba,nit-arunachal-pradesh,Biosciences and Bioengineering,BT,BTECH,4
+nit-kurukshetra__arch__13df6d66,nit-kurukshetra,Architecture,ARCH,BARCH,5
+nit-mizoram__che__80610b4b,nit-mizoram,Chemical Science and Technology,CHE,BTECH,4
+nit-warangal__che__891ac718,nit-warangal,Chemical Engineering,CHE,DUAL,5
+nit-warangal__mt__d237dfd3,nit-warangal,Metallurgical and Materials Engineering,MT,DUAL,5
+iiit-kalyani__csai__55ba71b1,iiit-kalyani,Computer Science and Engineering ( Artificial Intelligence & Data Science),CSAI,BTECH,4
+iiit-kalyani__cse__372089a8,iiit-kalyani,Computer Science and Engineering (Cyber Security),CSE,BTECH,4
+iiit-vadodara__ai__8eab2f04,iiit-vadodara,Artificial Intelligence,AI,BTECH,4
+iiit-vadodara__ece__cf97229c,iiit-vadodara,Electronics and Communication Engineering,ECE,BTECH,4
+iiitdm-kancheepuram__ece__550a791f,iiitdm-kancheepuram,B.Tech. in Electronics and Communication Engineering and M.Tech. in Microelectronics and VLSI Systems,ECE,DUAL,5
+iiitdm-kancheepuram__other__10e24565,iiitdm-kancheepuram,Design Engineering,OTHER,BTECH,4
+iiitdm-kancheepuram__ep__a481a5c0,iiitdm-kancheepuram,Engineering Physics,EP,BTECH,4
+iiit-manipur__cse__720ac532,iiit-manipur,Computer Science and Engineering with Specialization in Cyber Security,CSE,BTECH,4
+iiit-manipur__cse__9a6e09cf,iiit-manipur,Computer Science and Engineering with specialization in Quantum Technologies,CSE,BTECH,4
+iiit-trichy__csai__55ba71b1,iiit-trichy,Computer Science and Engineering ( Artificial Intelligence & Data Science),CSAI,BTECH,4
+iiit-trichy__ece__a267eaec,iiit-trichy,Electronics and Communication Engineering (VLSI Design),ECE,BTECH,4
+iiit-ranchi__mnc__76693b29,iiit-ranchi,B.Tech in Mathematics and Computing,MNC,BTECH,4
+iiit-bhopal__mnc__76693b29,iiit-bhopal,B.Tech in Mathematics and Computing,MNC,BTECH,4
+iiit-bhopal__phys__7c181969,iiit-bhopal,Physics and Computational Engineering,PHYS,BTECH,4
+iiit-surat__csai__71eb0157,iiit-surat,Computer Science and Engineering (Artificial Intelligence and Machine Learning),CSAI,BTECH,4
+iiit-surat__cse__372089a8,iiit-surat,Computer Science and Engineering (Cyber Security),CSE,BTECH,4
+iiitv-icd-diu__ai__8eab2f04,iiitv-icd-diu,Artificial Intelligence,AI,BTECH,4
+iiitv-icd-diu__ece__cf97229c,iiitv-icd-diu,Electronics and Communication Engineering,ECE,BTECH,4
+ggu-bilaspur__av__7589078d,ggu-bilaspur,Animation and VFX,AV,BTECH,4
+ggu-bilaspur__ai__d5dbd33f,ggu-bilaspur,Artificial Intelligence and Data Science,AI,BTECH,4
+nielit-aurangabad__cse__b0584532,nielit-aurangabad,Computer Science and Engineering,CSE,BTECH,4
+sliet-longowal__ai__d5dbd33f,sliet-longowal,Artificial Intelligence and Data Science,AI,BTECH,4
+sliet-longowal__cse__2febe8a2,sliet-longowal,Computer Science and Engineering,CSE,DUAL,5
+sliet-longowal__ee__d2a8dd08,sliet-longowal,Electrical Engineering,EE,DUAL,5
+sliet-longowal__me__2d8e8817,sliet-longowal,Mechanical Engineering,ME,DUAL,5
+tezpur-university__ce__fd24c0ca,tezpur-university,B.Tech. (Civil Engineering) - MBA,CE,DUAL,5
+tezpur-university__cse__53719ceb,tezpur-university,B.Tech. (Computer Science and Engineering) - MBA,CSE,DUAL,5
+tezpur-university__btem__63289238,tezpur-university,B.Tech. (Elctrical Engineering) - MBA,BTEM,DUAL,5
+tezpur-university__ece__c70098b8,tezpur-university,B.Tech. (Electronics and Communication Engineering) - MBA,ECE,DUAL,5
+tezpur-university__ft__facaab28,tezpur-university,B.Tech. (Food Engineering and Technology) - MBA,FT,DUAL,5
+tezpur-university__me__a982e910,tezpur-university,B.Tech. (Mechanical Engineering) - MBA,ME,DUAL,5
+smvdu-katra__ra__971b435d,smvdu-katra,Robotics and AI,RA,BTECH,4
+cu-jammu__mnc__1723b482,cu-jammu,Mathematics and Computing,MNC,BTECH,4
+bit-patna__mnc__80112d05,bit-patna,Mathematics and Computing,MNC,INTEGRATED_MTECH,5
+cu-jharkhand__ce__35aea1b7,cu-jharkhand,Civil Engineering,CE,BTECH,4
+cu-jharkhand__cse__b0584532,cu-jharkhand,Computer Science and Engineering,CSE,BTECH,4
+cu-jharkhand__ee__981a7a76,cu-jharkhand,Electrical Engineering,EE,BTECH,4
+cu-jharkhand__mt__5bd486b4,cu-jharkhand,Metallurgical and Materials Engineering,MT,BTECH,4
+nielit-ropar__btca__9b94df8c,nielit-ropar,B.Tech in CSE (AI and ML),BTCA,BTECH,4
+nielit-patna__cse__b0584532,nielit-patna,Computer Science and Engineering,CSE,BTECH,4
+nielit-ajmer__cse__f7a48946,nielit-ajmer,"Computer Science and Engineering (Internet of Things, Cyber Security including Block Chain Technology )",CSE,BTECH,4
+nielit-gorakhpur__ece__5820d76a,nielit-gorakhpur,B. Tech in Electronics and Communication Engineering with minor in Wearable Electronics,ECE,BTECH,4
+nielit-gorakhpur__cse__3bc27e4f,nielit-gorakhpur,Computer Science and Engineering with minor in AI and ML,CSE,BTECH,4
+rgnau-amethi__ae__28175359,rgnau-amethi,Aerospace Engineering,AE,BTECH,4
+rgnau-amethi__ece__de0e8d74,rgnau-amethi,Electronics and Communication Engineering (Avionics),ECE,BTECH,4
+iust-kashmir__arch__13df6d66,iust-kashmir,Architecture,ARCH,BARCH,5
+sgsits-indore__bt__bcc24226,sgsits-indore,Biomedical Engineering,BT,BTECH,4
+sgsits-indore__ce__35aea1b7,sgsits-indore,Civil Engineering,CE,BTECH,4
+sgsits-indore__cse__b0584532,sgsits-indore,Computer Science and Engineering,CSE,BTECH,4
+sgsits-indore__ee__981a7a76,sgsits-indore,Electrical Engineering,EE,BTECH,4
+sgsits-indore__eie__d0831cad,sgsits-indore,Electronics and Instrumentation Engineering,EIE,BTECH,4
+sgsits-indore__ece__a7e003d1,sgsits-indore,Electronics and Telecommunication Engineering,ECE,BTECH,4
+sgsits-indore__pie__1a0c89cf,sgsits-indore,Industrial and Production Engineering,PIE,BTECH,4
+sgsits-indore__it__e2271674,sgsits-indore,Information Technology,IT,BTECH,4
+sgsits-indore__me__2089b916,sgsits-indore,Mechanical Engineering,ME,BTECH,4
+iit-mandi__ada__997d2123,iit-mandi,Agricultural Engineering with Data Analytics,ADA,BTECH,4
+iit-mandi__che__2e27e8ca,iit-mandi,Chemical Engineering with Data Analytics,CHE,BTECH,4
+iit-mandi__qs__438692c1,iit-mandi,Quantum Science and Engineering,QS,BTECH,4
+iit-delhi__ee__5ff63e50,iit-delhi,Abu Dhabi Campus - Electrical Engineering,EE,BTECH,4
+iit-indore__chem__7ad71ccb,iit-indore,Applied and Industrial Chemistry,CHEM,OTHER,4
+iit-indore__ds__c764a0db,iit-indore,Biomedical Engineering and Data Science,DS,BTECH,4
+iit-indore__econ__9ac276ff,iit-indore,Environmental Economics and Sustainable Engineering,ECON,BTECH,4
+iit-kharagpur__bt__bcc24226,iit-kharagpur,Biomedical Engineering,BT,BTECH,4
+iit-jodhpur__ae__28175359,iit-jodhpur,Aerospace Engineering,AE,BTECH,4
+iit-jodhpur__chem__62c117f9,iit-jodhpur,Engineering Chemistry,CHEM,OTHER,4
+iit-jodhpur__ep__fd3241cf,iit-jodhpur,Engineering Physics,EP,OTHER,4
+iit-jodhpur__mnc__7e6825a1,iit-jodhpur,Mathematics and Computing,MNC,OTHER,4
+iit-kanpur__is__b0bbd5d9,iit-kanpur,Intelligent Systems,IS,BTECH,4
+iit-madras__bm__f0b98e40,iit-madras,BS in Mathematics,BM,OTHER,4
+iit-ism-dhanbad__other__ca60c2b5,iit-ism-dhanbad,Geological Engineering,OTHER,BTECH,4
+iit-ism-dhanbad__other__2de9686b,iit-ism-dhanbad,Geophysical Technology,OTHER,BTECH,4
+iit-ropar__other__806b8e36,iit-ropar,Engineering Science,OTHER,BTECH,4
+iit-bhu-varanasi__bt__bcc24226,iit-bhu-varanasi,Biomedical Engineering,BT,BTECH,4
+iit-palakkad__mt__debaa0c4,iit-palakkad,Materials Engineering,MT,BTECH,4
+iit-jammu__mt__d320b959,iit-jammu,Materials and Metallurgical Engineering,MT,BTECH,4
+iit-jammu__other__a0b8b00f,iit-jammu,Unified Engineering,OTHER,BTECH,4
+iit-dharwad__mm__36fd65f0,iit-dharwad,Major in Mathematics,MM,OTHER,4
+iit-dharwad__phys__b08a1b51,iit-dharwad,Major in Physics,PHYS,OTHER,4
+iisc-bangalore__ae__28175359,iisc-bangalore,Aerospace Engineering,AE,BTECH,4
+iisc-bangalore__mt__9f3ebf41,iisc-bangalore,B.Tech in Materials Science and Engineering,MT,BTECH,4
+iisc-bangalore__mnc__76693b29,iisc-bangalore,B.Tech in Mathematics and Computing,MNC,BTECH,4
+iisc-bangalore__mc__37a62953,iisc-bangalore,Mechanics and Computing,MC,BTECH,4
+nit-jalandhar__ai__8eab2f04,nit-jalandhar,Artificial Intelligence,AI,BTECH,4
+mnit-jaipur__ep__a481a5c0,mnit-jaipur,Engineering Physics,EP,BTECH,4
+mnit-jaipur__mnc__1723b482,mnit-jaipur,Mathematics and Computing,MNC,BTECH,4
+manit-bhopal__ee__c752aaf1,manit-bhopal,Electrical Engineering with E Mobility,EE,BTECH,4
+manit-bhopal__mt__d320b959,manit-bhopal,Materials and Metallurgical Engineering,MT,BTECH,4
+mnnit-allahabad__mnc__1723b482,mnnit-allahabad,Mathematics and Computing,MNC,BTECH,4
+nit-calicut__mnc__2e99c332,nit-calicut,B. Tech. (Mathematics & Computing) M. Tech. in (Mathematics & Computing),MNC,DUAL,5
+nit-manipur__ce__d768b0a7,nit-manipur,Civil Engineering,CE,DUAL,5
+nit-manipur__cse__2febe8a2,nit-manipur,Computer Science and Engineering,CSE,DUAL,5
+nit-manipur__ee__d2a8dd08,nit-manipur,Electrical Engineering,EE,DUAL,5
+nit-manipur__ece__949ff6ed,nit-manipur,Electronics and Communication Engineering,ECE,DUAL,5
+nit-manipur__me__2d8e8817,nit-manipur,Mechanical Engineering,ME,DUAL,5
+nit-rourkela__mnc__76693b29,nit-rourkela,B.Tech in Mathematics and Computing,MNC,BTECH,4
+nit-rourkela__ep__a481a5c0,nit-rourkela,Engineering Physics,EP,BTECH,4
+nit-warangal__ee__ca88278a,nit-warangal,Electrical and Electronics Engineering (Electric Mobility),EE,BTECH,4
+vnit-nagpur__che__2dfe8f63,vnit-nagpur,Chemical Technology (Bioprocess Technology),CHE,BTECH,4
+vnit-nagpur__csai__5db85d2d,vnit-nagpur,Computer Science and Engineering (Artificial Intelligence and Data Science),CSAI,BTECH,4
+vnit-nagpur__ece__3f7ce3c1,vnit-nagpur,Electronics Engineering (VLSI Design and Technology),ECE,BTECH,4
+vnit-nagpur__ep__a481a5c0,vnit-nagpur,Engineering Physics,EP,BTECH,4
+vnit-nagpur__mnc__1723b482,vnit-nagpur,Mathematics and Computing,MNC,BTECH,4
+iiest-shibpur__ag__f16bcc8c,iiest-shibpur,Applied Geology,AG,INTEGRATED_MTECH,5
+iiest-shibpur__chem__e362ad22,iiest-shibpur,Chemistry,CHEM,INTEGRATED_MTECH,5
+iiest-shibpur__mnc__1723b482,iiest-shibpur,Mathematics and Computing,MNC,BTECH,4
+iiest-shibpur__phys__d168f772,iiest-shibpur,Physics,PHYS,INTEGRATED_MTECH,5
+iiit-guwahati__ai__0abc46ba,iiit-guwahati,Electronics Communication and Artificial Intelligence,AI,BTECH,4
+iiit-sonepat__csds__dac5ceba,iiit-sonepat,Computer Science & Engineering (Data Science and Analytics),CSDS,BTECH,4
+iiit-sonepat__csai__5c2de773,iiit-sonepat,Computer Science and Engineering (Artificial Intelligence),CSAI,BTECH,4
+iiit-vadodara__phys__4520ca3b,iiit-vadodara,Applied and Computational Physics,PHYS,BTECH,4
+iiit-vadodara__cse__372089a8,iiit-vadodara,Computer Science and Engineering (Cyber Security),CSE,BTECH,4
+iiit-vadodara__mnc__1723b482,iiit-vadodara,Mathematics and Computing,MNC,BTECH,4
+iiit-allahabad__it__9265af57,iiit-allahabad,B. Tech. Information Technology-Business Informatics (IT- BIn) - Master of Business Administration (MBA),IT,DUAL,5
+iiit-allahabad__ece__949ff6ed,iiit-allahabad,Electronics and Communication Engineering,ECE,DUAL,5
+iiit-allahabad__it__68aa9195,iiit-allahabad,Information Technology,IT,DUAL,5
+iiit-dharwad__ai__d1bc53a5,iiit-dharwad,Artificial Intelligence and Computing,AI,BTECH,4
+iiitdm-kurnool__ai__5735ef49,iiitdm-kurnool,Artificial Intelligence and Data Science,AI,DUAL,5
+iiit-kottayam__mnc__76693b29,iiit-kottayam,B.Tech in Mathematics and Computing,MNC,BTECH,4
+iiit-pune__ai__d5dbd33f,iiit-pune,Artificial Intelligence and Data Science,AI,BTECH,4
+iiit-pune__cs__52a1a271,iiit-pune,Cyber Security,CS,BTECH,4
+iiit-pune__ece__1d9b3dfe,iiit-pune,Microelectronics and VLSI Design,ECE,BTECH,4
+iiit-surat__mnc__76693b29,iiit-surat,B.Tech in Mathematics and Computing,MNC,BTECH,4
+iiitv-icd-diu__cse__372089a8,iiitv-icd-diu,Computer Science and Engineering (Cyber Security),CSE,BTECH,4
+bit-mesra__csai__71eb0157,bit-mesra,Computer Science and Engineering (Artificial Intelligence and Machine Learning),CSAI,BTECH,4
+gkv-haridwar__ra__9d36b517,gkv-haridwar,ROBOTICS & AUTOMATION,RA,BTECH,4
+niamt-ranchi__cse__b0584532,niamt-ranchi,Computer Science and Engineering,CSE,BTECH,4
+niamt-ranchi__mt__5bd486b4,niamt-ranchi,Metallurgical and Materials Engineering,MT,BTECH,4
+sliet-longowal__che__891ac718,sliet-longowal,Chemical Engineering,CHE,DUAL,5
+smvdu-katra__bd__5b0e822a,smvdu-katra,Bachelor of Design,BD,OTHER,4
+smvdu-katra__ft__191f2f78,smvdu-katra,Food Technology,FT,BTECH,4
+university-of-hyderabad__cse__c6d98b34,university-of-hyderabad,Computer Science and Engineering,CSE,INTEGRATED_MTECH,5
+ptu-puducherry__ai__d5dbd33f,ptu-puducherry,Artificial Intelligence and Data Science,AI,BTECH,4
+csvtu-bhilai__cse__b0584532,csvtu-bhilai,Computer Science and Engineering,CSE,BTECH,4
+bit-deoghar__csai__71eb0157,bit-deoghar,Computer Science and Engineering (Artificial Intelligence and Machine Learning),CSAI,BTECH,4
+bit-deoghar__mnc__80112d05,bit-deoghar,Mathematics and Computing,MNC,INTEGRATED_MTECH,5
+bit-patna__csai__71eb0157,bit-patna,Computer Science and Engineering (Artificial Intelligence and Machine Learning),CSAI,BTECH,4
+gsv-vadodara__other__67a26e79,gsv-vadodara,Maritime Engineering,OTHER,BTECH,4
+nielit-ropar__ece__c467df88,nielit-ropar,Electronics and Communication Engineering (VLSI Design and Technology),ECE,BTECH,4
+rgnau-amethi__ai__ba455c52,rgnau-amethi,Artificial Intelligence & Data Science - Aviation Systems,AI,BTECH,4
+iust-kashmir__ee__981a7a76,iust-kashmir,Electrical Engineering,EE,BTECH,4
+nitttr-bhopal__ai__449e55df,nitttr-bhopal,Artificial Intelligence and Machine Learning,AI,BTECH,4
+nitttr-bhopal__ce__35aea1b7,nitttr-bhopal,Civil Engineering,CE,BTECH,4
+nitttr-bhopal__pie__d07f36df,nitttr-bhopal,Digital Manufacturing and IoT,PIE,BTECH,4
+nitttr-bhopal__ee__981a7a76,nitttr-bhopal,Electrical Engineering,EE,BTECH,4
+nitttr-bhopal__ece__cf97229c,nitttr-bhopal,Electronics and Communication Engineering,ECE,BTECH,4
+nitttr-bhopal__me__2089b916,nitttr-bhopal,Mechanical Engineering,ME,BTECH,4
+nitttr-bhopal__ra__9d36b517,nitttr-bhopal,ROBOTICS & AUTOMATION,RA,BTECH,4
+cu-karnataka__csai__71eb0157,cu-karnataka,Computer Science and Engineering (Artificial Intelligence and Machine Learning),CSAI,BTECH,4
+cu-karnataka__ee__981a7a76,cu-karnataka,Electrical Engineering,EE,BTECH,4
+cu-karnataka__ece__cf97229c,cu-karnataka,Electronics and Communication Engineering,ECE,BTECH,4
+cu-karnataka__mnc__1723b482,cu-karnataka,Mathematics and Computing,MNC,BTECH,4
+nielit-agartala__btca__9b94df8c,nielit-agartala,B.Tech in CSE (AI and ML),BTCA,BTECH,4
+nielit-aizawl__csai__71eb0157,nielit-aizawl,Computer Science and Engineering (Artificial Intelligence and Machine Learning),CSAI,BTECH,4
+nielit-aizawl__iti__fcb78fc0,nielit-aizawl,Internet of Things (IoT),ITI,BTECH,4
+nielit-imphal__btca__9b94df8c,nielit-imphal,B.Tech in CSE (AI and ML),BTCA,BTECH,4
+nielit-calicut__btca__9b94df8c,nielit-calicut,B.Tech in CSE (AI and ML),BTCA,BTECH,4
+nielit-kohima__btca__9b94df8c,nielit-kohima,B.Tech in CSE (AI and ML),BTCA,BTECH,4
+nielit-srinagar__btca__9b94df8c,nielit-srinagar,B.Tech in CSE (AI and ML),BTCA,BTECH,4
+cu-punjab__ai__5a0e28d6,cu-punjab,Artificial Intelligence and Machine Learning,AI,DUAL,5
+cu-punjab__cse__b0584532,cu-punjab,Computer Science and Engineering,CSE,BTECH,4
