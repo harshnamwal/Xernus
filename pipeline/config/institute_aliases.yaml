@@ -1,0 +1,967 @@
+institutes:
+  - canonical_name: "Indian Institute of Technology Bhubaneswar"
+    short_name: "IIT Bhubaneswar"
+    type: IIT
+    state: "Odisha"
+    city: "Bhubaneswar"
+    website: "https://www.iitbbs.ac.in"
+    aliases: ["IIT Bhubaneswar", "Indian Institute  of Technology Bhubaneswar"]
+  - canonical_name: "Indian Institute of Technology Bombay"
+    short_name: "IIT Bombay"
+    type: IIT
+    state: "Maharashtra"
+    city: "Mumbai"
+    website: "https://www.iitb.ac.in"
+    aliases: ["IIT Bombay", "Indian Institute  of Technology Bombay"]
+  - canonical_name: "Indian Institute of Technology Mandi"
+    short_name: "IIT Mandi"
+    type: IIT
+    state: "Himachal Pradesh"
+    city: "Mandi"
+    website: "https://www.iitmandi.ac.in"
+    aliases: ["IIT Mandi", "Indian Institute  of Technology Mandi"]
+  - canonical_name: "Indian Institute of Technology Delhi"
+    short_name: "IIT Delhi"
+    type: IIT
+    state: "Delhi"
+    city: "New Delhi"
+    website: "https://www.iitd.ac.in"
+    aliases: ["IIT Delhi", "Indian Institute  of Technology Delhi"]
+  - canonical_name: "Indian Institute of Technology Indore"
+    short_name: "IIT Indore"
+    type: IIT
+    state: "Madhya Pradesh"
+    city: "Indore"
+    website: "https://www.iiti.ac.in"
+    aliases: ["IIT Indore", "Indian Institute  of Technology Indore"]
+  - canonical_name: "Indian Institute of Technology Kharagpur"
+    short_name: "IIT Kharagpur"
+    type: IIT
+    state: "West Bengal"
+    city: "Kharagpur"
+    website: "https://www.iitkgp.ac.in"
+    aliases: ["IIT Kharagpur", "Indian Institute  of Technology Kharagpur"]
+  - canonical_name: "Indian Institute of Technology Hyderabad"
+    short_name: "IIT Hyderabad"
+    type: IIT
+    state: "Telangana"
+    city: "Hyderabad"
+    website: "https://www.iith.ac.in"
+    aliases: ["IIT Hyderabad", "Indian Institute  of Technology Hyderabad"]
+  - canonical_name: "Indian Institute of Technology Jodhpur"
+    short_name: "IIT Jodhpur"
+    type: IIT
+    state: "Rajasthan"
+    city: "Jodhpur"
+    website: "https://www.iitj.ac.in"
+    aliases: ["IIT Jodhpur", "Indian Institute  of Technology Jodhpur"]
+  - canonical_name: "Indian Institute of Technology Kanpur"
+    short_name: "IIT Kanpur"
+    type: IIT
+    state: "Uttar Pradesh"
+    city: "Kanpur"
+    website: "https://www.iitk.ac.in"
+    aliases: ["IIT Kanpur", "Indian Institute  of Technology Kanpur"]
+  - canonical_name: "Indian Institute of Technology Madras"
+    short_name: "IIT Madras"
+    type: IIT
+    state: "Tamil Nadu"
+    city: "Chennai"
+    website: "https://www.iitm.ac.in"
+    aliases: ["IIT Madras", "Indian Institute  of Technology Madras"]
+  - canonical_name: "Indian Institute of Technology Gandhinagar"
+    short_name: "IIT Gandhinagar"
+    type: IIT
+    state: "Gujarat"
+    city: "Gandhinagar"
+    website: "https://www.iitgn.ac.in"
+    aliases: ["IIT Gandhinagar", "Indian Institute  of Technology Gandhinagar"]
+  - canonical_name: "Indian Institute of Technology Patna"
+    short_name: "IIT Patna"
+    type: IIT
+    state: "Bihar"
+    city: "Patna"
+    website: "https://www.iitp.ac.in"
+    aliases: ["IIT Patna", "Indian Institute  of Technology Patna"]
+  - canonical_name: "Indian Institute of Technology Roorkee"
+    short_name: "IIT Roorkee"
+    type: IIT
+    state: "Uttarakhand"
+    city: "Roorkee"
+    website: "https://www.iitr.ac.in"
+    aliases: ["IIT Roorkee", "Indian Institute  of Technology Roorkee"]
+  - canonical_name: "Indian Institute of Technology (ISM) Dhanbad"
+    short_name: "IIT (ISM) Dhanbad"
+    type: IIT
+    state: "Jharkhand"
+    city: "Dhanbad"
+    website: "https://www.iitism.ac.in"
+    aliases: ["IIT ISM Dhanbad", "Indian Institute of Technology (ISM) Dhanbad", "Indian School of Mines Dhanbad"]
+  - canonical_name: "Indian Institute of Technology Ropar"
+    short_name: "IIT Ropar"
+    type: IIT
+    state: "Punjab"
+    city: "Rupnagar"
+    website: "https://www.iitrpr.ac.in"
+    aliases: ["IIT Ropar", "Indian Institute  of Technology Ropar"]
+  - canonical_name: "Indian Institute of Technology (BHU) Varanasi"
+    short_name: "IIT (BHU) Varanasi"
+    type: IIT
+    state: "Uttar Pradesh"
+    city: "Varanasi"
+    website: "https://www.iitbhu.ac.in"
+    aliases: ["IIT BHU Varanasi", "Indian Institute of Technology (BHU) Varanasi"]
+  - canonical_name: "Indian Institute of Technology Guwahati"
+    short_name: "IIT Guwahati"
+    type: IIT
+    state: "Assam"
+    city: "Guwahati"
+    website: "https://www.iitg.ac.in"
+    aliases: ["IIT Guwahati", "Indian Institute  of Technology Guwahati"]
+  - canonical_name: "Indian Institute of Technology Bhilai"
+    short_name: "IIT Bhilai"
+    type: IIT
+    state: "Chhattisgarh"
+    city: "Bhilai"
+    website: "https://www.iitbhilai.ac.in"
+    aliases: ["IIT Bhilai", "Indian Institute  of Technology Bhilai"]
+  - canonical_name: "Indian Institute of Technology Goa"
+    short_name: "IIT Goa"
+    type: IIT
+    state: "Goa"
+    city: "Ponda"
+    website: "https://www.iitgoa.ac.in"
+    aliases: ["IIT Goa", "Indian Institute  of Technology Goa"]
+  - canonical_name: "Indian Institute of Technology Palakkad"
+    short_name: "IIT Palakkad"
+    type: IIT
+    state: "Kerala"
+    city: "Palakkad"
+    website: "https://iitpkd.ac.in"
+    aliases: ["IIT Palakkad", "Indian Institute  of Technology Palakkad"]
+  - canonical_name: "Indian Institute of Technology Tirupati"
+    short_name: "IIT Tirupati"
+    type: IIT
+    state: "Andhra Pradesh"
+    city: "Tirupati"
+    website: "https://www.iittp.ac.in"
+    aliases: ["IIT Tirupati", "Indian Institute  of Technology Tirupati"]
+  - canonical_name: "Indian Institute of Technology Jammu"
+    short_name: "IIT Jammu"
+    type: IIT
+    state: "Jammu and Kashmir"
+    city: "Jammu"
+    website: "https://iitjammu.ac.in"
+    aliases: ["IIT Jammu", "Indian Institute  of Technology Jammu"]
+  - canonical_name: "Indian Institute of Technology Dharwad"
+    short_name: "IIT Dharwad"
+    type: IIT
+    state: "Karnataka"
+    city: "Dharwad"
+    website: "https://www.iitdh.ac.in"
+    aliases: ["IIT Dharwad", "Indian Institute  of Technology Dharwad"]
+  - canonical_name: "Indian Institute of Science, Bangalore"
+    short_name: "IISc Bangalore"
+    type: GFTI
+    state: "Karnataka"
+    city: "Bengaluru"
+    website: "https://iisc.ac.in"
+    aliases: ["IISc Bangalore", "Indian Institute of Science Bangalore"]
+  - canonical_name: "Dr. B R Ambedkar National Institute of Technology, Jalandhar"
+    short_name: "NIT Jalandhar"
+    type: NIT
+    state: "Punjab"
+    city: "Jalandhar"
+    website: "https://www.nitj.ac.in"
+    aliases: ["NIT Jalandhar", "Dr. B R Ambedkar National Institute of Technology Jalandhar"]
+  - canonical_name: "Malaviya National Institute of Technology Jaipur"
+    short_name: "MNIT Jaipur"
+    type: NIT
+    state: "Rajasthan"
+    city: "Jaipur"
+    website: "https://www.mnit.ac.in"
+    aliases: ["MNIT Jaipur", "Malaviya National Institute of Technology, Jaipur"]
+  - canonical_name: "Maulana Azad National Institute of Technology Bhopal"
+    short_name: "MANIT Bhopal"
+    type: NIT
+    state: "Madhya Pradesh"
+    city: "Bhopal"
+    website: "https://www.manit.ac.in"
+    aliases: ["MANIT Bhopal", "Maulana Azad National Institute of Technology, Bhopal"]
+  - canonical_name: "Motilal Nehru National Institute of Technology Allahabad"
+    short_name: "MNNIT Allahabad"
+    type: NIT
+    state: "Uttar Pradesh"
+    city: "Prayagraj"
+    website: "https://www.mnnit.ac.in"
+    aliases: ["MNNIT Allahabad", "Motilal Nehru National Institute of Technology, Allahabad"]
+  - canonical_name: "National Institute of Technology Agartala"
+    short_name: "NIT Agartala"
+    type: NIT
+    state: "Tripura"
+    city: "Agartala"
+    website: "https://www.nita.ac.in"
+    aliases: ["NIT Agartala", "National Institute of Technology, Agartala"]
+  - canonical_name: "National Institute of Technology Calicut"
+    short_name: "NIT Calicut"
+    type: NIT
+    state: "Kerala"
+    city: "Kozhikode"
+    website: "https://www.nitc.ac.in"
+    aliases: ["NIT Calicut", "National Institute of Technology, Calicut"]
+  - canonical_name: "National Institute of Technology Delhi"
+    short_name: "NIT Delhi"
+    type: NIT
+    state: "Delhi"
+    city: "New Delhi"
+    website: "https://www.nitdelhi.ac.in"
+    aliases: ["NIT Delhi", "National Institute of Technology, Delhi"]
+  - canonical_name: "National Institute of Technology Durgapur"
+    short_name: "NIT Durgapur"
+    type: NIT
+    state: "West Bengal"
+    city: "Durgapur"
+    website: "https://www.nitdgp.ac.in"
+    aliases: ["NIT Durgapur", "National Institute of Technology, Durgapur"]
+  - canonical_name: "National Institute of Technology Goa"
+    short_name: "NIT Goa"
+    type: NIT
+    state: "Goa"
+    city: "Ponda"
+    website: "https://www.nitgoa.ac.in"
+    aliases: ["NIT Goa", "National Institute of Technology, Goa"]
+  - canonical_name: "National Institute of Technology Hamirpur"
+    short_name: "NIT Hamirpur"
+    type: NIT
+    state: "Himachal Pradesh"
+    city: "Hamirpur"
+    website: "https://www.nith.ac.in"
+    aliases: ["NIT Hamirpur", "National Institute of Technology, Hamirpur"]
+  - canonical_name: "National Institute of Technology Karnataka, Surathkal"
+    short_name: "NITK Surathkal"
+    type: NIT
+    state: "Karnataka"
+    city: "Mangaluru"
+    website: "https://www.nitk.ac.in"
+    aliases: ["NIT Surathkal", "NITK Surathkal", "National Institute of Technology Karnataka Surathkal"]
+  - canonical_name: "National Institute of Technology Meghalaya"
+    short_name: "NIT Meghalaya"
+    type: NIT
+    state: "Meghalaya"
+    city: "Sohra"
+    website: "https://www.nitm.ac.in"
+    aliases: ["NIT Meghalaya", "National Institute of Technology, Meghalaya"]
+  - canonical_name: "National Institute of Technology Nagaland"
+    short_name: "NIT Nagaland"
+    type: NIT
+    state: "Nagaland"
+    city: "Dimapur"
+    website: "https://nitnagaland.ac.in"
+    aliases: ["NIT Nagaland", "National Institute of Technology, Nagaland"]
+  - canonical_name: "National Institute of Technology Patna"
+    short_name: "NIT Patna"
+    type: NIT
+    state: "Bihar"
+    city: "Patna"
+    website: "https://www.nitp.ac.in"
+    aliases: ["NIT Patna", "National Institute of Technology, Patna"]
+  - canonical_name: "National Institute of Technology Puducherry"
+    short_name: "NIT Puducherry"
+    type: NIT
+    state: "Puducherry"
+    city: "Karaikal"
+    website: "https://www.nitpy.ac.in"
+    aliases: ["NIT Puducherry", "National Institute of Technology, Puducherry"]
+  - canonical_name: "National Institute of Technology Raipur"
+    short_name: "NIT Raipur"
+    type: NIT
+    state: "Chhattisgarh"
+    city: "Raipur"
+    website: "https://www.nitrr.ac.in"
+    aliases: ["NIT Raipur", "National Institute of Technology, Raipur"]
+  - canonical_name: "National Institute of Technology Sikkim"
+    short_name: "NIT Sikkim"
+    type: NIT
+    state: "Sikkim"
+    city: "Ravangla"
+    website: "https://www.nitsikkim.ac.in"
+    aliases: ["NIT Sikkim", "National Institute of Technology, Sikkim"]
+  - canonical_name: "National Institute of Technology Arunachal Pradesh"
+    short_name: "NIT Arunachal Pradesh"
+    type: NIT
+    state: "Arunachal Pradesh"
+    city: "Jote"
+    website: "https://www.nitap.ac.in"
+    aliases: ["NIT Arunachal Pradesh", "National Institute of Technology, Arunachal Pradesh"]
+  - canonical_name: "National Institute of Technology, Jamshedpur"
+    short_name: "NIT Jamshedpur"
+    type: NIT
+    state: "Jharkhand"
+    city: "Jamshedpur"
+    website: "https://www.nitjsr.ac.in"
+    aliases: ["NIT Jamshedpur", "National Institute of Technology Jamshedpur"]
+  - canonical_name: "National Institute of Technology, Kurukshetra"
+    short_name: "NIT Kurukshetra"
+    type: NIT
+    state: "Haryana"
+    city: "Kurukshetra"
+    website: "https://www.nitkkr.ac.in"
+    aliases: ["NIT Kurukshetra", "National Institute of Technology Kurukshetra"]
+  - canonical_name: "National Institute of Technology, Manipur"
+    short_name: "NIT Manipur"
+    type: NIT
+    state: "Manipur"
+    city: "Imphal"
+    website: "https://www.nitmanipur.ac.in"
+    aliases: ["NIT Manipur", "National Institute of Technology Manipur"]
+  - canonical_name: "National Institute of Technology, Mizoram"
+    short_name: "NIT Mizoram"
+    type: NIT
+    state: "Mizoram"
+    city: "Aizawl"
+    website: "https://www.nitmz.ac.in"
+    aliases: ["NIT Mizoram", "National Institute of Technology Mizoram"]
+  - canonical_name: "National Institute of Technology, Rourkela"
+    short_name: "NIT Rourkela"
+    type: NIT
+    state: "Odisha"
+    city: "Rourkela"
+    website: "https://www.nitrkl.ac.in"
+    aliases: ["NIT Rourkela", "National Institute of Technology Rourkela"]
+  - canonical_name: "National Institute of Technology, Silchar"
+    short_name: "NIT Silchar"
+    type: NIT
+    state: "Assam"
+    city: "Silchar"
+    website: "https://www.nits.ac.in"
+    aliases: ["NIT Silchar", "National Institute of Technology Silchar"]
+  - canonical_name: "National Institute of Technology, Srinagar"
+    short_name: "NIT Srinagar"
+    type: NIT
+    state: "Jammu and Kashmir"
+    city: "Srinagar"
+    website: "https://nitsri.ac.in"
+    aliases: ["NIT Srinagar", "National Institute of Technology Srinagar"]
+  - canonical_name: "National Institute of Technology, Tiruchirappalli"
+    short_name: "NIT Trichy"
+    type: NIT
+    state: "Tamil Nadu"
+    city: "Tiruchirappalli"
+    website: "https://www.nitt.edu"
+    aliases: ["NIT Trichy", "NIT Tiruchirappalli", "National Institute of Technology Tiruchirappalli"]
+  - canonical_name: "National Institute of Technology, Uttarakhand"
+    short_name: "NIT Uttarakhand"
+    type: NIT
+    state: "Uttarakhand"
+    city: "Srinagar"
+    website: "https://www.nituk.ac.in"
+    aliases: ["NIT Uttarakhand", "National Institute of Technology Uttarakhand"]
+  - canonical_name: "National Institute of Technology, Warangal"
+    short_name: "NIT Warangal"
+    type: NIT
+    state: "Telangana"
+    city: "Warangal"
+    website: "https://www.nitw.ac.in"
+    aliases: ["NIT Warangal", "National Institute of Technology Warangal"]
+  - canonical_name: "Sardar Vallabhbhai National Institute of Technology, Surat"
+    short_name: "SVNIT Surat"
+    type: NIT
+    state: "Gujarat"
+    city: "Surat"
+    website: "https://www.svnit.ac.in"
+    aliases: ["SVNIT Surat", "Sardar Vallabhbhai National Institute of Technology Surat"]
+  - canonical_name: "Visvesvaraya National Institute of Technology, Nagpur"
+    short_name: "VNIT Nagpur"
+    type: NIT
+    state: "Maharashtra"
+    city: "Nagpur"
+    website: "https://www.vnit.ac.in"
+    aliases: ["VNIT Nagpur", "Visvesvaraya National Institute of Technology Nagpur"]
+  - canonical_name: "National Institute of Technology, Andhra Pradesh"
+    short_name: "NIT Andhra Pradesh"
+    type: NIT
+    state: "Andhra Pradesh"
+    city: "Tadepalligudem"
+    website: "https://www.nitandhra.ac.in"
+    aliases: ["NIT Andhra Pradesh", "National Institute of Technology Andhra Pradesh"]
+  - canonical_name: "Indian Institute of Engineering Science and Technology, Shibpur"
+    short_name: "IIEST Shibpur"
+    type: NIT
+    state: "West Bengal"
+    city: "Howrah"
+    website: "https://www.iiests.ac.in"
+    aliases: ["IIEST Shibpur", "Indian Institute of Engineering Science and Technology Shibpur"]
+  - canonical_name: "Atal Bihari Vajpayee Indian Institute of Information Technology & Management Gwalior"
+    short_name: "ABV-IIITM Gwalior"
+    type: IIIT
+    state: "Madhya Pradesh"
+    city: "Gwalior"
+    website: "https://www.iiitm.ac.in"
+    aliases: ["IIITM Gwalior", "ABV-IIITM Gwalior", "Atal Bihari Vajpayee Indian Institute of Information Technology & Management, Gwalior"]
+  - canonical_name: "Indian Institute of Information Technology (IIIT) Kota, Rajasthan"
+    short_name: "IIIT Kota"
+    type: IIIT
+    state: "Rajasthan"
+    city: "Kota"
+    website: "https://www.iiitkota.ac.in"
+    aliases: ["Indian Institute of Information Technology (IIIT)Kota, Rajasthan", "IIIT Kota"]
+  - canonical_name: "Indian Institute of Information Technology Guwahati"
+    short_name: "IIIT Guwahati"
+    type: IIIT
+    state: "Assam"
+    city: "Guwahati"
+    website: "https://www.iiitg.ac.in"
+    aliases: ["IIIT Guwahati"]
+  - canonical_name: "Indian Institute of Information Technology (IIIT) Kalyani, West Bengal"
+    short_name: "IIIT Kalyani"
+    type: IIIT
+    state: "West Bengal"
+    city: "Kalyani"
+    website: "https://www.iiitkalyani.ac.in"
+    aliases: ["Indian Institute of Information Technology(IIIT) Kalyani, West Bengal", "IIIT Kalyani"]
+  - canonical_name: "Indian Institute of Information Technology (IIIT) Kilohrad, Sonepat, Haryana"
+    short_name: "IIIT Sonepat"
+    type: IIIT
+    state: "Haryana"
+    city: "Sonepat"
+    website: "https://www.iiitsonepat.ac.in"
+    aliases: ["Indian Institute of Information Technology(IIIT) Kilohrad, Sonepat, Haryana", "IIIT Sonepat"]
+  - canonical_name: "Indian Institute of Information Technology (IIIT) Una, Himachal Pradesh"
+    short_name: "IIIT Una"
+    type: IIIT
+    state: "Himachal Pradesh"
+    city: "Una"
+    website: "https://www.iiitu.ac.in"
+    aliases: ["Indian Institute of Information Technology(IIIT) Una, Himachal Pradesh", "IIIT Una"]
+  - canonical_name: "Indian Institute of Information Technology (IIIT), Sri City, Chittoor"
+    short_name: "IIIT Sri City"
+    type: IIIT
+    state: "Andhra Pradesh"
+    city: "Sri City"
+    website: "https://www.iiits.ac.in"
+    aliases: ["Indian Institute of Information Technology (IIIT), Sri City, Chittoor District, Andhra Pradesh", "IIIT Sri City"]
+  - canonical_name: "Indian Institute of Information Technology (IIIT), Vadodara, Gujarat"
+    short_name: "IIIT Vadodara"
+    type: IIIT
+    state: "Gujarat"
+    city: "Gandhinagar"
+    website: "https://www.iiitvadodara.ac.in"
+    aliases: ["Indian Institute of Information Technology(IIIT), Vadodara, Gujrat", "Indian Institute of Information Technology (IIIT), Vadodara, Gujrat", "IIIT Vadodara"]
+  - canonical_name: "Indian Institute of Information Technology, Allahabad"
+    short_name: "IIIT Allahabad"
+    type: IIIT
+    state: "Uttar Pradesh"
+    city: "Prayagraj"
+    website: "https://www.iiita.ac.in"
+    aliases: ["IIIT Allahabad"]
+  - canonical_name: "Indian Institute of Information Technology, Design & Manufacturing, Kancheepuram"
+    short_name: "IIITDM Kancheepuram"
+    type: IIIT
+    state: "Tamil Nadu"
+    city: "Chennai"
+    website: "https://www.iiitdm.ac.in"
+    aliases: ["IIITDM Kancheepuram", "Indian Institute of Information Technology, Design and Manufacturing, Kancheepuram"]
+  - canonical_name: "Pt. Dwarka Prasad Mishra Indian Institute of Information Technology, Design & Manufacture Jabalpur"
+    short_name: "IIITDM Jabalpur"
+    type: IIIT
+    state: "Madhya Pradesh"
+    city: "Jabalpur"
+    website: "https://www.iiitdmj.ac.in"
+    aliases: ["IIITDM Jabalpur", "PDPM IIITDM Jabalpur"]
+  - canonical_name: "Indian Institute of Information Technology Senapati Manipur"
+    short_name: "IIIT Manipur"
+    type: IIIT
+    state: "Manipur"
+    city: "Imphal"
+    website: "https://www.iiitmanipur.ac.in"
+    aliases: ["INDIAN INSTITUTE OF INFORMATION TECHNOLOGY SENAPATI MANIPUR", "IIIT Manipur"]
+  - canonical_name: "Indian Institute of Information Technology Tiruchirappalli"
+    short_name: "IIIT Trichy"
+    type: IIIT
+    state: "Tamil Nadu"
+    city: "Tiruchirappalli"
+    website: "https://www.iiitt.ac.in"
+    aliases: ["IIIT Tiruchirappalli", "Indian Institute of Information Technology, Tiruchirappalli"]
+  - canonical_name: "Indian Institute of Information Technology Lucknow"
+    short_name: "IIIT Lucknow"
+    type: IIIT
+    state: "Uttar Pradesh"
+    city: "Lucknow"
+    website: "https://iiitl.ac.in"
+    aliases: ["IIIT Lucknow"]
+  - canonical_name: "Indian Institute of Information Technology (IIIT) Dharwad"
+    short_name: "IIIT Dharwad"
+    type: IIIT
+    state: "Karnataka"
+    city: "Dharwad"
+    website: "https://www.iiitdwd.ac.in"
+    aliases: ["Indian Institute of Information Technology(IIIT) Dharwad", "IIIT Dharwad"]
+  - canonical_name: "Indian Institute of Information Technology Design & Manufacturing Kurnool, Andhra Pradesh"
+    short_name: "IIITDM Kurnool"
+    type: IIIT
+    state: "Andhra Pradesh"
+    city: "Kurnool"
+    website: "https://www.iiitk.ac.in"
+    aliases: ["IIITDM Kurnool"]
+  - canonical_name: "Indian Institute of Information Technology (IIIT) Kottayam"
+    short_name: "IIIT Kottayam"
+    type: IIIT
+    state: "Kerala"
+    city: "Kottayam"
+    website: "https://www.iiitkottayam.ac.in"
+    aliases: ["Indian Institute of Information Technology(IIIT) Kottayam", "IIIT Kottayam"]
+  - canonical_name: "Indian Institute of Information Technology (IIIT) Ranchi"
+    short_name: "IIIT Ranchi"
+    type: IIIT
+    state: "Jharkhand"
+    city: "Ranchi"
+    website: "https://www.iiitranchi.ac.in"
+    aliases: ["IIIT Ranchi"]
+  - canonical_name: "Indian Institute of Information Technology (IIIT) Nagpur"
+    short_name: "IIIT Nagpur"
+    type: IIIT
+    state: "Maharashtra"
+    city: "Nagpur"
+    website: "https://www.iiitn.ac.in"
+    aliases: ["IIIT Nagpur"]
+  - canonical_name: "Indian Institute of Information Technology (IIIT) Pune"
+    short_name: "IIIT Pune"
+    type: IIIT
+    state: "Maharashtra"
+    city: "Pune"
+    website: "https://iiitp.ac.in"
+    aliases: ["IIIT Pune"]
+  - canonical_name: "Indian Institute of Information Technology Bhagalpur"
+    short_name: "IIIT Bhagalpur"
+    type: IIIT
+    state: "Bihar"
+    city: "Bhagalpur"
+    website: "https://iiitbh.ac.in"
+    aliases: ["IIIT Bhagalpur"]
+  - canonical_name: "Indian Institute of Information Technology Bhopal"
+    short_name: "IIIT Bhopal"
+    type: IIIT
+    state: "Madhya Pradesh"
+    city: "Bhopal"
+    website: "https://www.iiitbhopal.ac.in"
+    aliases: ["IIIT Bhopal"]
+  - canonical_name: "Indian Institute of Information Technology Surat"
+    short_name: "IIIT Surat"
+    type: IIIT
+    state: "Gujarat"
+    city: "Surat"
+    website: "https://www.iiitsurat.ac.in"
+    aliases: ["IIIT Surat"]
+  - canonical_name: "Indian Institute of Information Technology, Agartala"
+    short_name: "IIIT Agartala"
+    type: IIIT
+    state: "Tripura"
+    city: "Agartala"
+    website: "https://www.iiitagartala.ac.in"
+    aliases: ["IIIT Agartala"]
+  - canonical_name: "Indian Institute of Information Technology, Raichur, Karnataka"
+    short_name: "IIIT Raichur"
+    type: IIIT
+    state: "Karnataka"
+    city: "Raichur"
+    website: "https://iiitr.ac.in"
+    aliases: ["Indian institute of information technology, Raichur, Karnataka", "IIIT Raichur"]
+  - canonical_name: "Indian Institute of Information Technology, Vadodara International Campus Diu (IIITVICD)"
+    short_name: "IIITV-ICD Diu"
+    type: IIIT
+    state: "Dadra and Nagar Haveli and Daman and Diu"
+    city: "Diu"
+    website: "https://diu.iiitvadodara.ac.in"
+    aliases: ["IIITV-ICD", "IIIT Vadodara Diu"]
+  - canonical_name: "Assam University, Silchar"
+    short_name: "Assam University Silchar"
+    type: GFTI
+    state: "Assam"
+    city: "Silchar"
+    website: "https://www.aus.ac.in"
+    aliases: ["Assam University Silchar"]
+  - canonical_name: "Birla Institute of Technology, Mesra, Ranchi"
+    short_name: "BIT Mesra"
+    type: GFTI
+    state: "Jharkhand"
+    city: "Ranchi"
+    website: "https://www.bitmesra.ac.in"
+    aliases: ["BIT Mesra", "Birla Institute of Technology, Mesra"]
+  - canonical_name: "Gurukula Kangri Vishwavidyalaya, Haridwar"
+    short_name: "GKV Haridwar"
+    type: GFTI
+    state: "Uttarakhand"
+    city: "Haridwar"
+    website: "https://www.gkv.ac.in"
+    aliases: ["Gurukula Kangri Vishwavidyalaya Haridwar"]
+  - canonical_name: "Indian Institute of Carpet Technology, Bhadohi"
+    short_name: "IICT Bhadohi"
+    type: GFTI
+    state: "Uttar Pradesh"
+    city: "Bhadohi"
+    website: "https://www.iict.ac.in"
+    aliases: ["IICT Bhadohi"]
+  - canonical_name: "Institute of Infrastructure, Technology, Research and Management-Ahmedabad"
+    short_name: "IITRAM Ahmedabad"
+    type: GFTI
+    state: "Gujarat"
+    city: "Ahmedabad"
+    website: "https://www.iitram.ac.in"
+    aliases: ["IITRAM Ahmedabad", "Institute of Infrastructure, Technology, Research and Management (IITRAM), Ahmedabad"]
+  - canonical_name: "School of Studies of Engineering and Technology, Guru Ghasidas Vishwavidyalaya, Bilaspur"
+    short_name: "GGU Bilaspur"
+    type: GFTI
+    state: "Chhattisgarh"
+    city: "Bilaspur"
+    website: "https://www.ggu.ac.in"
+    aliases: ["Institute of Technology, Guru Ghasidas Vishwavidyalaya (A Central University), Bilaspur, (C.G.)", "Guru Ghasidas Vishwavidyalaya Bilaspur"]
+  - canonical_name: "J.K. Institute of Applied Physics & Technology, Department of Electronics & Communication, University of Allahabad- Allahabad"
+    short_name: "JKIAPT Allahabad"
+    type: GFTI
+    state: "Uttar Pradesh"
+    city: "Prayagraj"
+    website: "https://www.jkinstitute.ac.in"
+    aliases: ["J.K. Institute of Applied Physics & Technology, University of Allahabad"]
+  - canonical_name: "National Institute of Electronics and Information Technology, Aurangabad (Maharashtra)"
+    short_name: "NIELIT Aurangabad"
+    type: GFTI
+    state: "Maharashtra"
+    city: "Chhatrapati Sambhajinagar"
+    website: "https://nielit.gov.in/aurangabad"
+    aliases: ["NIELIT Aurangabad"]
+  - canonical_name: "National Institute of Advanced Manufacturing Technology, Ranchi"
+    short_name: "NIAMT Ranchi"
+    type: GFTI
+    state: "Jharkhand"
+    city: "Ranchi"
+    website: "https://www.niamt.ac.in"
+    aliases: ["National Institute of Foundry & Forge Technology, Hatia, Ranchi", "NIAMT Ranchi", "NIFFT Ranchi"]
+  - canonical_name: "Sant Longowal Institute of Engineering and Technology"
+    short_name: "SLIET Longowal"
+    type: GFTI
+    state: "Punjab"
+    city: "Longowal"
+    website: "https://www.sliet.ac.in"
+    aliases: ["SLIET Longowal"]
+  - canonical_name: "Mizoram University, Aizawl"
+    short_name: "Mizoram University"
+    type: GFTI
+    state: "Mizoram"
+    city: "Aizawl"
+    website: "https://www.mzu.edu.in"
+    aliases: ["Mizoram University Aizawl"]
+  - canonical_name: "School of Engineering, Tezpur University, Napaam, Tezpur"
+    short_name: "Tezpur University"
+    type: GFTI
+    state: "Assam"
+    city: "Tezpur"
+    website: "https://www.tezu.ernet.in"
+    aliases: ["Tezpur University"]
+  - canonical_name: "School of Planning & Architecture, Bhopal"
+    short_name: "SPA Bhopal"
+    type: GFTI
+    state: "Madhya Pradesh"
+    city: "Bhopal"
+    website: "https://spabhopal.ac.in"
+    aliases: ["SPA Bhopal"]
+  - canonical_name: "School of Planning & Architecture, New Delhi"
+    short_name: "SPA Delhi"
+    type: GFTI
+    state: "Delhi"
+    city: "New Delhi"
+    website: "https://spa.ac.in"
+    aliases: ["SPA New Delhi", "SPA Delhi"]
+  - canonical_name: "School of Planning & Architecture: Vijayawada"
+    short_name: "SPA Vijayawada"
+    type: GFTI
+    state: "Andhra Pradesh"
+    city: "Vijayawada"
+    website: "https://www.spav.ac.in"
+    aliases: ["School of Planning & Architecture, Vijayawada", "SPA Vijayawada"]
+  - canonical_name: "Shri Mata Vaishno Devi University, Katra, Jammu & Kashmir"
+    short_name: "SMVDU Katra"
+    type: GFTI
+    state: "Jammu and Kashmir"
+    city: "Katra"
+    website: "https://www.smvdu.ac.in"
+    aliases: ["SMVDU Katra"]
+  - canonical_name: "International Institute of Information Technology, Naya Raipur"
+    short_name: "IIIT Naya Raipur"
+    type: GFTI
+    state: "Chhattisgarh"
+    city: "Naya Raipur"
+    website: "https://www.iiitnr.ac.in"
+    aliases: ["IIIT Naya Raipur", "Dr. Shyama Prasad Mukherjee International Institute of Information Technology, Naya Raipur"]
+  - canonical_name: "University of Hyderabad"
+    short_name: "University of Hyderabad"
+    type: GFTI
+    state: "Telangana"
+    city: "Hyderabad"
+    website: "https://www.uohyd.ac.in"
+    aliases: ["UoH Hyderabad"]
+  - canonical_name: "Punjab Engineering College, Chandigarh"
+    short_name: "PEC Chandigarh"
+    type: GFTI
+    state: "Chandigarh"
+    city: "Chandigarh"
+    website: "https://pec.ac.in"
+    aliases: ["PEC Chandigarh"]
+  - canonical_name: "Jawaharlal Nehru University, Delhi"
+    short_name: "JNU Delhi"
+    type: GFTI
+    state: "Delhi"
+    city: "New Delhi"
+    website: "https://soe.jnu.ac.in/home"
+    aliases: ["JNU New Delhi", "Jawaharlal Nehru University"]
+  - canonical_name: "International Institute of Information Technology, Bhubaneswar"
+    short_name: "IIIT Bhubaneswar"
+    type: GFTI
+    state: "Odisha"
+    city: "Bhubaneswar"
+    website: "https://www.iiit-bh.ac.in"
+    aliases: ["IIIT Bhubaneswar"]
+  - canonical_name: "Central institute of Technology Kokrajar, Assam"
+    short_name: "CIT Kokrajhar"
+    type: GFTI
+    state: "Assam"
+    city: "Kokrajhar"
+    website: "https://www.cit.ac.in"
+    aliases: ["Central Institute of Technology Kokrajhar, Assam", "CIT Kokrajhar"]
+  - canonical_name: "Puducherry Technological University, Puducherry"
+    short_name: "PTU Puducherry"
+    type: GFTI
+    state: "Puducherry"
+    city: "Puducherry"
+    website: "https://www.ptuniv.edu.in"
+    aliases: ["Pondicherry Engineering College, Pondicherry", "PTU Puducherry"]
+  - canonical_name: "Ghani Khan Choudhary Institute of Engineering and Technology, Malda, West Bengal"
+    short_name: "GKCIET Malda"
+    type: GFTI
+    state: "West Bengal"
+    city: "Malda"
+    website: "https://www.gkciet.ac.in"
+    aliases: ["GKCIET Malda"]
+  - canonical_name: "Central University of Rajasthan, Rajasthan"
+    short_name: "CU Rajasthan"
+    type: GFTI
+    state: "Rajasthan"
+    city: "Ajmer"
+    website: "https://www.curaj.ac.in"
+    aliases: ["Central University of Rajasthan"]
+  - canonical_name: "National Institute of Food Technology Entrepreneurship and Management, Kundli"
+    short_name: "NIFTEM Kundli"
+    type: GFTI
+    state: "Haryana"
+    city: "Sonepat"
+    website: "https://www.niftem.ac.in"
+    aliases: ["NIFTEM Kundli"]
+  - canonical_name: "National Institute of Food Technology Entrepreneurship and Management, Thanjavur"
+    short_name: "NIFTEM Thanjavur"
+    type: GFTI
+    state: "Tamil Nadu"
+    city: "Thanjavur"
+    website: "https://niftem-t.ac.in"
+    aliases: ["NIFTEM Thanjavur", "Indian Institute of Food Processing Technology, Thanjavur"]
+  - canonical_name: "North Eastern Regional Institute of Science and Technology, Nirjuli-791109 (Itanagar),Arunachal Pradesh"
+    short_name: "NERIST Nirjuli"
+    type: GFTI
+    state: "Arunachal Pradesh"
+    city: "Itanagar"
+    website: "https://nerist.ac.in"
+    aliases: ["North Eastern Regional Institute of Science and Technology, Nirjuli-791109 (Itanagar), Arunachal Pradesh", "NERIST"]
+  - canonical_name: "Indian Institute of Handloom Technology(IIHT), Varanasi"
+    short_name: "IIHT Varanasi"
+    type: GFTI
+    state: "Uttar Pradesh"
+    city: "Varanasi"
+    website: "https://www.iihtvaranasi.edu.in"
+    aliases: ["IIHT Varanasi"]
+  - canonical_name: "Chhattisgarh Swami Vivekanada Technical University, Bhilai (CSVTU Bhilai)"
+    short_name: "CSVTU Bhilai"
+    type: GFTI
+    state: "Chhattisgarh"
+    city: "Bhilai"
+    website: "https://csvtu.ac.in/ew/"
+    aliases: ["Chhattisgarh Swami Vivekananda Technical University, Bhilai", "CSVTU Bhilai"]
+  - canonical_name: "Institute of Chemical Technology, Mumbai: Indian Oil Odisha Campus, Bhubaneswar"
+    short_name: "ICT-IOC Bhubaneswar"
+    type: GFTI
+    state: "Odisha"
+    city: "Bhubaneswar"
+    website: "https://iocb.ictmumbai.edu.in"
+    aliases: ["ICT Mumbai IOC Bhubaneswar"]
+  - canonical_name: "North-Eastern Hill University, Shillong"
+    short_name: "NEHU Shillong"
+    type: GFTI
+    state: "Meghalaya"
+    city: "Shillong"
+    website: "https://nehu.ac.in"
+    aliases: ["NEHU Shillong"]
+  - canonical_name: "Central University of Jammu"
+    short_name: "CU Jammu"
+    type: GFTI
+    state: "Jammu and Kashmir"
+    city: "Samba"
+    website: "https://www.cujammu.ac.in"
+    aliases: ["CU Jammu"]
+  - canonical_name: "Institute of Engineering and Technology, Dr. H. S. Gour University. Sagar (A Central University)"
+    short_name: "IET Sagar (DHSGSU)"
+    type: GFTI
+    state: "Madhya Pradesh"
+    city: "Sagar"
+    website: "https://dhsgsu.edu.in"
+    aliases: ["Dr. H. S. Gour University Sagar"]
+  - canonical_name: "Central University of Haryana"
+    short_name: "CU Haryana"
+    type: GFTI
+    state: "Haryana"
+    city: "Mahendergarh"
+    website: "https://www.cuh.ac.in"
+    aliases: ["CU Haryana"]
+  - canonical_name: "Birla Institute of Technology, Deoghar Off-Campus"
+    short_name: "BIT Deoghar"
+    type: GFTI
+    state: "Jharkhand"
+    city: "Deoghar"
+    website: "https://bitmesra.ac.in/4"
+    aliases: ["BIT Mesra Deoghar", "BIT Deoghar"]
+  - canonical_name: "Birla Institute of Technology, Patna Off-Campus"
+    short_name: "BIT Patna"
+    type: GFTI
+    state: "Bihar"
+    city: "Patna"
+    website: "https://bitmesra.ac.in/bitpatna"
+    aliases: ["BIT Mesra Patna"]
+  - canonical_name: "Indian Institute of Handloom Technology, Salem"
+    short_name: "IIHT Salem"
+    type: GFTI
+    state: "Tamil Nadu"
+    city: "Salem"
+    website: "https://www.iihtsalem.edu.in"
+    aliases: ["IIHT Salem"]
+  - canonical_name: "Gati Shakti Vishwavidyalaya, Vadodara"
+    short_name: "GSV Vadodara"
+    type: GFTI
+    state: "Gujarat"
+    city: "Vadodara"
+    website: "https://gsv.ac.in"
+    aliases: ["Gati Shakti Vishwavidyalaya Vadodara"]
+  - canonical_name: "CU Jharkhand"
+    short_name: "CU Jharkhand"
+    type: GFTI
+    state: "Jharkhand"
+    city: "Ranchi"
+    website: "https://cuj.ac.in"
+    aliases: ["Central University of Jharkhand"]
+  - canonical_name: "National Institute of Electronics and Information Technology, Ropar (Punjab)"
+    short_name: "NIELIT Ropar"
+    type: GFTI
+    state: "Punjab"
+    city: "Rupnagar"
+    website: "https://nielit.gov.in"
+    aliases: ["NIELIT Ropar"]
+  - canonical_name: "National Institute of Electronics and Information Technology, Patna (Bihar)"
+    short_name: "NIELIT Patna"
+    type: GFTI
+    state: "Bihar"
+    city: "Patna"
+    website: "https://nielit.gov.in/patna/index.php"
+    aliases: ["NIELIT Patna"]
+  - canonical_name: "National Institute of Electronics and Information Technology, Ajmer (Rajasthan)"
+    short_name: "NIELIT Ajmer"
+    type: GFTI
+    state: "Rajasthan"
+    city: "Ajmer"
+    website: "https://nielit.gov.in/ajmer/index.php"
+    aliases: ["NIELIT Ajmer"]
+  - canonical_name: "National Institute of Electronics and Information Technology, Gorakhpur (UP)"
+    short_name: "NIELIT Gorakhpur"
+    type: GFTI
+    state: "Uttar Pradesh"
+    city: "Gorakhpur"
+    website: "https://nielit.gov.in/gorakhpur/index.php"
+    aliases: ["NIELIT Gorakhpur"]
+  - canonical_name: "Rajiv Gandhi National Aviation University, Fursatganj, Amethi (UP)"
+    short_name: "RGNAU Amethi"
+    type: GFTI
+    state: "Uttar Pradesh"
+    city: "Amethi"
+    website: "https://www.rgnau.ac.in"
+    aliases: ["RGNAU Amethi"]
+  - canonical_name: "Islamic University of Science and Technology Kashmir"
+    short_name: "IUST Kashmir"
+    type: GFTI
+    state: "Jammu and Kashmir"
+    city: "Awantipora"
+    website: "https://www.iust.ac.in"
+    aliases: ["IUST Kashmir"]
+  - canonical_name: "Shri G. S. Institute of Technology and Science Indore"
+    short_name: "SGSITS Indore"
+    type: GFTI
+    state: "Madhya Pradesh"
+    city: "Indore"
+    website: "https://sgsits.ac.in"
+    aliases: ["SGSITS Indore"]
+  - canonical_name: "National Institute of Technical Teachers Training and Research Bhopal"
+    short_name: "NITTTR Bhopal"
+    type: GFTI
+    state: "Madhya Pradesh"
+    city: "Bhopal"
+    website: "https://www.nitttrbpl.ac.in"
+    aliases: ["NITTTR Bhopal"]
+  - canonical_name: "Central University of Karnataka"
+    short_name: "CU Karnataka"
+    type: GFTI
+    state: "Karnataka"
+    city: "Kalaburagi"
+    website: "https://www.cuk.ac.in"
+    aliases: ["CU Karnataka"]
+  - canonical_name: "National Institute of Electronics and Information Technology, Agartala"
+    short_name: "NIELIT Agartala"
+    type: GFTI
+    state: "Tripura"
+    city: "Agartala"
+    website: "https://www.nielit.gov.in/agartala/index.php"
+    aliases: ["NIELIT Agartala"]
+  - canonical_name: "National Institute of Electronics and Information Technology, Aizawl"
+    short_name: "NIELIT Aizawl"
+    type: GFTI
+    state: "Mizoram"
+    city: "Aizawl"
+    website: "https://www.aizawl.nielit.gov.in"
+    aliases: ["NIELIT Aizawl"]
+  - canonical_name: "National Institute of Electronics and Information Technology, Imphal"
+    short_name: "NIELIT Imphal"
+    type: GFTI
+    state: "Manipur"
+    city: "Imphal"
+    website: "https://www.nielit.gov.in/imphal"
+    aliases: ["NIELIT Imphal"]
+  - canonical_name: "National Institute of Electronics and Information Technology, Calicut"
+    short_name: "NIELIT Calicut"
+    type: GFTI
+    state: "Kerala"
+    city: "Kozhikode"
+    website: "https://www.nielit.gov.in/calicut"
+    aliases: ["NIELIT Calicut"]
+  - canonical_name: "National Institute of Electronics and Information Technology, Kohima"
+    short_name: "NIELIT Kohima"
+    type: GFTI
+    state: "Nagaland"
+    city: "Kohima"
+    website: "https://nielit.ac.in"
+    aliases: ["NIELIT Kohima"]
+  - canonical_name: "National Institute of Electronics and Information Technology, Srinagar"
+    short_name: "NIELIT Srinagar"
+    type: GFTI
+    state: "Jammu and Kashmir"
+    city: "Srinagar"
+    website: "https://www.nielit.gov.in/srinagar"
+    aliases: ["NIELIT Srinagar"]
+  - canonical_name: "Central University of Punjab, Bathinda"
+    short_name: "CU Punjab"
+    type: GFTI
+    state: "Punjab"
+    city: "Bathinda"
+    website: "https://cup.edu.in"
+    aliases: ["CU Punjab"]

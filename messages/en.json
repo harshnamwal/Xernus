@@ -1,0 +1,74 @@
+{
+  "brand": {
+    "name": "JoSAA Finder",
+    "tagline": "Official Opening & Closing Rank College Explorer",
+    "badge": "Official JoSAA Data",
+    "freeBadge": "Free · No Login · Zero Data Stored"
+  },
+  "nav": {
+    "home": "Rank Predictor",
+    "results": "Results",
+    "institutes": "Colleges",
+    "about": "Methodology & About",
+    "searchPlaceholder": "Search IIT, NIT, IIIT, GFTI..."
+  },
+  "hero": {
+    "eyebrow": "JEE MAIN & JEE ADVANCED COUNSELLING",
+    "titlePrefix": "DECODE YOUR",
+    "titleHighlight": "JOSAA CUTOFFS.",
+    "subtitle": "Discover realistic IIT, NIT, IIIT, and GFTI programs matched against official JoSAA Opening and Closing Ranks across rounds and years.",
+    "trustNote": "No login required. Your rank, category, and domicile are never stored or logged."
+  },
+  "form": {
+    "title": "Check Eligible Colleges",
+    "examLabel": "Qualifying Exam",
+    "examMain": "JEE Main",
+    "examAdvanced": "JEE Advanced",
+    "rankLabelMain": "CRL (JEE Main)",
+    "rankLabelAdvanced": "AIR (JEE Advanced)",
+    "rankPlaceholder": "e.g. 15000",
+    "percentileToggle": "I only know my JEE Main percentile",
+    "percentileNote": "Percentiles cannot be reliably converted to Common Rank List (CRL) ranks by formula because rank depends on total unique candidates and tie-breakers. Open your official NTA JEE Main Scorecard and enter the All India CRL Rank printed in the Rank section.",
+    "categoryLabel": "Category",
+    "pwdLabel": "PwD Status (Persons with Disabilities)",
+    "genderLabel": "Gender",
+    "domicileLabel": "Home State / Domicile (Class 12th Board State)",
+    "yearLabel": "Counselling Year",
+    "roundLabel": "Counselling Round",
+    "roundAll": "All Rounds (Earliest Eligible Round)",
+    "instituteTypesLabel": "Institute Types",
+    "degreesLabel": "Degree Filter (Optional)",
+    "submit": "Find Eligible Colleges",
+    "reset": "Reset Filters"
+  },
+  "explainer": {
+    "title": "How to Read JoSAA Cutoffs",
+    "orTitle": "Opening Rank (OR) & Closing Rank (CR)",
+    "orBody": "Opening Rank is the highest (best) rank admitted to a program in that round; Closing Rank is the last rank admitted. All category cutoffs in JoSAA reflect Category Ranks except OPEN, which uses CRL/AIR — check your rank list carefully.",
+    "roundTitle": "Why Counselling Round Matters",
+    "roundBody": "JoSAA runs 5–6 main allocation rounds. Early rounds (1–2) have tighter cutoffs; later rounds often open up as candidates float, slide, or withdraw. Using \"All Rounds\" shows the earliest round where you cleared the cutoff plus the round-by-round trend.",
+    "estimateTitle": "Past Data Notice",
+    "estimateBody": "Seat matrices, new branches, and candidate preferences shift every year. Treat matches as historical guidance and verify seat availability on josaa.nic.in."
+  },
+  "buckets": {
+    "LIKELY": {
+      "label": "Likely",
+      "description": "Your rank is at or better than the historical Opening Rank (rank ≤ OR)."
+    },
+    "POSSIBLE": {
+      "label": "Possible",
+      "description": "Your rank falls inside the historical Opening–Closing band (OR < rank ≤ CR)."
+    },
+    "REACH": {
+      "label": "Reach",
+      "description": "Within 5% above historical Closing Rank (CR < rank ≤ 1.05 × CR). Closing ranks rise in later rounds and can move in either direction year to year — keep safer options higher in your preference order."
+    }
+  },
+  "disclaimer": {
+    "banner": "Not affiliated with JoSAA, NTA, or any institute. Estimates based on official past data. Verify on josaa.nic.in before making decisions."
+  },
+  "about": {
+    "title": "Methodology, Data Provenance & Limitations",
+    "subtitle": "How JoSAA Finder normalizes official seat allocation data and evaluates eligibility without storing personal inputs."
+  }
+}
