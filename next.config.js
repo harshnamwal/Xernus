@@ -37,23 +37,6 @@ const nextConfig = {
         ],
       },
       {
-        source: '/api/(eligible|institutes|meta)',
-        headers: [
-          {
-            key: 'Cache-Control',
-            value: cdnCacheHeader,
-          },
-          {
-            key: 'CDN-Cache-Control',
-            value: cdnCacheHeader,
-          },
-          {
-            key: 'Vercel-CDN-Cache-Control',
-            value: cdnCacheHeader,
-          },
-        ],
-      },
-      {
         source: '/(.*)',
         headers: [
           {
