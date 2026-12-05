@@ -53,7 +53,7 @@ describe("API routes validation, headers, pagination, and rate limiting", () => 
     const res = await GET(req);
     expect(res.status).toBe(200);
     expect(res.headers.get("Cache-Control")).toBe(
-      "public, max-age=300, stale-while-revalidate=3600"
+      "public, s-maxage=86400, stale-while-revalidate=604800"
     );
     const body = await res.json();
     expect(body).toEqual({
@@ -151,7 +151,7 @@ describe("API routes validation, headers, pagination, and rate limiting", () => 
     const res = await GET(req);
     expect(res.status).toBe(200);
     expect(res.headers.get("Cache-Control")).toBe(
-      "public, max-age=300, stale-while-revalidate=3600"
+      "public, s-maxage=86400, stale-while-revalidate=604800"
     );
     const body = await res.json();
     expect(body.counts).toEqual({ LIKELY: 1, POSSIBLE: 1, REACH: 0 });

@@ -2,6 +2,7 @@ import type { NextRequest } from "next/server";
 import { NextResponse } from "next/server";
 import type { Prisma } from "@prisma/client";
 import { prisma } from "@/lib/db";
+import { ProcessTtlCache } from "@/lib/process-cache";
 import { normalizeStateName } from "@/lib/categories";
 import { institutesQuerySchema } from "@/lib/validation";
 import { rateLimitRequest } from "@/lib/rate-limit";
@@ -13,6 +14,25 @@ import {
 } from "@/lib/api-response";
 
 export const dynamic = "force-dynamic";
+
+type InstitutesPayload = {
+  items: {
+    id: string;
+    name: string;
+    shortName: string;
+    type: string;
+    state: string;
+    city: string | null;
+    website: string | null;
+    programCount: number;
+  }[];
+  total: number;
+  page: number;
+  limit: number;
+  totalPages: number;
+};
+
+const institutesCache = new ProcessTtlCache<InstitutesPayload>(200, 24 * 60 * 60 * 1000);
 
 export async function GET(req: NextRequest) {
   const rl = await rateLimitRequest(req);
@@ -53,24 +73,24 @@ export async function GET(req: NextRequest) {
   }
 
   try {
-    const [total, items] = await Promise.all([
-      prisma.institute.count({ where }),
-      prisma.institute.findMany({
-        where,
-        orderBy: [{ type: "asc" }, { name: "asc" }],
-        skip: (page - 1) * limit,
-        take: limit,
-        include: {
-          _count: {
-            select: { programs: true },
+    const cacheKey = `${type ?? ""}|${state ? normalizeStateName(state) : ""}|${(q ?? "").trim().toLowerCase()}|${page}|${limit}`;
+    const payload = await institutesCache.getOrLoad(cacheKey, async () => {
+      const [total, items] = await Promise.all([
+        prisma.institute.count({ where }),
+        prisma.institute.findMany({
+          where,
+          orderBy: [{ type: "asc" }, { name: "asc" }],
+          skip: (page - 1) * limit,
+          take: limit,
+          include: {
+            _count: {
+              select: { programs: true },
+            },
           },
-        },
-      }),
-    ]);
+        }),
+      ]);
 
-    logApiAccess("/api/institutes", 200);
-    return jsonOk(
-      {
+      return {
         items: items.map((inst) => ({
           id: inst.id,
           name: inst.name,
@@ -85,12 +105,14 @@ export async function GET(req: NextRequest) {
         page,
         limit,
         totalPages: Math.max(1, Math.ceil(total / limit)),
-      },
-      {
-        "X-RateLimit-Limit": String(rl.limit),
-        "X-RateLimit-Remaining": String(rl.remaining),
-      }
-    );
+      };
+    });
+
+    logApiAccess("/api/institutes", 200);
+    return jsonOk(payload, {
+      "X-RateLimit-Limit": String(rl.limit),
+      "X-RateLimit-Remaining": String(rl.remaining),
+    });
   } catch (err) {
     console.error("Error in GET /api/institutes:", err);
     logApiAccess("/api/institutes", 500);

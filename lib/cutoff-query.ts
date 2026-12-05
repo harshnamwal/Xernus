@@ -15,6 +15,7 @@ import {
   type CutoffRow,
   type EligibilityInput,
 } from "@/lib/eligibility";
+import { ProcessTtlCache } from "@/lib/process-cache";
 
 type CachedInstitute = CutoffRow["institute"];
 type CachedProgram = CutoffRow["program"] & { instituteId?: string };
@@ -27,14 +28,16 @@ interface ReferenceCache {
   progById: Map<string, CachedProgram>;
 }
 
-const REF_CACHE_TTL_MS = 5 * 60 * 1000;
+const REF_CACHE_TTL_MS = 24 * 60 * 60 * 1000;
+const cutoffQueryCache = new ProcessTtlCache<CutoffRow[]>(250, REF_CACHE_TTL_MS);
 let referenceCache: ReferenceCache | null = null;
 let inflightRefLoad: Promise<ReferenceCache> | null = null;
 
-/** Clear the in-memory Institute/Program lookup cache (intended for tests or manual reloads). */
+/** Clear the in-memory Institute/Program and cutoff query caches (intended for tests or manual reloads). */
 export function resetReferenceCacheForTests(): void {
   referenceCache = null;
   inflightRefLoad = null;
+  cutoffQueryCache.clear();
 }
 
 async function getReferenceMaps(): Promise<ReferenceCache> {
@@ -134,6 +137,27 @@ interface RawGroupedRoundRow {
   surls: string[];
 }
 
+function buildCutoffCacheKey(input: EligibilityInput, normalizedDomicile: string): string {
+  const types = [...input.instituteTypes].sort().join(",");
+  const branches = input.branchCodes
+    ? [...input.branchCodes].map((b) => b.trim().toUpperCase()).sort().join(",")
+    : "";
+  const degrees = input.degrees ? [...input.degrees].sort().join(",") : "";
+  return [
+    input.exam,
+    input.rank,
+    input.category,
+    input.pwd ? "1" : "0",
+    input.gender,
+    normalizedDomicile,
+    input.year,
+    input.round,
+    types,
+    branches,
+    degrees,
+  ].join("|");
+}
+
 /**
  * Fetches pre-filtered candidate cutoff rows for `evaluateEligibility`.
  * Shared by both `/api/eligible` and the SSR `/results` page to keep query plans identical and fast.
@@ -141,9 +165,19 @@ interface RawGroupedRoundRow {
 export async function queryCutoffsForEligibility(
   input: EligibilityInput
 ): Promise<CutoffRow[]> {
+  const normalizedDomicile = normalizeStateName(input.domicileState);
+  const cacheKey = buildCutoffCacheKey(input, normalizedDomicile);
+  return cutoffQueryCache.getOrLoad(cacheKey, () =>
+    queryCutoffsFromDb(input, normalizedDomicile)
+  );
+}
+
+async function queryCutoffsFromDb(
+  input: EligibilityInput,
+  normalizedDomicile: string
+): Promise<CutoffRow[]> {
   const refs = await getReferenceMaps();
 
-  const normalizedDomicile = normalizeStateName(input.domicileState);
   const allowedInstTypes = new Set<InstituteType>(input.instituteTypes);
 
   const typeInstIds: string[] = [];

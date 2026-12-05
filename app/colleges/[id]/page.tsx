@@ -5,9 +5,56 @@ import { ArrowLeft } from "lucide-react";
 import { AppShell } from "@/components/AppShell";
 import { CollegeDetailClient } from "@/components/CollegeDetailClient";
 import { prisma } from "@/lib/db";
+import { ProcessTtlCache } from "@/lib/process-cache";
 import { getShellMeta } from "@/lib/server-meta";
 
-export const dynamic = "force-dynamic";
+export const revalidate = 86400;
+
+async function fetchCollegeRecord(id: string) {
+  const [institute, cutoffs] = await Promise.all([
+    prisma.institute.findUnique({
+      where: { id },
+      include: {
+        programs: {
+          orderBy: [{ degree: "asc" }, { name: "asc" }],
+        },
+      },
+    }),
+    prisma.cutoff.findMany({
+      where: { instituteId: id },
+      orderBy: [
+        { year: "desc" },
+        { round: "asc" },
+        { quota: "asc" },
+        { seatType: "asc" },
+        { gender: "asc" },
+      ],
+      select: {
+        id: true,
+        year: true,
+        round: true,
+        programId: true,
+        quota: true,
+        seatType: true,
+        gender: true,
+        openRank: true,
+        closeRank: true,
+        rankBasis: true,
+        sourceFile: true,
+        sourceSha256: true,
+        sourceUrl: true,
+      },
+    }),
+  ]);
+  return { institute, cutoffs };
+}
+
+type CollegeDetailRecord = Awaited<ReturnType<typeof fetchCollegeRecord>>;
+const collegeDetailCache = new ProcessTtlCache<CollegeDetailRecord>(150, 24 * 60 * 60 * 1000);
+
+async function getCollegeDetailCached(id: string): Promise<CollegeDetailRecord> {
+  return collegeDetailCache.getOrLoad(id, () => fetchCollegeRecord(id));
+}
 
 export async function generateMetadata({
   params,
@@ -15,10 +62,7 @@ export async function generateMetadata({
   params: Promise<{ id: string }>;
 }): Promise<Metadata> {
   const { id } = await params;
-  const inst = await prisma.institute.findUnique({
-    where: { id },
-    select: { name: true, shortName: true, type: true, state: true },
-  });
+  const { institute: inst } = await getCollegeDetailCached(id);
   if (!inst) {
     return { title: "Institute Not Found" };
   }
@@ -34,47 +78,14 @@ export default async function CollegeDetailPage({
   params: Promise<{ id: string }>;
 }) {
   const { id } = await params;
-  const [meta, institute] = await Promise.all([
+  const [meta, { institute, cutoffs }] = await Promise.all([
     getShellMeta(),
-    prisma.institute.findUnique({
-      where: { id },
-      include: {
-        programs: {
-          orderBy: [{ degree: "asc" }, { name: "asc" }],
-        },
-      },
-    }),
+    getCollegeDetailCached(id),
   ]);
 
   if (!institute) {
     notFound();
   }
-
-  const cutoffs = await prisma.cutoff.findMany({
-    where: { instituteId: id },
-    orderBy: [
-      { year: "desc" },
-      { round: "asc" },
-      { quota: "asc" },
-      { seatType: "asc" },
-      { gender: "asc" },
-    ],
-    select: {
-      id: true,
-      year: true,
-      round: true,
-      programId: true,
-      quota: true,
-      seatType: true,
-      gender: true,
-      openRank: true,
-      closeRank: true,
-      rankBasis: true,
-      sourceFile: true,
-      sourceSha256: true,
-      sourceUrl: true,
-    },
-  });
 
   return (
     <AppShell

@@ -1,6 +1,7 @@
 import fs from "node:fs";
 import path from "node:path";
 import { prisma } from "@/lib/db";
+import { ProcessTtlCache } from "@/lib/process-cache";
 import type { NavInstitute } from "@/components/AppShell";
 import type { InstituteType } from "@/lib/categories";
 
@@ -14,7 +15,13 @@ export type ShellMeta = {
   typeCounts: Record<InstituteType, number>;
 };
 
+const shellMetaCache = new ProcessTtlCache<ShellMeta>(1, 24 * 60 * 60 * 1000);
+
 export async function getShellMeta(): Promise<ShellMeta> {
+  return shellMetaCache.getOrLoad("shell-meta", loadShellMetaFromDb);
+}
+
+async function loadShellMetaFromDb(): Promise<ShellMeta> {
   try {
     const [yearRows, roundRows, rowCount, latestRun, institutes] =
       await Promise.all([

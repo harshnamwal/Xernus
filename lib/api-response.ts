@@ -1,7 +1,7 @@
 import { NextResponse } from "next/server";
 import type { ZodError } from "zod";
 
-export const CACHE_CONTROL_HEADER = "public, max-age=300, stale-while-revalidate=3600";
+export const CACHE_CONTROL_HEADER = "public, s-maxage=86400, stale-while-revalidate=604800";
 
 export function jsonOk<T>(data: T, extraHeaders?: Record<string, string>) {
   return NextResponse.json(data, {

@@ -12,11 +12,47 @@ const cspHeader = [
   "frame-ancestors 'none'",
 ].join('; ');
 
+const cdnCacheHeader = 'public, s-maxage=86400, stale-while-revalidate=604800';
+
 const nextConfig = {
   output: 'standalone',
   poweredByHeader: false,
   async headers() {
     return [
+      {
+        source: '/(results|colleges/.*)',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: cdnCacheHeader,
+          },
+          {
+            key: 'CDN-Cache-Control',
+            value: cdnCacheHeader,
+          },
+          {
+            key: 'Vercel-CDN-Cache-Control',
+            value: cdnCacheHeader,
+          },
+        ],
+      },
+      {
+        source: '/api/(eligible|institutes|meta)',
+        headers: [
+          {
+            key: 'Cache-Control',
+            value: cdnCacheHeader,
+          },
+          {
+            key: 'CDN-Cache-Control',
+            value: cdnCacheHeader,
+          },
+          {
+            key: 'Vercel-CDN-Cache-Control',
+            value: cdnCacheHeader,
+          },
+        ],
+      },
       {
         source: '/(.*)',
         headers: [
